@@ -1,0 +1,307 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Effect_Yin_DiscipleCompleteCommandRandom">
+			<Desc>Đệ tử bỏ qua sự sắp xếp công việc và ngẫu nhiên hoàn thành các chỉ dẫn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_SoulPetCanNotControl">
+			<Desc>Linh thú hành động tùy ý và không còn tuân theo huấn luyện.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_CantConfineTongling">
+			<Desc>Không thể giam giữ các Sinh vật bị Đóng băng (Freezed Beings)</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_CantInviteNpc">
+			<Desc>Không thể mời người khác vào tông môn của bạn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_1">
+			<Desc>Giảm nhẹ tốc độ hồi phục linh năng của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_2">
+			<Desc>Làm chậm tốc độ hồi phục Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_3">
+			<Desc>Giảm đáng kể tốc độ hồi phục linh năng của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_4">
+			<Desc>Giảm tốc độ tu luyện của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_5">
+			<Desc>Giảm mạnh tốc độ tu luyện của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_6">
+			<Desc>Đệ tử tông môn dễ bị đói hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_7">
+			<Desc>Đệ tử tông môn dễ bị mệt mỏi hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_8">
+			<Desc>Đệ tử tông môn dễ bị Khát hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_9">
+			<Desc>Giảm nhẹ sức mạnh lá chắn Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_10">
+			<Desc>Giảm sức mạnh lá chắn Khí của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_11">
+			<Desc>Giảm nhẹ xác suất đệ tử tông môn đột phá bình cảnh (bottlenecks).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_12">
+			<Desc>Giảm xác suất đệ tử tông môn đột phá bình cảnh</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_13">
+			<Desc>Tăng nhẹ phần thưởng thành tựu (attainment bonus) của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_14">
+			<Desc>Tăng phần thưởng thành tựu của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_15">
+			<Desc>Tăng mạnh phần thưởng Thành tựu của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_16">
+			<Desc>Giảm nhẹ giới hạn tuổi thọ (lifespan Cap) của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_17">
+			<Desc>Giảm giới hạn tuổi thọ của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_18">
+			<Desc>Cắt giảm đáng kể giới hạn tuổi thọ của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_19">
+			<Desc>Giảm nhẹ tốc độ di chuyển của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_20">
+			<Desc>Giảm tốc độ di chuyển của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_21">
+			<Desc>Giảm mạnh tốc độ di chuyển của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_22">
+			<Desc>Giảm tốc độ Luyện tập Nền tảng (Foundation Training) của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_23">
+			<Desc>Giảm mạnh tốc độ Luyện tập Nền tảng của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_24">
+			<Desc>Giảm tốc độ học tập của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_25">
+			<Desc>Giảm mạnh tốc độ học tập của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_26">
+			<Desc>Giảm nhẹ tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_27">
+			<Desc>Giảm tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_28">
+			<Desc>Giảm đáng kể tốc độ làm việc tổng thể của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_29">
+			<Desc>Giảm nhẹ giá trị trạng thái tinh thần cơ bản (base mental state) của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_30">
+			<Desc>Giảm Trạng thái Tinh thần cơ bản của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_31">
+			<Desc>Giảm đáng kể giá trị trạng thái tinh thần cơ bản của đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_32">
+			<Desc>Giảm khả năng giảm sát thương thuộc tính Kim (metal attribute) cho đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_33">
+			<Desc>Giảm khả năng giảm sát thương thuộc tính Mộc (wood damage) cho đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_34">
+			<Desc>Giảm khả năng giảm sát thương thuộc tính Thủy (water damage) cho đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_35">
+			<Desc>Giảm khả năng giảm sát thương thuộc tính Hỏa (fire damage) cho đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_36">
+			<Desc>Giảm khả năng giảm sát thương thuộc tính Thổ (earth attribute) cho đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_37">
+			<Desc>Giảm khả năng giảm sát thương của tất cả các thuộc tính cho đệ tử tông môn</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_38">
+			<Desc>Giảm khả năng Chịu tải (Load capacity) trận pháp của đệ tử tông môn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_40">
+			<Desc>Cấp độ kỹ năng Chiến đấu (Battle skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_41">
+			<Desc>Cấp độ kỹ năng Chiến đấu của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_42">
+			<Desc>Cấp độ Kỹ năng Chiến đấu của Đệ tử Tông môn -3</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_43">
+			<Desc>Cấp độ kỹ năng Xã giao (Social skill level) của đệ tử tông môn -1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_44">
+			<Desc>Cấp độ kỹ năng Xã giao của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_45">
+			<Desc>Cấp độ kỹ năng Xã giao của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_46">
+			<Desc>Cấp độ kỹ năng Nghệ thuật (Art skill level) của đệ tử tông môn -1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_47">
+			<Desc>Cấp độ kỹ năng Thủ công/Nghệ nhân (Artisanry skill level) của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_48">
+			<Desc>Cấp độ kỹ năng Nghệ thuật của đệ tử tông môn -3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_49">
+			<Desc>Cấp độ Kỹ năng Cảm ứng Khí (Qi Sense Skill Level) của Đệ tử Tông môn -1</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_50">
+			<Desc>Cấp độ kỹ năng Cảm ứng Khí của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_51">
+			<Desc>Cấp độ Kỹ năng Cảm ứng Khí của Đệ tử Tông môn -3</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_52">
+			<Desc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp bảo (Crafting/Artifact Crafting skill level) của đệ tử tông môn -1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_53">
+			<Desc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp bảo của đệ tử tông môn -2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_54">
+			<Desc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp bảo của đệ tử tông môn -3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_55">
+			<Desc>Cấp độ kỹ năng Y học/Luyện đan (Medicine/Alchemy skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_56">
+			<Desc>Cấp độ kỹ năng Y học/Luyện đan của đệ tử tông môn -2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_57">
+			<Desc>Cấp độ kỹ năng Y học/Luyện đan của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_58">
+			<Desc>Cấp độ kỹ năng Tinh thông Pháp bảo (Artifact Mastery skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_59">
+			<Desc>Cấp độ kỹ năng Tinh thông Pháp bảo của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_60">
+			<Desc>Cấp độ kỹ năng Tinh thông Pháp bảo của đệ tử tông môn -3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_61">
+			<Desc>Cấp độ Kỹ năng Pháp thuật (Spell Skill Level) của Đệ tử Tông môn -1</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_62">
+			<Desc>Cấp độ kỹ năng Pháp thuật của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_63">
+			<Desc>Cấp độ kỹ năng Pháp thuật của đệ tử tông môn -3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_64">
+			<Desc>Cấp độ kỹ năng Bảo vệ (Protection skill level) của đệ tử tông môn -1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_65">
+			<Desc>Cấp độ Kỹ năng Bảo vệ của Đệ tử Tông môn -2</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_66">
+			<Desc>Cấp độ kỹ năng Bảo vệ của đệ tử tông môn -3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_67">
+			<Desc>Cấp độ kỹ năng Trận pháp (Formation skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_68">
+			<Desc>Cấp độ kỹ năng Trận pháp của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_69">
+			<Desc>Cấp độ kỹ năng Trận pháp của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_70">
+			<Desc>Cấp độ kỹ năng Khai thác Mỏ (Mining skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_71">
+			<Desc>Cấp độ kỹ năng Luyện kim (Metallurgy skill level) của đệ tử tông môn -2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_72">
+			<Desc>Cấp độ Kỹ năng Khai thác Mỏ của Đệ tử Tông môn -3</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_73">
+			<Desc>Cấp độ kỹ năng Nông nghiệp (Farming skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_74">
+			<Desc>Cấp độ kỹ năng Nông nghiệp của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_75">
+			<Desc>Cấp độ kỹ năng Nông nghiệp của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_76">
+			<Desc>Cấp độ kỹ năng Xây dựng (Construction skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_77">
+			<Desc>Cấp độ kỹ năng Xây dựng của đệ tử tông môn giảm 2.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_78">
+			<Desc>Cấp độ kỹ năng Xây dựng của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_79">
+			<Desc>Cấp độ kỹ năng Nấu ăn (Cooking skill level) của đệ tử tông môn giảm 1.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_80">
+			<Desc>Cấp độ Kỹ năng Nấu ăn của Đệ tử Tông môn -2</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_81">
+			<Desc>Cấp độ kỹ năng Nấu ăn của đệ tử tông môn giảm 3.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_88">
+			<Desc>Sức thu hút (charisma) của đệ tử tông môn giảm 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_89">
+			<Desc>Sức thu hút của đệ tử tông môn giảm 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_90">
+			<Desc>Sức thu hút của đệ tử tông môn giảm 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_91">
+			<Desc>Trí thông minh (Intelligence) của đệ tử tông môn -10%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_92">
+			<Desc>Trí thông minh của đệ tử tông môn giảm 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_93">
+			<Desc>Trí thông minh của đệ tử tông môn giảm 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_94">
+			<Desc>Cơ hội (opportunity) của đệ tử tông môn -10%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_95">
+			<Desc>Cơ hội của đệ tử tông môn -30%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_96">
+			<Desc>May mắn (luck) của đệ tử tông môn giảm 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_97">
+			<Desc>Nhận thức (perception) của đệ tử tông môn -10%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_98">
+			<Desc>Nhận thức của đệ tử tông môn -30%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_99">
+			<Desc>Nhận thức của đệ tử tông môn giảm 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_100">
+			<Desc>Thể chất/Cơ thể (constitution) của đệ tử tông môn giảm 10%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_101">
+			<Desc>Thể chất của đệ tử tông môn giảm 30%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_102">
+			<Desc>Thể chất của đệ tử tông môn giảm 50%.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_39">
+			<Desc>Năm thuộc tính (five attributes) của đệ tử tông môn -10%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Yin_Modifier_103">
+			<Desc>Năm thuộc tính của đệ tử tông môn giảm 30%.</Desc>
+		</Text>
+	</List>
+</Texts>

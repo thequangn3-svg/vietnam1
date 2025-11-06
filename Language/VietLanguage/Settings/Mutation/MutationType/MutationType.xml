@@ -1,0 +1,16 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Type_HengDing">
+			<DisplayName>Vĩnh Hằng (Constant)</DisplayName>
+			<Desc>Chọn một hiệu ứng hỗn loạn (chaos effect)</Desc>
+		</Text>
+		<Text Name="Mutation_Type_DongDang">
+			<DisplayName>Hỗn Loạn (Turbulent)</DisplayName>
+			<Desc>Chọn một tùy chọn từ cả Điều kiện (Conditions) và Hiệu ứng (Effects) để kết hợp thành một hiệu ứng dị thường (anomaly effect) hoàn chỉnh</Desc>
+		</Text>
+		<Text Name="Mutation_Type_YinYang">
+			<DisplayName>Âm Dương (Yin Yang)</DisplayName>
+			<Desc>Chọn một hiệu ứng Âm (Yin effect) và một hiệu ứng Dương (Yang effect) để tạo thành một sự hỗn loạn hoàn chỉnh</Desc>
+		</Text>
+	</List>
+</Texts>

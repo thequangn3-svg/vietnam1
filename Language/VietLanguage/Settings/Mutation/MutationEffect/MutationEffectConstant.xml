@@ -1,0 +1,178 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Effect_Constant_AnimalToMonster">
+			<DisplayName>Biến Thú thành Quái</DisplayName>
+			<Desc>Động vật chết có thể biến thành quái vật.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ElixirGas">
+			<DisplayName>Luyện Khí Viên Mãn</DisplayName>
+			<Desc>Luyện đan thành công sẽ gia tăng Ngũ Hành Luyện Khí xung quanh, tạo ra các hiệu ứng khác nhau dựa trên tỷ lệ</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_LifeLost">
+			<DisplayName>Định Mệnh Ngắn Ngủi</DisplayName>
+			<Desc>Ăn thuốc làm giảm Dược Tính Dung Nạp, nhưng Tuổi Thọ của nhân vật sẽ tiêu hao với tốc độ gấp 100 lần.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_AncientStoneChest">
+			<DisplayName>Lời Nguyền Đá Sâu</DisplayName>
+			<Desc>Tăng mạnh xác suất đào được quan tài cổ, nhưng đệ tử khai thác sẽ chết khi làm việc đó.</Desc>
+			<Effects.0.sParam1>Lời Nguyền Đá Sâu</Effects.0.sParam1>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_LinQiSurge">
+			<DisplayName>Thiên Tượng Uy Nghi</DisplayName>
+			<Desc>Mỗi lần thay đổi thời tiết sẽ kèm theo một luồng Linh Khí Bạo Phát, nhưng thay đổi thời tiết sẽ phải trả giá bằng một sinh mạng.</Desc>
+			<Effects.0.sParam1>Thiên Tượng Uy Nghi</Effects.0.sParam1>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GoodsExpensiveButSuppliesCheaper">
+			<DisplayName>Lòng Người Hướng Lợi</DisplayName>
+			<Desc>Giá bán của thương nhân giảm một nửa, giá mua tăng gấp đôi, nhưng trong một chu kỳ thương nhân, hàng hóa càng mua nhiều càng đắt, vật liệu càng bán nhiều càng rẻ.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_FiveElementsRelationChange">
+			<DisplayName>Ngũ Hành Đảo Ngược</DisplayName>
+			<Desc>Quan hệ tương sinh và tương khắc của Ngũ Hành bị đảo ngược một lần.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_CantDrawFuAndRandomFu">
+			<DisplayName>Phù Đạo Sụp Đổ</DisplayName>
+			<Desc>Không thể tự tay vẽ phù, nhưng vẽ phù sẽ cho ra kết quả ngẫu nhiên. Nhân vật có thể kích hoạt nhiều phù hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_RefineMustSuccess">
+			<DisplayName>Pháp Bảo Thiên Định</DisplayName>
+			<Desc>Luyện khí đảm bảo thành công, nhưng tiêu hao tài nguyên nhiều hơn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_NpcAvoidDangerAutomatically">
+			<DisplayName>Thế Giới Hài Hòa</DisplayName>
+			<Desc>Việc giành được thiện cảm từ các tu sĩ khác tăng mạnh, và có thể trực tiếp phá vỡ phòng ngự tâm trí, nhưng các tu sĩ khác cũng sẽ tự động tránh xa nguy hiểm.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_RealTime">
+			<DisplayName>Điều Chỉnh Trục Thời Gian</DisplayName>
+			<Desc>Số ngày kích hoạt của tất cả các sự kiện bí mật được rút ngắn xuống còn 1/3, và thời gian đệ tử đồn trú bên ngoài sẽ trở thành thời gian thực.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_SupplyBox">
+			<DisplayName>Tàn Dư Mạt Thế</DisplayName>
+			<Desc>Sương mù bản đồ tự động bị loại bỏ. Không thể nhận được sản lượng từ việc làm thịt, thu hoạch, khai thác, hoặc chặt cây, nhưng thùng tiếp tế sẽ rơi từ trên trời xuống mỗi ngày.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GetGoodBadScoreRandom">
+			<DisplayName>Kết Nối Toàn Cầu</DisplayName>
+			<Desc>Khi đạt được danh vọng bằng các cách khác nhau, danh vọng đạt được là ngẫu nhiên dương hoặc âm, và hệ số nhân cho việc đạt được danh vọng dao động ngẫu nhiên từ 0.1 đến 10.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_UnlockGong">
+			<DisplayName>Đạo Quả Nguy Cơ</DisplayName>
+			<Desc>Giá trị Căn cơ cần thiết để Luyện Cơ, và giá trị tu luyện cần thiết để thực hành, được nhân với 5. Tất cả các công pháp giờ đây được mở cho tất cả tu sĩ.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Yang">
+			<DisplayName>Nơi Cực Dương</DisplayName>
+			<Desc>Phong Thủy Tông Môn vĩnh viễn ở mức cao nhất, hiệu ứng tụ linh cơ bản tăng 100 điểm, tất cả các ô đất đạt thuộc tính lửa và gỗ, nhưng nhiệt độ cơ bản của bản đồ tăng 20°.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Yin">
+			<DisplayName>Nơi Cực Âm</DisplayName>
+			<Desc>Phong Thủy Tông Môn vĩnh viễn ở mức cao nhất, hiệu ứng tụ linh cơ bản tăng 100 điểm, tất cả các ô đất đạt thuộc tính kim và nước, nhưng nhiệt độ cơ bản của bản đồ giảm 20°.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_1">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con thỏ, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con thỏ, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_2">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con sói, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con sói, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_3">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con gấu, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con gấu, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_4">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con rùa, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con rùa, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_5">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con hổ, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con hổ, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_6">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con bò, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con bò, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_7">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con gà, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con gà, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Hunter_8">
+			<DisplayName>Thợ Săn Quái Vật</DisplayName>
+			<Desc>Sau khi săn vài con rắn, một vật phẩm hiếm đã xuất hiện.</Desc>
+			<SpecialDesc>Sau khi đệ tử tông môn săn được vài con rắn, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GetItem_1">
+			<DisplayName>Tội Tàng Trữ</DisplayName>
+			<Desc>Thu được vài bảo vật quý hiếm, nhưng thiện cảm của tất cả các Tông Môn đối với chúng ta giảm mạnh.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_OuterDiscipleRoomDemand">
+			<Desc>Ngoại môn đệ tử có được khả năng bay lượn, nhưng yêu cầu về phòng của họ tăng lên.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GetItem_2">
+			<Desc>Nhận Được Vật Phẩm Hiếm</Desc>
+			<SpecialDesc>Cùng với sự gia tăng Danh Vọng Tông Môn, một [TARGET] xuất hiện!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_Sacrific">
+			<Desc>Bắt đầu Lễ Tế Thú</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GetSchoolRelation">
+			<Desc>Chọc giận Vạn Yêu Cung</Desc>
+			<SpecialDesc>Tế yêu khiến Vạn Yêu Cung nổi giận</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_FengShuiChange">
+			<Desc>Tất cả đệ tử tông môn đều có thiên phú bẩm sinh, tất cả các khả năng +2 (tăng giới hạn), nhưng tông môn của bạn phải chịu sự đố kỵ của thần thánh, khiến tất cả bảo vật vĩnh viễn bị bất lợi.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_1">
+			<Desc>Khả năng học tập của đệ tử tông môn được nâng cao, kỹ năng luyện đan +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_2">
+			<Desc>Khả năng liên quan đến mạo hiểm của đệ tử tông môn giảm đáng kể, nhưng kỹ năng rèn vũ khí +5 (tăng giới hạn trên).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_3">
+			<Desc>Kỹ năng Thủ Công của đệ tử tông môn +5 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_4">
+			<Desc>Phần thưởng trạng thái tinh thần giảm đáng kể; Kỹ năng Giao Tiếp +5 (tăng giới hạn).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_5">
+			<Desc>Kỹ năng thủ công của đệ tử tông môn giảm đáng kể, kỹ năng xây dựng +10, kỹ năng khai thác +10.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_6">
+			<Desc>Kỹ năng giao tiếp của đệ tử tông môn -5, kỹ năng chiến đấu +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_7">
+			<Desc>Đệ tử tông môn dễ bị đói và mệt hơn (Linh Cảm +10).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_8">
+			<Desc>Đệ tử tông môn tăng +50 tuổi thọ, khả năng chịu nhiệt độ tối ưu/tối đa -10/-20.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_9">
+			<Desc>Giới hạn linh khí của đệ tử tông môn tăng, làm cho tất cả các thiên kiếp đến sớm hơn 70%</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_10">
+			<Desc>Kỹ năng chiến đấu của đệ tử tông môn -5, kỹ năng phòng hộ +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_11">
+			<Desc>Tốc độ tu luyện của đệ tử tông môn giảm đáng kể, nhưng kỹ năng công pháp +10 (tăng giới hạn trên).</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_12">
+			<Desc>Đệ tử tông môn tăng đáng kể tốc độ Luyện Cơ và tu luyện trong thời gian ngắn.</Desc>
+			<SpecialDesc>Sau khi [NPC] phi thăng, tốc độ luyện cơ và tốc độ tu luyện của tất cả đệ tử tông môn tăng đáng kể trong thời gian ngắn.</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_13">
+			<Desc>Đệ tử tông môn trải qua sự suy giảm đáng kể về tốc độ Luyện Cơ và Tu luyện.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_ModifierChange_14">
+			<Desc>Tốc độ học tập của đệ tử tông môn giảm đáng kể, kỹ năng điều khiển pháp bảo +5 (tăng giới hạn)</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Constant_GetStageValue_1">
+			<Desc>Thu Hoạch Tu Vi</Desc>
+			<SpecialDesc>Tu vi của [NPC] tăng vọt sau khi hoàn thành việc giết chóc.</SpecialDesc>
+		</Text>
+	</List>
+</Texts>

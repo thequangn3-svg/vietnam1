@@ -1,0 +1,635 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger">
+			<Desc>Thu hút một con hươu Lushu.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger2">
+			<Desc>Thu hút một con Qifei</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger3">
+			<Desc>Thu hút một nhóm tiểu yêu tinh kỳ lạ</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger4">
+			<Desc>Một cổ vật xuất hiện.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger5">
+			<Desc>Một kho báu xuất hiện.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Lua">
+			<Desc>Lập tức thu hút một con Giao Long (Flood Dragon).</Desc>
+			<SpecialDesc>Một con Giao Long bất ngờ xuất hiện ở [SCHOOL]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Lua2">
+			<Desc>Lập tức thu hút một con phượng hoàng hung dữ.</Desc>
+			<SpecialDesc>Một con phượng hoàng hung dữ bất ngờ xuất hiện ở [SCHOOL]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Lua3">
+			<Desc>Lập tức thu hút một con Chúc Long (Zhulong).</Desc>
+			<SpecialDesc>Một con Chúc Long bất ngờ xuất hiện ở [SCHOOL]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_DaNengChuShi">
+			<Desc>Lập tức kích hoạt 3 tin đồn về cổ tu sĩ.</Desc>
+			<SpecialDesc>[SCHOOL] đã phát hiện tin đồn về các cổ tu sĩ...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather">
+			<DisplayName>Triệu hồi Thiên tượng</DisplayName>
+			<Desc>Tạo ra một không khí lãng mạn trong tông môn</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather2">
+			<Desc>Triệu hồi Thiên tượng: Mùa mưa</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather3">
+			<Desc>Triệu hồi Thiên tượng: Hạn hán</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather4">
+			<Desc>Triệu hồi Thiên tượng: Bão tố</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather5">
+			<Desc>Triệu hồi Thiên tượng: Gió phơn</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather6">
+			<Desc>Triệu hồi Thiên tượng: Bão bụi</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather7">
+			<Desc>Triệu hồi Thiên tượng: Đêm vĩnh cửu.</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather8">
+			<Desc>Triệu hồi Thiên tượng: Không khí độc hại</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_BeginWeather9">
+			<Desc>Triệu hồi Thiên tượng: Bão sấm sét.</Desc>
+			<SpecialDesc>[TARGET] xuất hiện tại [SCHOOL]...</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger19">
+			<Desc>Thu hút một người qua đường.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger20">
+			<Desc>Thu hút một tiên hữu.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger21">
+			<Desc>Thu hút một linh hồn.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger22">
+			<Desc>Dụ dỗ một Yêu Quái (Yaoguai) mới hình thành.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger23">
+			<Desc>Gặp phải sự xâm lược của thú dữ.</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_EventTrigger24">
+			<Desc>Gặp phải sự xâm lược của những cá nhân không rõ</Desc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_RandomCreatureInjured">
+			<Desc>Một sinh vật ngẫu nhiên trên bản đồ bị thương nhẹ.</Desc>
+			<SpecialDesc>[TARGET] cảm thấy hơi khó chịu!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_RandomCreatureInjured2">
+			<Desc>Một sinh vật sống ngẫu nhiên trên bản đồ bị thương nặng</Desc>
+			<SpecialDesc>[TARGET] đột ngột ngã bệnh!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_RandomEnemyDies">
+			<Desc>Một nhân vật không phải là bạn bè ngẫu nhiên chết trong bản đồ.</Desc>
+			<SpecialDesc>[TARGET] đột nhiên qua đời!</SpecialDesc>
+			<Effects.0.sParam1>Hỗn loạn Thiên giới</Effects.0.sParam1>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_TriggerMapSecretAtOnce">
+			<Desc>Lập tức kích hoạt một sự kiện bí mật.</Desc>
+			<SpecialDesc>[SCHOOL] đã nghe được một tin đồn: [TARGET]</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_TriggerMapSecretAtOnce1">
+			<Desc>Lập tức kích hoạt một sự kiện bí mật.</Desc>
+			<SpecialDesc>[SCHOOL] đã nghe được một tin đồn: [TARGET]</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_TriggerMapSecretAtOnce2">
+			<Desc>Lập tức kích hoạt một sự kiện bí mật.</Desc>
+			<SpecialDesc>[SCHOOL] đã nghe được một tin đồn: [TARGET]</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolRelation">
+			<Desc>Một Tông môn cụ thể tăng Thiện cảm đối với Tông môn của chúng ta.</Desc>
+			<SpecialDesc>[TARGET] hơi đánh giá cao [SCHOOL], Thiện cảm tăng lên!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolRelation2">
+			<Desc>Một môn phái chính phái nhất định ngày càng gần gũi với tông môn của chúng ta.</Desc>
+			<SpecialDesc>[TARGET] thân thiết hơn với [SCHOOL], Thiện cảm tăng mạnh!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolRelation3">
+			<Desc>Một môn phái tà phái nhất định ngày càng gần gũi với tông môn của chúng ta.</Desc>
+			<SpecialDesc>[TARGET] thân thiết hơn với [SCHOOL], Thiện cảm tăng mạnh!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolRelation4">
+			<Desc>Các tu sĩ chính nghĩa trên thế giới càng kính trọng Tông môn của chúng ta hơn.</Desc>
+			<SpecialDesc>[TARGET] nhất trí bày tỏ sự kính trọng đối với [SCHOOL], tăng mạnh Thiện cảm!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolRelation5">
+			<DisplayName>Thiện cảm Tông môn</DisplayName>
+			<Desc>Các tu sĩ tà phái trên thế giới bày tỏ sự kính trọng lớn hơn đối với Tông môn của chúng ta.</Desc>
+			<SpecialDesc>[TARGET] nhất trí bày tỏ sự kính trọng đối với [SCHOOL], tăng mạnh Thiện cảm!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing">
+			<Desc>Ngẫu nhiên nhận được khoáng sản.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing2">
+			<Desc>Ngẫu nhiên nhận được thức ăn.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing3">
+			<Desc>Ngẫu nhiên nhận được vật liệu xây dựng.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing4">
+			<Desc>Ngẫu nhiên nhận được thuốc men.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing5">
+			<Desc>Ngẫu nhiên nhận được linh căn Ngũ Hành.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing6">
+			<Desc>Ngẫu nhiên nhận được một loại thuốc.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing7">
+			<Desc>Ngẫu nhiên nhận được một lượng lớn Linh Thạch (Spirit Stones).</Desc>
+			<SpecialDesc>[SCHOOL] đã thu được một lượng lớn linh thạch!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing8">
+			<Desc>Ngẫu nhiên nhận được một lượng lớn Hổ Phách.</Desc>
+			<SpecialDesc>[SCHOOL] đã thu được một lượng lớn Bảo thạch Linh Hồn Đau Khổ!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetItemThing9">
+			<Desc>Ngẫu nhiên nhận được một vật phẩm quý giá.</Desc>
+			<SpecialDesc>[SCHOOL] thu được [TARGET]!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolScore">
+			<DisplayName>Danh tiếng Tông môn</DisplayName>
+			<Desc>Tăng một chút Danh tiếng Tông môn</Desc>
+			<SpecialDesc>[SCHOOL] đã tăng một chút danh tiếng!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolScore2">
+			<DisplayName>Danh tiếng Tông môn</DisplayName>
+			<Desc>Làm cho danh tiếng tông môn lan rộng.</Desc>
+			<SpecialDesc>Danh tiếng của [SCHOOL] lan rộng, kiếm được Danh tiếng đáng kể!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetSchoolScore3">
+			<DisplayName>Danh tiếng Tông môn</DisplayName>
+			<Desc>Làm cho tên tuổi tông môn vang vọng khắp vũ trụ.</Desc>
+			<SpecialDesc>Tên tuổi của [SCHOOL] vang vọng khắp vũ trụ, thu được danh tiếng khổng lồ!</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_SexTransformation">
+			<Desc>Chuyển đổi giới tính</Desc>
+			<SpecialDesc>[NPC] trải qua một số thay đổi bí ẩn..</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_HealthRecoverAtOnce">
+			<Desc>Lập tức chữa lành mọi vết thương</Desc>
+			<SpecialDesc>[NPC] cảm thấy một sự thoải mái chưa từng có, như thể mọi vết thương và bệnh tật đã bị quét sạch</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_RandomDrugToleranceCleared">
+			<Desc>Xóa bỏ một Kháng thuốc ngẫu nhiên.</Desc>
+			<SpecialDesc>[NPC] cảm thấy một số thay đổi trong cơ thể, với sức đề kháng đối với một loại thuốc nào đó biến mất</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_UnlockFabaoSlot">
+			<Desc>Mở khóa 1 ô pháp bảo.</Desc>
+			<SpecialDesc>[NPC] có thể điều khiển nhiều pháp khí hơn.</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_1">
+			<Desc>Hơi tăng tốc độ hồi phục Khí cá nhân.</Desc>
+			<SpecialDesc>Tốc độ hồi phục Khí của [NPC] đã được tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_2">
+			<Desc>Tăng tốc độ hồi phục Khí của bản thân.</Desc>
+			<SpecialDesc>Tốc độ hồi phục Khí của [NPC] tăng lên</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_3">
+			<Desc>Tăng mạnh tốc độ hồi phục Khí cá nhân.</Desc>
+			<SpecialDesc>Tốc độ hồi phục Khí của [NPC] đã được tăng đáng kể</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetZhuJiValue">
+			<Desc>Tăng một lượng nhỏ Giá trị Trúc Cơ (Foundation value)</Desc>
+			<SpecialDesc>Giá trị Trúc Cơ của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetZhuJiValue2">
+			<Desc>Tăng một lượng lớn Giá trị Trúc Cơ</Desc>
+			<SpecialDesc>Giá trị Trúc Cơ của [NPC] tăng đáng kể</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetStageValue">
+			<Desc>Tu vi của bản thân tăng nhẹ.</Desc>
+			<SpecialDesc>Tu vi của [NPC] đã tiến bộ, đạt được một chút tăng trưởng</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_GetStageValue2">
+			<Desc>Tu vi của bản thân thăng tiến nhanh chóng.</Desc>
+			<SpecialDesc>Tu vi của [NPC] đã tăng vọt đáng kể</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_4">
+			<Desc>Tăng giới hạn Khí của bản thân.</Desc>
+			<SpecialDesc>Giới hạn Khí của [NPC] tăng lên</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_5">
+			<Desc>Tăng cơ bản giới hạn Khí của bản thân</Desc>
+			<SpecialDesc>Giới hạn Khí của [NPC] đã được tăng cơ bản</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_6">
+			<Desc>Tăng tốc độ tu luyện của bản thân.</Desc>
+			<SpecialDesc>Tốc độ tu luyện của [NPC] tăng lên</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_7">
+			<Desc>Ít bị đói hơn</Desc>
+			<SpecialDesc>[NPC] ít bị đói hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_8">
+			<Desc>Ít bị mệt mỏi hơn</Desc>
+			<SpecialDesc>[NPC] ít bị mệt mỏi hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_9">
+			<Desc>Ít bị khát hơn.</Desc>
+			<SpecialDesc>[NPC] ít bị khát hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_10">
+			<Desc>Tăng cường sức mạnh của kết giới Khí của bản thân</Desc>
+			<SpecialDesc>Sức mạnh kết giới Khí của [NPC] đã được tăng cường</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_11">
+			<Desc>Tăng cơ hội đột phá bình cảnh cá nhân</Desc>
+			<SpecialDesc>[NPC] có nhiều khả năng đột phá bình cảnh hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_12">
+			<Desc>Trì hoãn tất cả Kiếp nạn của bản thân.</Desc>
+			<SpecialDesc>[NPC] đã che mờ Thiên cơ, trì hoãn sự xuất hiện của tất cả Thiên kiếp</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_13">
+			<Desc>Giảm thưởng Thành tựu của bản thân.</Desc>
+			<SpecialDesc>Thành tựu của [NPC] giảm nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_14">
+			<Desc>Giảm đáng kể mức tăng thành tựu</Desc>
+			<SpecialDesc>Thành tựu của [NPC] giảm mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_15">
+			<Desc>Tăng Thưởng Thành tựu của Bản thân</Desc>
+			<SpecialDesc>Thành tựu của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_16">
+			<Desc>Tăng đáng kể thưởng thành tựu của bản thân.</Desc>
+			<SpecialDesc>Thành tựu của [NPC] tăng mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_17">
+			<Desc>Hơi cải thiện hiệu suất hô hấp của bản thân.</Desc>
+			<SpecialDesc>Hiệu suất hô hấp của [NPC] cải thiện nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_18">
+			<Desc>Tăng đáng kể hiệu suất hô hấp cá nhân</Desc>
+			<SpecialDesc>Hiệu suất hô hấp của [NPC] cải thiện mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_19">
+			<Desc>Tăng cường Khả năng Phục hồi Tự nhiên của cơ thể.</Desc>
+			<SpecialDesc>Khả năng phục hồi tự nhiên của cơ thể [NPC] đã trở nên mạnh hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_20">
+			<Desc>Tăng phạm vi cảm nhận của bản thân.</Desc>
+			<SpecialDesc>Phạm vi cảm nhận của [NPC] trở nên rộng hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_21">
+			<Desc>Tăng đáng kể giới hạn tuổi thọ của bản thân.</Desc>
+			<SpecialDesc>Giới hạn tuổi thọ của [NPC] tăng mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_22">
+			<Desc>Tăng đáng kể tốc độ di chuyển của bản thân.</Desc>
+			<SpecialDesc>[NPC] di chuyển với tốc độ tăng đáng kể</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_23">
+			<Desc>Hơi tăng cường tốc độ Trúc Cơ của bản thân.</Desc>
+			<SpecialDesc>Tốc độ Trúc Cơ của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_24">
+			<Desc>Tăng tốc độ Trúc Cơ của bản thân.</Desc>
+			<SpecialDesc>Tốc độ Trúc Cơ của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_25">
+			<Desc>Tăng đáng kể tốc độ Trúc Cơ cá nhân</Desc>
+			<SpecialDesc>Tốc độ Trúc Cơ của [NPC] tăng mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_26">
+			<Desc>Hơi tăng cường tốc độ học tập của bản thân.</Desc>
+			<SpecialDesc>Tốc độ Học tập của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_27">
+			<Desc>Tăng tốc độ học tập của bản thân.</Desc>
+			<SpecialDesc>Tốc độ Học tập của [NPC] tăng nhẹ</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_28">
+			<Desc>Tăng đáng kể tốc độ học tập của bản thân.</Desc>
+			<SpecialDesc>Tốc độ Học tập của [NPC] tăng mạnh</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_29">
+			<Desc>Giúp bản thân dễ dàng đạt được ngộ đạo hơn.</Desc>
+			<SpecialDesc>[NPC] có nhiều khả năng đạt được ngộ đạo hơn.</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_30">
+			<Desc>Tăng cường hiệu suất làm việc tổng thể của bản thân.</Desc>
+			<SpecialDesc>Hiệu suất làm việc tổng thể của [NPC] đã được cải thiện đáng kể</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_31">
+			<Desc>Tăng giá trị Trạng thái Tinh thần cơ bản</Desc>
+			<SpecialDesc>Trạng thái tinh thần cơ bản của [NPC] cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_32">
+			<Desc>Tăng cường khả năng chịu tải trận pháp của bản thân.</Desc>
+			<SpecialDesc>Khả năng chịu tải Trận pháp của [NPC] tăng lên</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_40">
+			<Desc>Tăng cấp độ kỹ năng chiến đấu của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chiến đấu của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_41">
+			<Desc>Tăng cấp độ kỹ năng chiến đấu của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chiến đấu của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_42">
+			<Desc>Cấp độ kỹ năng chiến đấu của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chiến đấu của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_43">
+			<Desc>Tăng cấp độ kỹ năng xã giao của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xã giao của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_44">
+			<Desc>Tăng cấp độ kỹ năng xã giao của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xã giao của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_45">
+			<Desc>Cấp độ kỹ năng Xã giao của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xã giao của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_46">
+			<Desc>Tăng cấp độ kỹ năng thủ công của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Thủ công của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_47">
+			<Desc>Tăng cấp độ kỹ năng thủ công của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Thủ công của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_48">
+			<Desc>Cấp độ kỹ năng Nghệ thuật của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Thủ công của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_49">
+			<Desc>Tăng cấp độ kỹ năng cảm ứng Khí của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Cảm ứng Khí của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_50">
+			<Desc>Tăng cấp độ kỹ năng cảm ứng Khí của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Cảm ứng Khí của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_51">
+			<Desc>Tăng cấp độ kỹ năng Cảm ứng Khí của bạn lên 1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Cảm ứng Khí của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_52">
+			<Desc>Cấp độ Kỹ năng Chế tạo/Chế tạo Pháp Khí của Bản thân +1</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp Khí của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_53">
+			<Desc>Cấp độ Kỹ năng Chế tạo/Chế tạo Pháp Khí +2</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp Khí của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_54">
+			<Desc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp Khí của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Chế tạo/Chế tạo Pháp Khí của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_55">
+			<Desc>Cấp độ Kỹ năng Y học/Luyện Đan của Bản thân +1</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Y học/Luyện Đan của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_56">
+			<Desc>Cấp độ Kỹ năng Y học/Luyện Đan của Bản thân +2</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Y học/Luyện Đan của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_57">
+			<Desc>Cấp độ kỹ năng Y học/Luyện Đan của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Y học/Luyện Đan của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_58">
+			<Desc>Kỹ năng Pháp Khí Cá nhân +1</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Pháp Khí của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_59">
+			<Desc>Kỹ năng Pháp Khí Cá nhân +2</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Pháp Khí của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_60">
+			<Desc>Cấp độ kỹ năng Tinh thông Pháp Khí +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Pháp Khí của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_61">
+			<Desc>Tăng cấp độ kỹ năng Phép thuật của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Phép thuật của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_62">
+			<Desc>Tăng cấp độ kỹ năng Phép thuật của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Phép thuật của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_63">
+			<Desc>Cấp độ kỹ năng Phép thuật của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Phép thuật của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_64">
+			<Desc>Tăng cấp độ kỹ năng bảo vệ của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Bảo vệ của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_65">
+			<Desc>Tăng cấp độ kỹ năng bảo vệ của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Bảo vệ của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_66">
+			<Desc>Cấp độ kỹ năng Bảo vệ của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Bảo vệ của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_67">
+			<Desc>Tăng cấp độ kỹ năng trận pháp của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trận pháp của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_68">
+			<Desc>Kỹ năng Trận pháp Cá nhân +2</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trận pháp của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_69">
+			<Desc>Cấp độ kỹ năng Trận pháp của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trận pháp của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_70">
+			<Desc>Tăng cấp độ kỹ năng khai thác lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Khai thác của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_71">
+			<Desc>Tăng cấp độ kỹ năng khai thác lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Khai thác của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_72">
+			<Desc>Tăng cấp độ kỹ năng Khai thác của bạn lên 1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Khai thác của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_73">
+			<Desc>Tăng cấp độ kỹ năng trồng trọt của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trồng trọt của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_74">
+			<Desc>Tăng cấp độ kỹ năng trồng trọt của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trồng trọt của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_75">
+			<Desc>Cấp độ kỹ năng Trồng trọt của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Trồng trọt của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_76">
+			<Desc>Tăng cấp độ kỹ năng xây dựng của bản thân lên +1.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xây dựng của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_77">
+			<Desc>Tăng cấp độ kỹ năng xây dựng của bản thân lên +2.</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xây dựng của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_78">
+			<Desc>Cấp độ kỹ năng Xây dựng của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Xây dựng của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_79">
+			<Desc>Kỹ năng Nấu ăn Cá nhân +1</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Nấu ăn của [NPC] +1</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_80">
+			<Desc>Cấp độ kỹ năng nấu ăn của bản thân +2</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Nấu ăn của [NPC] +2</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_81">
+			<Desc>Cấp độ kỹ năng Nấu ăn của bản thân +1 (tăng giới hạn).</Desc>
+			<SpecialDesc>Cấp độ kỹ năng Nấu ăn của [NPC] +1 (tăng giới hạn)</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_82">
+			<Desc>Tăng Sức Hấp Dẫn của bản thân lên 10%.</Desc>
+			<SpecialDesc>Sức Hấp Dẫn của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_83">
+			<Desc>Tăng Sức Hấp Dẫn của bản thân lên 20%.</Desc>
+			<SpecialDesc>Sức Hấp Dẫn của [NPC] tăng 20%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_84">
+			<Desc>Tăng Sức Hấp Dẫn của bản thân lên 30%.</Desc>
+			<SpecialDesc>Sức Hấp Dẫn của [NPC] tăng 30%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_85">
+			<Desc>Tăng Trí Thông Minh của bản thân lên 10%.</Desc>
+			<SpecialDesc>Trí Thông Minh của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_86">
+			<Desc>Tăng Trí Thông Minh của bản thân lên 20%.</Desc>
+			<SpecialDesc>Trí Thông Minh của [NPC] tăng 20%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_87">
+			<Desc>Tăng Trí Thông Minh của bản thân lên 30%.</Desc>
+			<SpecialDesc>Trí Thông Minh của [NPC] tăng 30%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_88">
+			<Desc>Tăng Vận May của bản thân lên 10%.</Desc>
+			<SpecialDesc>Vận May của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_89">
+			<Desc>Tăng Vận May của bản thân lên 20%.</Desc>
+			<SpecialDesc>Vận May của [NPC] tăng 20%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_90">
+			<Desc>Tăng Vận May của bản thân lên 30%.</Desc>
+			<SpecialDesc>Vận May của [NPC] tăng 30%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_91">
+			<Desc>Tăng Nhận Thức của bản thân lên 10%.</Desc>
+			<SpecialDesc>Nhận Thức của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_92">
+			<Desc>Tăng Nhận Thức của bản thân lên 20%.</Desc>
+			<SpecialDesc>Nhận Thức của [NPC] tăng 20%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_93">
+			<Desc>Tăng Nhận Thức của bản thân lên 30%.</Desc>
+			<SpecialDesc>Nhận Thức của [NPC] tăng 30%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_94">
+			<Desc>Tăng Thể Chất của bản thân lên 10%.</Desc>
+			<SpecialDesc>Thể Chất của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_95">
+			<Desc>Tăng Thể Chất của bản thân lên 20%.</Desc>
+			<SpecialDesc>Thể Chất của [NPC] tăng 20%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_96">
+			<Desc>Tăng Thể Chất của bản thân lên 30%.</Desc>
+			<SpecialDesc>Thể Chất của [NPC] tăng 30%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_97">
+			<Desc>Tăng năm thuộc tính của bản thân lên 10%.</Desc>
+			<SpecialDesc>Năm thuộc tính của [NPC] tăng 10%</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_98">
+			<Desc>Cải thiện khả năng làm việc liên quan đến thầy thuốc của bản thân</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến chữa bệnh của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_99">
+			<Desc>Tăng khả năng làm công việc mổ xẻ của bạn.</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến mổ xẻ của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_100">
+			<Desc>Cải thiện khả năng làm việc liên quan đến nấu ăn của bản thân</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến nấu ăn của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_101">
+			<Desc>Cải thiện khả năng làm việc liên quan đến xây dựng của bản thân</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến xây dựng của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_102">
+			<Desc>Tăng khả năng làm công việc khai thác của bạn.</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến khai thác của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_103">
+			<Desc>Cải thiện khả năng làm việc liên quan đến nhiệm vụ tạp vụ của bản thân</Desc>
+			<SpecialDesc>Khả năng làm việc liên quan đến lao động chân tay của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_104">
+			<Desc>Tăng cường khả năng chịu đựng nhiệt độ cực cao.</Desc>
+			<SpecialDesc>[NPC] trở nên chịu nhiệt tốt hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_105">
+			<Desc>Tăng khả năng chịu đựng lạnh cực độ cá nhân.</Desc>
+			<SpecialDesc>[NPC] trở nên chịu lạnh tốt hơn</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_106">
+			<Desc>Tăng cường khả năng Luyện Đan tổng thể.</Desc>
+			<SpecialDesc>Khả năng liên quan đến luyện đan của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_108">
+			<Desc>Tăng cường khả năng Chế Tạo Pháp Khí tổng thể.</Desc>
+			<SpecialDesc>Khả năng liên quan đến chế tạo pháp khí của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_110">
+			<Desc>Tăng khả năng làm công việc thủ công mỹ nghệ của bạn.</Desc>
+			<SpecialDesc>Khả năng liên quan đến thủ công mỹ nghệ của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_111">
+			<Desc>Cải thiện khả năng làm việc liên quan đến trồng trọt của bản thân</Desc>
+			<SpecialDesc>Khả năng liên quan đến trồng trọt của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_112">
+			<Desc>Tăng cường khả năng Mạo Hiểm tổng thể.</Desc>
+			<SpecialDesc>Khả năng liên quan đến mạo hiểm của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+		<Text Name="Mutation_Effect_Unstable_Modifier_113">
+			<Desc>Tăng cường khả năng Trùng Tu tổng thể.</Desc>
+			<SpecialDesc>Khả năng liên quan đến trùng tu cơ thể của [NPC] đã được cải thiện</SpecialDesc>
+		</Text>
+	</List>
+</Texts>

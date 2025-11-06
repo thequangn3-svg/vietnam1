@@ -1,0 +1,19 @@
+<Texts Type="Other">
+	<List>
+		<Text Name="Mutation_Extent_Shallow">
+			<DisplayName>Hỗn Loạn (Turbulent)</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn (chaos effect) biến mất sau khi số lần kích hoạt của nó được dùng hết.</Desc>
+			<ExpireDesc>{0} lần.</ExpireDesc>
+		</Text>
+		<Text Name="Mutation_Extent_Middle">
+			<DisplayName>Âm Dương (Yin Yang)</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn mờ dần sau 112 ngày.</Desc>
+			<ExpireDesc>{0} ngày.</ExpireDesc>
+		</Text>
+		<Text Name="Mutation_Extent_Deep">
+			<DisplayName>Vĩnh Hằng (Constant)</DisplayName>
+			<Desc>Hiệu ứng hỗn loạn có hiệu lực vĩnh viễn trong thế giới này.</Desc>
+			<ExpireDesc>Vĩnh viễn</ExpireDesc>
+		</Text>
+	</List>
+</Texts>

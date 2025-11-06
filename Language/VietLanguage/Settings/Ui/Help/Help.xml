@@ -1,0 +1,2896 @@
+<Helps><List>
+	<Help Name="XC1">
+  <Title>Tất cả cơ hội kỳ ngộ</Title>
+  <Text>[img]ui/Help/001[/img]</Text>
+</Help>
+<Help Name="XC2">
+  <Title>Sản vật tại tất cả địa điểm</Title>
+  <Text>[img]ui/Help/001[/img]</Text>
+</Help>
+<Help Name="XC3">
+  <Title>Chiến lược chi tiết</Title>
+  <Text>[img]ui/Help/001[/img]</Text>
+</Help>
+<Help Name="XC5">
+  <Title>Tham khảo chỉ số thường dùng</Title>
+  <Text>[img]ui/Help/001[/img]</Text>
+</Help>
+
+	<Help Name="XC1YDX1" Root="XC1">
+  <Title>Loại thông thường</Title>
+  <Text>
+  <![CDATA[
+  Một, Hộp đá Thái Nhất  
+  Địa điểm: Thôn Nam Bình  
+  Ngày kích hoạt: 16  
+  Mô tả: Nghe nói thợ săn ở thôn Nam Bình phát hiện một thi thể tại chân núi Nguyệt Luân, trên người mang theo một hộp đá, không bị lửa hay nước phá hủy, vô cùng thần dị.  
+  Nhận được:  
+   Bí tịch: Quần Tiên Lục: Quyển 1 ×1  
+   Bí tịch: Tục Thế Tiên Phương ×1  
+   Bí tịch: Lục Sắc Ngũ Phương Thần Phù Kim Thư ×1  
+   Ngũ Linh Tán ×11  
+   Thông Mạch Tán ×12  
+   Huyền Phẫn Trọng Sinh Đan ×1  
+   Tinh Tủy ×1  
+
+  Hai, Trở lại Thái Nhất  
+  Địa điểm: Thái Nhất Môn  
+  Ngày kích hoạt: 21  
+  Mô tả: Đã hơn nửa tháng trôi qua, không biết hung thủ hủy diệt Thái Nhất Môn đã rời đi chưa. Có lẽ có thể quay lại xem có manh mối nào không.  
+  Nhận được:  
+   Bí tịch: 5 công pháp Thái Nhất Môn  
+
+  Ba, Đạo thống xuất thế  
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 5 ngày (khác nhau theo độ khó, giá trị mặc định tính theo bản đồ thường, về sau không lặp lại)  
+  Mô tả: Nghe nói ban ngày có sao rơi, hoa sen vàng mọc lên từ đất, nghi có đạo thống của tiền bối tiên nhân sắp xuất thế, khiến tu sĩ bốn phương tụ hội.  
+  Mô tả kết thúc: Một tu sĩ thần bí đã nhận được đạo thống của tiền bối.  
+  [color=#2E589A]  
+  Sự kiện này có tổng cộng 6 loại, tương ứng 6 công pháp:
+  《Kỷ Dần Cửu Xung Đa Bảo Chân Giải》, 《Thất Sát Kiếm Quyết》, 《Ngọc Thanh Tiên Pháp》, 《Trộm Trời Quyết》, 《Cửu Chuyển Kim Đan Chi Chỉ》, 《Thái Thượng Vô Tình Đạo》
+
+  Có 2 cách lấy:
+  1. Cưỡng đoạt: yêu cầu tu vi Nguyên Thần kỳ và cơ duyên đủ cao. Thất bại sẽ giảm uy danh môn phái và bị thương.
+  2. Nhận truyền thừa: thuộc tính cá nhân phù hợp yêu cầu công pháp. Không đạt sẽ bị từ chối.
+
+  Yêu cầu các công pháp:  
+  《Kỷ Dần Cửu Xung Đa Bảo Chân Giải》: Thần thức cao, ngộ tính cao, cơ duyên trung bình  
+  《Thất Sát Kiếm Quyết》: Thần thức cao, căn cốt cao, cơ duyên trung bình  
+  《Ngọc Thanh Tiên Pháp》: Cơ duyên cao, ngộ tính cao, thần thức trung  
+  《Trộm Trời Quyết》: Căn cốt cao, cơ duyên trung bình  
+  《Cửu Chuyển Kim Đan Chi Chỉ》: Thần thức cao, căn cốt cao, ngộ tính cao  
+  《Thái Thượng Vô Tình Đạo》: Mị lực cao, ngộ tính và thần thức trung bình  
+  [/color]
+
+  Bốn, Pháp hội Côn Lôn  
+  Địa điểm: Côn Lôn  
+  Số lần kích hoạt: Không giới hạn  
+  Ngày kích hoạt: 112  
+  Thời gian kéo dài: 7 ngày  
+  Thời gian giữa các lần: 112 ngày  
+  Mô tả: Nghe nói pháp hội Côn Lôn tổ chức mỗi năm một lần, kéo dài 7 ngày. Các môn phái bất kể chính tà đều cử đại diện ưu tú nhất đến Côn Lôn luận đạo tranh tiên.  
+  [color=#2E589A]  
+  Nội dung cụ thể:
+  Có thể save trước khi nhân vật đến tham dự, không hài lòng có thể load lại.
+
+  ▶ Luận đạo đỉnh chính:
+  - Ngộ tính ≥ 6, tu vi tối thiểu Kim Đan  
+  - Thưởng: 《Ngọc Thanh Tiên Pháp》. Nếu đã có sẽ tặng 1 viên Thiên Đạo Thần Đan  
+
+  ▶ Luyện bảo Long Huyệt:
+  - Kỹ năng luyện khí ≥ 15  
+  - Thưởng: 《Kỷ Dần Cửu Xung Đa Bảo Chân Giải》. Nếu đã có, tặng một pháp bảo quý của Ngọc Hư Cung  
+
+  ▶ Hội Đan Dao Dao Trì:
+  - Kỹ năng luyện đan ≥ 15  
+  - Thưởng: 《Cửu Chuyển Kim Đan Chi Chỉ》. Nếu đã có, tặng 1 hồ lô Đạo Hóa Thần Đan  
+
+  ▶ Đấu kiếm Xích Lâu:
+  - Kỹ năng ngự khí ≥ 15  
+  - Thưởng: 《Thất Sát Kiếm Quyết》. Nếu đã có, tặng 1 viên Thiên Đạo Thần Đan  
+
+  ▶ Đấu pháp U Hư:
+  - Kỹ năng thuật pháp ≥ 15  
+  - Thưởng: 《Thái Thượng Vô Tình Đạo》. Nếu đã có, tặng 1 viên Thiên Đạo Thần Đan  
+  [/color]
+
+  Năm, Đại hội Tiên Duyên  
+  Địa điểm: Các đại thành  
+  Số lần kích hoạt: Không giới hạn  
+  Ngày kích hoạt: 80  
+  Thời gian kéo dài: 7  
+  Thời gian giữa các lần: 112  
+  Mô tả: Đại hội Tiên Duyên tổ chức mỗi năm, các môn phái hội tụ để thu nhận đệ tử có tư chất. Khi đó anh tài khắp thiên hạ tụ hội.  
+  Mô tả kết thúc: Đại hội Tiên Duyên kết thúc  
+  [color=#2E589A]
+  Chiêu mộ đệ tử, số lượng tùy thuộc vào uy danh môn phái:
+  0–1000: ≥ 3 người  
+  1000–5000: ≥ 5 người  
+  5000–10000: ≥ 7 người  
+  10000–40000: ≥ 9 người  
+  >40000: ≥ 15 người
+  [/color]
+
+  Sáu, Tung tích cổ thư  
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3  
+  Mô tả: Nghe nói một người phàm phát hiện sách quý bị thất truyền trong một ngôi mộ cổ, nhưng sau đó lại bị lưu lạc không rõ tung tích.  
+  Mô tả kết thúc: Cuốn sách bị người khác đoạt lấy trước.  
+  Yêu cầu chính: Cơ duyên  
+  [color=#2E589A]Có thể nhận ngẫu nhiên bí tịch — cơ duyên và cảnh giới càng cao càng dễ lấy.[/color]
+
+  Bảy, Bí tịch lộ diện  
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3  
+  Mô tả: Nghe nói có tu sĩ phát hiện dấu tích bí tịch cổ tiên nhân để lại.  
+  Mô tả kết thúc: Một tu sĩ thần bí có vận khí cực tốt đã đoạt được bí tịch thất truyền.  
+  Yêu cầu chính: Nếu chọn đánh nhau yêu cầu Kim Đan; nếu chọn chờ thời cơ cần cơ duyên  
+  [color=#2E589A]Có thể nhận bí tịch ngẫu nhiên[/color]
+
+  Tám, Lệnh Tiên Kiếm & tung tích Ma Giáo  
+  Địa điểm: Thục Sơn  
+  Số lần kích hoạt: 1  
+  Ngày kích hoạt: 88  
+  Thời gian kéo dài: 58  
+  Mô tả: Nghe đồn 17 tên tàn dư Thiên Hồn Giáo vượt ngục khỏi Kiếm Lao Thục Sơn. Thục Sơn phát động Lệnh Tiên Kiếm chiêu mộ tu sĩ trừ yêu, sẽ trọng thưởng.  
+  Mô tả kết thúc: 17 tên tàn dư đã bị tiêu diệt hoàn toàn  
+  [color=#2E589A]
+  – Giết theo yêu cầu: nhận 1 pháp bảo phi kiếm ngẫu nhiên (thường không quý) và Nhập Định Thuật  
+  – Tha cho chạy: nhận bí tịch Đại Pháp Sưu Hồn (khuyên chọn Sưu Hồn)  
+  [/color]
+
+  Chín, Tung tích Ma Giáo  
+  Địa điểm: Trung Nguyên  
+  Số lần kích hoạt: 1  
+  Thời gian kéo dài: 4  
+  Mô tả: Nghe nói tàn dư Thiên Hồn Giáo chạy đến Trung Nguyên để hấp thu linh hồn người mạnh nhằm tu luyện ma công, có thể lợi dụng để lập bẫy tiêu diệt.  
+  Mô tả kết thúc: Tàn dư Thiên Hồn Giáo đã biến mất hoàn toàn  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC1YDX2" Root="XC1">
+  <Title>Hành tung chính phái</Title>
+  <Text>
+  <![CDATA[
+  Hành tung chính phái  
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3 ngày  
+  
+  (1)  
+  Mô tả: Nghe nói có đệ tử [chính phái] đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử chính phái đã rời đi.  
+  Yêu cầu: Trúc Cơ kỳ  
+  
+  (2)  
+  Mô tả: Nghe nói có đệ tử [tinh anh] chính phái đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử chính phái đã rời đi.  
+  Yêu cầu: Kết Đan kỳ  
+  
+  (3)  
+  Mô tả: Nghe nói có trưởng lão chính phái đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử chính phái đã rời đi.  
+  Yêu cầu: Kim Đan kỳ  
+  
+  [color=#2E589A]Chỉ có thể trợ giúp, tăng hảo cảm với chính phái và nhận một chút tu vi[/color]
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC1YDX3" Root="XC1">
+  <Title>Hành tung tà phái</Title>
+  <Text>
+  <![CDATA[
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3 ngày  
+  
+  (1)  
+  Mô tả: Nghe nói có đệ tử tà phái đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử tà phái đã rời đi.  
+  Yêu cầu: Trúc Cơ kỳ  
+  
+  (2)  
+  Mô tả: Nghe nói có đệ tử [tinh anh] tà phái đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử tà phái đã rời đi.  
+  Yêu cầu: Kết Đan kỳ  
+  
+  (3)  
+  Mô tả: Nghe nói có trưởng lão tà phái đang xuất hiện, dường như có mục đích gì đó.  
+  Mô tả kết thúc: Đệ tử tà phái đã rời đi.  
+  Yêu cầu: Kim Đan kỳ  
+  
+  [color=#2E589A]Chỉ có thể ngăn chặn, giảm hảo cảm với một tà phái, đồng thời tăng một ít tu vi[/color]
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC1YDX4" Root="XC1">
+  <Title>Pháp bảo xuất thổ</Title>
+  <Text>
+  <![CDATA[
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3 ngày  
+
+  (1)  
+  Mô tả: Gần đây ban đêm thường thấy ánh sáng kỳ lạ, nghe nói có pháp bảo [thất lạc] xuất thế.  
+  Mô tả kết thúc: Pháp bảo đã bị người khác đoạt được.  
+  Lợi ích: Nhận pháp bảo ngẫu nhiên cấp 4~8, giảm 20 hảo cảm với một môn phái  
+
+  (2)  
+  Mô tả: Gần đây thường thấy ánh sáng bắn thẳng lên trời, nghe nói có pháp bảo [trân quý] sắp xuất thế.  
+  Mô tả kết thúc: Pháp bảo đã bị người khác đoạt được.  
+  Yêu cầu: Kết Đan kỳ  
+  Lợi ích: Nhận pháp bảo ngẫu nhiên cấp 8~11, giảm 20 hảo cảm với một môn phái  
+
+  (3)  
+  Mô tả: Gần đây phong vân hội tụ, thiên địa biến động, nghe nói có [tiền cổ chí bảo] sắp xuất thế.  
+  Mô tả kết thúc: Pháp bảo đã bị người khác đoạt được.  
+  Lợi ích: 95% nhận pháp bảo ngẫu nhiên cấp 4~12, 5% nhận một phôi linh bảo bí tàng, giảm 25 hảo cảm với một môn phái  
+
+  (4)  
+  Mô tả: Gần đây phong vân hội tụ, thiên địa biến động, nghe nói có [tiền cổ chí bảo] sắp xuất thế. Do ảnh hưởng của phong ấn, khu vực xung quanh rơi vào cực hàn tuyệt địa (-150℃), không thể tiếp cận.  
+  Mô tả kết thúc: Pháp bảo đã bị người khác đoạt được.  
+  Lợi ích: Như trên  
+
+  (5)  
+  Mô tả: Gần đây phong vân hội tụ, thiên địa biến động, nghe nói có [tiền cổ chí bảo] sắp xuất thế. Do ảnh hưởng của phong ấn, khu vực xung quanh hóa thành hỏa ngục tuyệt địa (500℃), không thể tiếp cận.  
+  Mô tả kết thúc: Pháp bảo đã bị người khác đoạt được.  
+  Lợi ích: Như trên  
+
+  [color=#2E589A]Có thể nhận pháp bảo ngẫu nhiên, xác suất pháp bảo phẩm chất cao sẽ tăng dần. Nếu không đủ khả năng chịu nhiệt độ, sẽ không thể tiến vào. Có tùy chọn cưỡng đoạt, yêu cầu cảnh giới Kim Đan trở lên. Nếu cơ duyên cao có thể lựa chọn chờ thời cơ.[/color]
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC1YDX5" Root="XC1">
+  <Title>Động phủ xuất thế</Title>
+  <Text>
+  <![CDATA[
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 3 ngày  
+
+  (1)  
+  Mô tả: Nghe nói có động phủ của tán tiên tiền cổ không rõ danh tính vừa mới xuất thế.  
+  Mô tả kết thúc: Động phủ tiên nhân đã hiện thế, bí bảo bên trong đã bị các tu sĩ tìm đến tranh đoạt.  
+  Yêu cầu: Cơ duyên  
+
+  (2)  
+  Mô tả: Nghe nói có động phủ của tán tiên tiền cổ vừa xuất thế. Bên trong có cấm pháp bảo hộ, bị bao phủ bởi hàn khí (-150℃), kẻ không đủ khả năng chống lạnh chắc chắn tử vong khi tiến vào.  
+  Mô tả kết thúc: Động phủ tiên nhân đã hiện thế, bí bảo bên trong đã bị các tu sĩ tìm đến tranh đoạt.  
+  Yêu cầu: Cơ duyên, khả năng chống lạnh  
+
+  (3)  
+  Mô tả: Nghe nói có động phủ của tán tiên tiền cổ vừa xuất thế. Bên trong có cấm pháp bảo hộ, tràn ngập chân hỏa (500℃), kẻ không đủ khả năng chống nóng chắc chắn tử vong khi tiến vào.  
+  Mô tả kết thúc: Động phủ tiên nhân đã hiện thế, bí bảo bên trong đã bị các tu sĩ tìm đến tranh đoạt.  
+  Yêu cầu: Cơ duyên, khả năng chống nóng  
+
+  (4)  
+  Mô tả: Nghe nói có động phủ của tán tiên tiền cổ vừa xuất thế. Chủ nhân động phủ là đại sư luyện khí, bên trong thiết lập vô số cơ quan và cấm pháp bằng kỹ thuật luyện khí. Không tinh thông đạo luyện khí sẽ khó mà tiến sâu.  
+  Mô tả kết thúc: Động phủ tiên nhân đã hiện thế, bí bảo bên trong đã bị các tu sĩ tìm đến tranh đoạt.  
+  Yêu cầu: Kỹ năng luyện khí  
+
+  (5)  
+  Mô tả: Nghe nói có động phủ của tán tiên tiền cổ vừa xuất thế. Chủ nhân động phủ là đại sư luyện đan, bên trong thiết lập vô số cơ quan và cấm pháp bằng kỹ thuật luyện đan. Không tinh thông đạo luyện đan sẽ khó mà tiến sâu.  
+  Mô tả kết thúc: Động phủ tiên nhân đã hiện thế, bí bảo bên trong đã bị các tu sĩ tìm đến tranh đoạt.  
+  Yêu cầu: Kỹ năng luyện đan  
+
+  [color=#2E589A]Có thể nhận ngẫu nhiên bí tịch, pháp bảo, bảo vật. Xác suất nhận vật phẩm phẩm chất cao tăng dần. Yêu cầu tương tự như sự kiện pháp bảo xuất thổ.[/color]
+  ]]>
+ </Text>
+</Help>
+  <Help Name="XC1YDX6" Root="XC1">
+  <Title>Thần thông xuất thế</Title>
+  <Text>
+  <![CDATA[
+  Địa điểm: Toàn bản đồ  
+  Số lần kích hoạt: Không giới hạn  
+  Thời gian kéo dài: 5 ngày  
+
+  (1)  
+  Mô tả: Nghe nói gần đây có Long Nhai thạch khắc được khai quật, nghi là thần thông thượng cổ bị thất lạc xuất thế.  
+  Mô tả kết thúc: Một tu sĩ thần bí đã đoạt được thần thông kỳ bí này.  
+  Yêu cầu: Ngộ tính  
+
+  (2)  
+  Mô tả: Nghe nói gần đây có Long Nhai thạch khắc được khai quật, nghi là thần thông thượng cổ bị thất lạc xuất thế. Tuy nhiên do bị thiên địa khí cơ can thiệp, khu vực xuất thổ bị bao phủ bởi băng hàn cực độ (-150℃).  
+  Mô tả kết thúc: Một tu sĩ thần bí đã đoạt được thần thông kỳ bí này.  
+  Yêu cầu: Ngộ tính, chịu lạnh  
+
+  (3)  
+  Mô tả: Nghe nói gần đây có Long Nhai thạch khắc được khai quật, nghi là thần thông thượng cổ bị thất lạc xuất thế. Tuy nhiên do bị thiên địa khí cơ can thiệp, khu vực xuất thổ bị bao trùm bởi chân hỏa (500℃), nóng rực khó chịu.  
+  Mô tả kết thúc: Một tu sĩ thần bí đã đoạt được thần thông kỳ bí này.  
+  Yêu cầu: Ngộ tính, chịu nóng  
+
+  [color=#2E589A]Có thể nhận được thần thông ngẫu nhiên (kỹ năng chủ động), yêu cầu như trên[/color]
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC1YDX7" Root="XC1">
+  <Title>Bí văn kho báu</Title>
+  <Text>
+  <![CDATA[
+  (1)  
+  Địa điểm: Nam Hoang – Cốc Trùng  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày (sự kiện này kéo dài đến khi hoàn thành)  
+  Mô tả: Theo ghi chép trong 《Du Ký Ngự Phong Tử: Quyển 6》, năm xưa Hỗn Nguyên Tổ Sư bị sáu phái Ma Đạo bao vây tại Cốc Trùng Nam Hoang mà mất tích, chí bảo theo người cũng thất lạc tại nơi này.  
+  Yêu cầu: Tu luyện Bắc Đẩu Động Tâm Kiếp Pháp  
+
+  (2)  
+  Địa điểm: Hợp Hoan Đảo  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày  
+  Mô tả: Theo 《Thập Dị Lục: Hạ Quyển》, Hợp Hoan Đảo là phần thân xác còn lại sau khi Thái Cổ Tổ Long phi thăng. Đầm Độc Long trên đảo được cho là nơi tọa lạc Tử Phủ của Tổ Long – bên trong có động thiên khác.  
+  Yêu cầu: Huyết mạch Long  
+  Thức tỉnh huyết mạch Long: +3 căn cốt, +2 thần thức, tăng 25% giới hạn linh khí cơ bản  
+
+  (3)  
+  Địa điểm: Luyện Đan Phong  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày  
+  Mô tả: Theo 《Du Ký Ngự Phong Tử: Quyển 1》, dưới di tích động phủ Y Tiên tại Luyện Đan Phong có một khu vực nội phủ thần bí – thật giả chưa rõ.  
+  Yêu cầu: Kỹ năng luyện đan  
+
+  (4)  
+  Địa điểm: Đại Mạc  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày  
+  Mô tả: Theo 《Vân Tập Bí Lục: Đại Mạc Biên》, vùng Đại Mạc là do sao băng rơi xuống đất từ thời Thái Cổ tạo thành. Nơi sao rơi được hậu nhân gọi là Hỏa Huyệt.  
+  Yêu cầu: Kháng nhiệt > 900  
+
+  (5)  
+  Địa điểm: Ngũ Liên Sơn  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày  
+  Mô tả: Theo 《Thập Dị Lục: Thượng Quyển》, dưới Thiên Trì của Ngũ Liên Sơn có nơi từng là nơi bế quan của Thần Nông Đế – bản ghi có cả bản đồ chi tiết, rất đáng để khám phá.  
+  Yêu cầu: Cơ duyên và ngộ tính đều ≥ 6  
+
+  (6)  
+  Địa điểm: Hắc Sơn  
+  Số lần kích hoạt: 1 lần (cần lĩnh ngộ sách liên quan)  
+  Thời gian kéo dài: 999 ngày  
+  Mô tả: Theo 《Du Ký Ngự Phong Tử: Quyển 2》, trong Rừng Gai Nghìn Nhánh dưới Hắc Sơn từng bị phong ấn một Thiên Ma. Nếu làm theo bí pháp có thể giao tiếp với Thiên Ma và lĩnh hội một môn thần thông.  
+  Yêu cầu: Không có
+  ]]>
+  </Text>
+</Help>
+
+
+<Help Name="XC2YDX1" Root="XC2">
+  <Title>Thục Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất 4 loại khoáng thạch gồm Sắt, Hàn Tinh, Đồng Hỏa và Huyền Thiết. Nếu đạt 1200 hảo cảm với Thanh Liên Kiếm Tông sẽ nhận được Thanh Tố Kiếm (thuộc tính Kim). Nếu đạt 1200 hảo cảm với các môn phái khác, khi lịch luyện sẽ được Chưởng Môn tặng pháp bảo, các trưởng lão khác sẽ tặng đan dược ngẫu nhiên.  
+
+  Vách Ngưng Bích: Một trong những nơi có Linh Căn Hỏa. Nếu có hảo cảm cao với môn phái Thục Sơn, có thể xin Linh Căn. Linh căn cần thời gian để trưởng thành. Ngoài ra, Linh Căn Hỏa dã ngoại nằm tại Hỏa Huyệt Đại Mạc.  
+  Lịch luyện tại đây ra nhiều Đồng Hỏa và Huyền Thiết – là nơi farm Huyền Thiết rất hiệu quả.  
+
+  Động Ngọc Tuyền: Chỉ những người có thuộc tính Hỏa mới vào được để lấy Địa Mẫu Linh Dịch. Nếu Cơ duyên ≥ 5 thì có tỉ lệ lấy được; nếu ≥ 8 thì chắc chắn lấy được. Đây là đạo cụ nâng cao phẩm chất kết đan cho nhân vật mạnh nhất giai đoạn đầu.  
+
+  Động Phi Lôi: Hiện tại chỉ có cốt truyện, nói rằng liên quan đến núi Thanh Liên, nhưng nếu mang theo bản đồ Tứ Tượng Che Trời tới thì chỉ nhận được “đang cập nhật”… đành chờ thêm vậy.  
+
+  Động Tán Hà: Nơi tu luyện thuộc tính Hỏa (có thể dùng người có thuộc tính Thổ để tăng tu vi).  
+  Các nơi tu luyện khác:  
+  - Trung Nguyên: Núi Bình Đỉnh (Thủy)  
+  - Đại Mạc: Ảo Sa Nguyên (Kim)  
+  - Đan Hà: Động Thượng Thanh (Mộc)  
+  - Hắc Sơn: Rừng Gai Ngàn Nhánh (Hỏa)  
+
+  Kiếm Mộ: Nếu hảo cảm với Thục Sơn ≥ 600 và nhân vật có kỹ năng Ngự Khí ≥ cấp 15 thì sẽ nhận được một thanh pháp bảo phi kiếm có thuộc tính tương sinh tốt nhất, phẩm chất tối thiểu cấp 9, mỗi người chỉ nhận được một lần. Nếu Ngự Khí không đạt cấp 15 sẽ bỏ lỡ cơ hội.  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Vách Ngưng Bích: Chu Quả ×1, Quặng Đồng Hỏa  
+  Động Ngọc Tuyền: Địa Mẫu Linh Dịch ×1, Cửu Chuyển Kim Đan ×1, Thạch Tủy, Ngọc Tủy  
+  Động Phi Lôi: Yêu thú Kết Đan kỳ ×1, Thanh Tâm Đan ×4  
+  Động Tán Hà: Tinh Thỏi Hỏa ×1, Thỏi Đồng Hỏa, Quặng Đồng Hỏa số lượng lớn  
+  Kiếm Mộ: Kiếm ×11 [color=#2E589A]Chạm vào Tháp Trấn Kiếm để nhận được 【Pháp Bảo – Long Dực (Hỏa)】[/color]
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX2" Root="XC2">
+  <Title>Ngũ Liên Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Tử Chi, Tuyền Trường Sinh  
+  Nếu hảo cảm với Động Thiên Tê Hà đạt 1200, sẽ nhận được Hàn Chức Ngũ Vân Phiến; tiếp tục lịch luyện tại núi chính có thể được pháp bảo ngẫu nhiên, 9 viên Ninh Phách hoặc 1 viên Linh Tinh.  
+
+  Thiên Trì: Nếu thuộc tính Kim ≥ 8 và Cơ duyên ≥ 8 sẽ chắc chắn nhận được Tuyền Trường Sinh. Sau khi mở khóa Bí văn 《Giải thích Thập Dị Lục · Thượng Quyển》, nếu Cơ duyên + Ngộ tính > 10, hoặc 1 trong 2 ≥ 8, hoặc cả hai ≥ 5.5 sẽ có thể kích hoạt thành công.  
+  Nhận được: Quả Lang Nha ×3, Dây Mộc Khô ×3, Chu Quả ×3, Kim Liên Ngũ Sắc ×3, Chất Hoàng Tinh ×3  
+
+  Rừng Mộc Bạch:  
+  – Nếu đạt Kim Đan kỳ và học được Pháp “Thuật Gọi Mưa” hoặc đạt Nguyên Thần kỳ và học được “Thuật Cầu Mưa” hoặc “Thuật Gọi Mưa” có thể nhận được Kiếm Mộc Vũ và Ngọc Thạch Bạch.  
+  – Nếu không ai trang bị Kiếm Mộc Vũ, sẽ gây ra mưa vô hạn, giúp tăng độ phì nhiêu của toàn bộ đất đai và ảnh hưởng phong thủy hệ Thủy trong môi trường. Có thể biến vùng linh địa hoang phế trở lại thành nơi tu luyện quý giá.  
+  – Ngọc Thạch Bạch khi mang theo giúp tăng khả năng hồi phục cơ thể.
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Thiên Trì: Tuyền Trường Sinh ×1  
+  Rừng Mộc Bạch: Một trong những nơi có Mộc linh căn, Kim Đan Tái Tạo ×1, Đan Lý Khí
+  ]]>
+
+  </Text>
+</Help>
+	<Help Name="XC2YDX3" Root="XC2">
+  <Title>Cửu Hoa Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất đá Đại Lý, Ngọc Thạch, Tủy Đá, Tủy Ngọc và Thần Ngọc Thiên Lăng – là nơi farm Thần Ngọc Thiên Lăng hiệu quả, cũng là một trong những địa điểm đề cử để thu thập Tử Chi.  
+  Nếu hảo cảm với Tông phái Tử Tiêu đạt 1200 sẽ nhận được Vòng Tay Tử Hà Tỏa Vân (thuộc tính Mộc).  
+
+  Vực Tiềm Long + Vách Kê Phụng: Hai địa điểm này là một tổ hợp sự kiện. Nếu nhân vật có Ngộ tính ≥ 8, đến Vực Tiềm Long trước rồi sau đó đến Vách Kê Phụng sẽ nhận được Long Phụng Bảo Điển — một công pháp tăng 5 chỉ số chính (trừ Cơ duyên).  
+
+  Thôn Cửu Hoa: Sản xuất Ngọc Thạch, Tủy Ngọc và Tủy Đá  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Vực Tiềm Long: Hồng Sâm, Nhân Sâm — sau khi nhân vật ăn xong và đi đại tiện, chạm vào bia đá sẽ nhận được Sa Thiên Long ×9, cùng 2 pháp bảo chế từ Sa Thiên Long  
+  Vách Kê Phụng: Lông Lửa Nóng Bỏng ×4, Gỗ Thần Ngô Đồng ×2  
+  Thôn Cửu Hoa: Ngọc Thạch, Gạch Ngọc Thạch, Tủy Ngọc  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX4" Root="XC2">
+  <Title>Đan Hà Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Hồng Sâm, Nhân Sâm  
+  Nếu hảo cảm với Động Thiên Đan Hà đạt 1200 sẽ nhận được Hồng Vân Thần Sa (thuộc tính Thổ). Tiếp tục lịch luyện tại núi chính có thể nhận được pháp bảo ngẫu nhiên hoặc 3 viên Linh Phách.  
+
+  Ngũ Long Trì: Nơi có Linh Căn Thủy, nếu có hảo cảm cao với môn phái có thể xin được Kim Liên Ngũ Sắc. Linh thực cần thời gian để trưởng thành.  
+  – Ngoài ra, nơi có Linh Căn Thủy dã ngoại là Đàm Ngọc Tinh tại Đại Tuyết Nguyên.  
+  – Lịch luyện tại đây có thể thu hoạch Ngó Sen.  
+
+  Động Thượng Thanh: Nơi tu luyện thuộc tính Thủy (có thể dùng người có thuộc tính Mộc để tăng tu vi).  
+
+  Vách Tuyệt Đan Hà: Nếu có thuộc tính Mộc hoặc Thủy, đạt cảnh giới Kết Đan trở lên và Ngộ tính ≥ 6, có thể nhận được bí tịch “Tùng Ảnh Thiên Hạ”, tăng uy lực pháp thuật.  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Vách Tuyệt Đan Hà: Ninh Phách ×6  
+  Ngũ Long Trì: Kim Liên Ngũ Sắc ×1  
+  Động Thượng Thanh: Thông Thiên Hoàn ×1, Đan Bích Cốc, Ngũ Linh Tán  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX5" Root="XC2">
+  <Title>Long Hổ Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Gỗ Thô, Gỗ Linh Kim Ti, Gỗ Thần Ngô Đồng.  
+  Nếu hảo cảm với Chính Nhất Đạo đạt 1200 sẽ nhận được Bùa Thần Ngũ Lôi Trấn Ngục (thuộc tính Mộc).  
+
+  Thác Phi Lưu:  
+  – Nếu kỹ năng Ngự Khí ≥ 10 sẽ kích hoạt Kiếm Ý Phi Lưu, tăng uy lực pháp bảo.  
+  – Nếu kỹ năng Cảm Khí ≥ 10 sẽ kích hoạt Tâm Pháp Phi Lưu, tăng hiệu quả hồi khí.  
+  – Cả hai đều có thể kích hoạt nhiều lần.  
+
+  Rừng Thần Mộc: Là nơi có Linh Căn Mộc. Nếu có hảo cảm cao với môn phái, có thể xin Linh Căn. Linh thực cần thời gian để trưởng thành.  
+  – Lịch luyện tại đây có thể thu được Gỗ Thô, Gỗ Linh Kim Ti, Gỗ Thần Ngô Đồng.  
+  – Nơi có Linh Căn Mộc dã ngoại là Cốc Trùng Nam Hoang.  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Thác Phi Lưu: Hóa Kiếp Đan Tinh Tượng Tương Lai  
+  Rừng Thần Mộc: Ngó Sen, Gỗ Linh, Gỗ Linh Kim Ti, Nấm Kỳ Lạ  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX6" Root="XC2">
+  <Title>Hợp Hoan Đảo</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Địa Mẫu Linh Dịch, Tà Mạch Huyết Tuyền.  
+  Nếu hảo cảm với Hợp Hoan Phái đạt 1200 sẽ nhận được Chuông Hợp Hoan (thuộc tính Thổ).  
+
+  Đầm Độc Long:  
+  – Nếu thuộc tính Hỏa ≥ 8 và Cơ duyên ≥ 8 sẽ chắc chắn nhận được Tà Mạch Huyết Tuyền.  
+  – Sau khi mở khóa bí văn 《Thập Dị Lục · Hạ Quyển》, người có khả năng kháng hàn đến đây sẽ nhận được một số đan dược và vật phẩm.  
+  – Nếu có Huyết mạch Rồng sẽ kích hoạt ẩn tàng:  
+    • Tăng 3 điểm Căn cốt  
+    • Tăng 2 điểm Thần thức  
+    • Tăng vĩnh viễn 25% giới hạn Linh khí  
+    • Nhận thêm pháp bảo thuộc tính Thủy – Long Châu (Thánh khí bẩm sinh phẩm cấp 12)  
+    • Đề cử nhân vật: Luân Hồi Giả Sa Tăng, người có huyết mạch rồng + Thiên mệnh Chi Tử là phối hợp hoàn hảo.  
+
+  Biển Ly Hận:  
+  – Điều kiện kích hoạt:  
+    1. Cảnh giới Kim Đan kỳ, đồng thời Ngộ tính, Căn cốt và Thần thức đều ≥ 6 và có nhãn [Trí Chướng]  
+    hoặc  
+    2. Cảnh giới Kim Đan kỳ, Ngộ tính, Căn cốt, Thần thức ≥ 6 và đã học 【Bất Muội Chân Linh】 từ công pháp Trường Sinh Lục Đạo Luân Hồi Kinh  
+  – Phần thưởng:  
+    • Tạo Hóa Thần Đan ×1  
+    • Linh Đan Ngũ Cực ×2  
+    • Ngũ Độc Đan ×3  
+    • Thần Ngọc Thiên Lăng ×1  
+    • Kiếm Thần Thiên Khuyết (Pháp bảo kiếm thuộc tính Mộc, Thánh khí bẩm sinh phẩm cấp 12)  
+  – Nếu không đạt đầy đủ điều kiện, sẽ không nhận được bất kỳ vật phẩm nào.  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Đầm Độc Long: Địa Mẫu Linh Dịch ×1  
+  Biển Ly Hận: Không có [color=#2E589A] (Nếu mang theo buff [Người Yêu Đã Mất], chạm vào Bia Hận sẽ nhận được: Ngũ Độc Đan) [/color]
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX7" Root="XC2">
+  <Title>Đại Tuyết Nguyên</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Đại Tuyết Nguyên: Sản xuất Thần Ngọc Thiên Lăng, Hồng Sâm, Linh Thạch  
+  [color=#2E589A] Lịch luyện tại Đại Tuyết Nguyên có thể kích hoạt sự kiện “Bắt chước Dị Thú”, có tổng cộng 4 kết quả. Yêu cầu Thần thức (càng cao càng tốt) và năng lực chịu lạnh tối thiểu dưới -80℃. Các kết quả sẽ lần lượt tăng: sức mạnh pháp bảo, tốc độ hồi phục linh khí, tốc độ ngự kiếm phi hành và độ bền lá chắn. [/color]  
+
+  Nguyên Tuyết Phong: Sản xuất Khoáng Hàn Tinh – yêu cầu khả năng chịu lạnh đạt tiêu chuẩn. Hiệu suất khai thác gấp đôi Trấn Hàn Sơn (Giang Ngạn Vọng Dã), rất thích hợp để farm khoáng Hàn Tinh. Không có sự kiện đặc biệt.  
+
+  Cốc Thiên La: Sản xuất Hồng Sâm, Nhân Sâm  
+
+  Đàm Ngọc Tinh: [color=#2E589A] (Rất quan trọng) (Rất quan trọng) (Rất quan trọng) [/color]  
+
+  [color=#2E589A]Lần mở Rương Vàng đầu tiên[/color]  
+  Thời gian kích hoạt: Ngày 285 trong game, kéo dài 7 ngày. Nếu bỏ lỡ sẽ mất vĩnh viễn. 5 lựa chọn – chỉ chọn được một:
+
+  – Đuổi theo chiếc hộp sách xoay quanh phù văn:  
+    • Ngũ Đế Dược Điển (đơn phương của Ngũ Cực Linh Đan)  
+    • Đoạt Thiên Thư (đơn phương của Ngũ Độc – Ngũ Vận – Ngũ Khí Thần Đan)  
+    • Ngọc Hàm Tam Động (có Phù Động Thần, Phù Động Huyền, Phù Động Chân)  
+    • Kinh Phù Ngũ Khí Thần (có Phù Phân Ảnh Độn Không, Phù Ngũ Phương Linh Bảo, Phù Vạn Hóa Thừa Đan, Phù Thiên Tâm, Phù Ninh Tâm)  
+    • Văn Thư Phù Văn Đế: Phù Thái Dương, Thái Âm, Văn Xương, Vũ Xương, Thần Cần, Thiên Công, Phù Phong Nhiêu, Dược Vương  
+
+  – Đuổi theo 5 thanh phi kiếm xoắn ốc: Kiếm pháp bảo cấp 10: Kim Ngao, Bích Ô, Hắc Xà, Hỏa Phụng, Thổ Lân  
+
+  – Đuổi theo vòng tròn đen trắng chuyển động: 2 vòng tay pháp bảo cấp 12 – hỗn độn chước (Thánh phẩm)  
+
+  – Đuổi theo 6 viên đan dược phát ra ánh sáng tím: 6 viên Tạo Hóa Thần Đan  
+
+  – Đuổi theo đám mây đen tràn ngập oán khí: 81 viên U Phách  
+
+  [color=#2E589A]Lần mở Rương Vàng thứ hai[/color]  
+  Thời gian kích hoạt: Ngày 447 trong game, kéo dài 7 ngày. Có 3 lựa chọn:
+
+  – Đuổi theo hộp ngọc khắc Bát Quái:  
+    • Trận Tổng Cương – Hà Lạc Tiên Thiên Thần Trận  
+    • Giải Thích Ma Đế – Hà Lạc Tiên Thiên Thần Trận  
+
+  – Đuổi theo một bình đan khí nguyên thần nồng đậm:  
+    • Nguyên Thần Đan Bàn Cổ ×4  
+    • Liệt Thần Đan ×13  
+    • Tạo Hóa Đồng Tâm Đan ×6  
+    (Cả ba đều dùng để tăng số lượng Phân Thân)  
+
+  – Đuổi theo các bí tịch đầy tà khí:  
+    • Tàn quyển Chân Kinh Bách Độc  
+    • Tàn quyển Bảo Lục Huyết Hà Tu La  
+    • Di Lục Ngân Hà  
+    (Đều là bí tịch Pháp Bảo, chi tiết xem mục toàn bộ Bí Bảo)  
+
+  [color=#2E589A]Lần mở Rương Vàng thứ ba[/color]  
+  Thời gian kích hoạt: Ngày 447 trong game, kéo dài 7 ngày. Có 4 lựa chọn (nếu không làm nhiệm vụ chính sẽ chỉ hiện 3):
+
+  – Đuổi theo sách tỏa ánh sáng thần thánh:  
+    • Bảo Lục Thần Đạo (mở khóa:  
+      Cửu Thiên Ứng Nguyên Lôi Thanh Phổ Hóa Ngọc Thư
+      Chư Thiên Bát Bộ Thành Tựu Pháp
+      U Minh Thập Phương Thái Ất Cứu Khổ Kinh
+      Nếu đã có một phần công pháp Thần tu từ trước thì chỉ nhận phần còn lại)  
+
+  – Đuổi theo 3 khối kim loại sát khí dày đặc:  
+    • Tinh Tủy Sao Thất Sát, Sao Phá Quân, Sao Tham Lang  
+    (Đều là bảo vật tăng sức mạnh Hộ Pháp cho Thần tu)  
+
+  – Đuổi theo cuộn trục cổ khí mạnh mẽ:  
+    • Tàn quyển Thần Tích: Thánh Bảo Các ×9  
+    (Dùng để lĩnh ngộ và mở khóa bản thiết kế công trình Thần Quốc)  
+
+  – Đuổi theo cuộn trục xoay quanh pháp ấn kỳ dị:  
+    • Tàn quyển Rương Vàng – dùng để tìm tới Hợp Hoan Phái gặp Ẩn Liên, mở khóa Ngoại Truyện: “Tín Vật Thượng Cổ”, học cách giải mã cổ ngữ – từ đó giải đọc các tàn thư thượng cổ và khám phá sự thật cuối cùng của cốt truyện.  
+
+  Đàm Ngọc Tinh: Đây là nơi có Linh Căn Thủy dã ngoại. Có thể sử dụng nhân vật nhỏ Kim hệ, cơ duyên cao để lấy Kim Liên Ngũ Sắc. Linh thực cần thời gian để trưởng thành.  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Nguyên Tuyết Phong: Thỏi Hàn Tinh, Khoáng Hàn Tinh  
+  Cốc Thiên La: Nhiều Nhân Sâm, Hồng Sâm  
+  Đàm Ngọc Tinh: Kim Liên Ngũ Sắc ×1  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX8" Root="XC2">
+  <Title>Trung Nguyên</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Đỉnh Luyện Đan: Sau khi mở khóa Bí văn 《Du Ký Ngự Phong Tử · Quyển Một》, nhận được đơn phương Linh Cảm Tạo Hóa Đan, Tạo Hóa Thần Đan ×3, Tái Tạo Kim Đan ×3, Khiên Kiếp Đan Càn Nguyên ×3  
+  – Là nơi có Linh Căn Thổ ngoài tự nhiên. Có thể dùng nhân vật hệ Hỏa, cơ duyên cao để thu hoạch Chử Hoàng Tinh. Linh thực cần thời gian để trưởng thành  
+  – Lịch luyện tại đây cũng có thể thu hoạch Linh Tiên Thảo  
+
+  Thôn Ngũ Hoa: Sản xuất Nhân Sâm, Hồng Sâm  
+  Bình Đỉnh Sơn: Nơi tu luyện thuộc tính Kim (có thể dùng nhân vật hệ Thủy để tăng tu vi)  
+  Thôn Lô Hư: Sản xuất các loại vải  
+  Ngũ Thành Trung Nguyên: Không có sản phẩm đặc biệt, nhưng có thể chiêu mộ đệ tử — mỗi nơi có chỉ số tuyển chọn riêng:  
+    • Thành Hà Âm: Ngộ tính  
+    • Thành Quan Hải: Thần thức  
+    • Trại Bàn Xà: Cơ duyên  
+    • Thành Phong: Mị lực  
+    • Thành Đại Lương: Căn cốt  
+
+  Núi Vân Đài: Sản xuất Chu Sa  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Đỉnh Luyện Đan: 10 viên Đan Dược Bị Luyện Hỏng (Tím) và (Xanh)  
+  Thôn Ngũ Hoa: Trường Sinh Đan, các loại thuốc  
+  Bình Đỉnh Sơn: Tinh Tủy Sao ×1  
+  Thôn Lô Hư: Vải các loại, túi thơm  
+  Núi Vân Đài: Chu Sa  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX9" Root="XC2">
+  <Title>Đại Mạc</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Khu vực chính: Sản xuất Linh Tinh  
+
+  Điện Vạn Yêu: Mở khóa vào ngày 116. Nếu hảo cảm đạt 1200 sẽ nhận được Thất Diễm Tán (thuộc tính Hỏa) và công pháp Thể Tu Nhân Tộc – Mãn Cực Kim Thân  
+  – Nơi đây có nhiều bản thiết kế có thể quan sát, có thể trộm được nhiều Lông Lửa  
+  – Có thể nhận thêm một công pháp Thể Tu khác – Bại Diệt Tà Thể  
+
+  Hỏa Huyệt: Sau khi mở khóa bí văn 《Vân Tập Bí Lục · Đại Mạc Thiên》  
+  – Yêu cầu khả năng chịu nhiệt 999℃  
+  – Có thể thu được: Tinh Tủy Sao ×12, Chu Quả ×7  
+  – Là một trong các địa điểm có Linh Căn Hỏa  
+  – Dùng nhân vật hệ Mộc, cơ duyên cao để thu hoạch Chu Quả  
+  – Lịch luyện tại đây còn thu được Khoáng Đồng Hỏa  
+
+  Ảo Sa Nguyên: Nơi tu luyện thuộc tính Thổ (có thể dùng hệ Kim để tăng tu vi)  
+  Thôn Minh Sa: Sản xuất Huyết Yêu Linh  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Hỏa Huyệt: Chu Quả ×1  
+  Ảo Sa Nguyên: Mứt Quả Long Tiên Nhà Lý, Huyết Yêu Linh ×15, Thịt Khô  
+  Thôn Minh Sa: Thịt các loại, Mật Rắn, Động vật  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX10" Root="XC2">
+  <Title>Hắc Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Nếu hảo cảm với Thất Sát Ma Cung đạt 1200, nhận được Kiếm Thất Sát (thuộc tính Thổ)  
+  Rừng Gai Ngàn Nhánh: Khu tu luyện thuộc tính Mộc (dùng nhân vật thuộc tính Hỏa để tăng tu vi).  
+  Sau khi mở khóa bí văn 《Du Ký Ngự Phong Tử · Quyển Hai》, chỉ cần lịch luyện là có thể nhận được bí tịch “Thiên Ma Hóa Thân”  
+  Ngoài ra còn có ba động chưa mở là Linh Tiêu, Tiếp Thiên, Luyện Ma — [color=#2E589A]không cần chờ, nhà phát triển đã dừng cập nhật rồi[/color]  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Rừng Gai Ngàn Nhánh: Gỗ Thần Ngô Đồng ×5, Linh Thạch  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX11" Root="XC2">
+  <Title>Thiên Cực Phong</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Thanh Tâm Thảo, nếu hảo cảm với Cực Thiên Cung đạt 1200 thì nhận được Thần Châm Thiên Cực (thuộc tính Kim)  
+  Khe Phi Vân: Là một trong các nơi có Linh Căn Kim, nếu hảo cảm cao với Cực Thiên Cung có thể cầu Linh Căn, linh thực cần thời gian trưởng thành  
+  Luyện tập tại đây cũng thu được Thanh Tâm Thảo  
+  Quan Tuyệt Thiên: Cũng sản xuất Thanh Tâm Thảo  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Khe Phi Vân: Mứt Quả Long Tiên Nhà Lý ×18, Quả Lang Nha, Thanh Tâm Thảo  
+  Quan Tuyệt Thiên: Thanh Tâm Đan, Thanh Tâm Thảo  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX12" Root="XC2">
+  <Title>Núi Côn Luân</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Ngọc Thạch, Ngọc Tủy, Thiên Trụ Thạch  
+  Nếu hảo cảm với Côn Luân Cung đạt 1200 sẽ nhận được Kiếm Thiên Liên (thuộc tính Thủy)  
+
+  Cứ mỗi 112 ngày sẽ kích hoạt sự kiện **Đại Hội Côn Luân**:  
+  – Chỉ những người tu vi từ Kim Đan trở lên mới có thể tham gia, nếu thấp hơn chỉ được quan sát (quan sát vẫn giúp tăng tu vi)  
+
+  Các nội dung của đại hội:  
+  1. **Luận đạo tại Chủ Phong**: Yêu cầu Ngộ tính ≥6, tu vi càng cao càng tốt.  
+     ▸ Thưởng: 《Ngọc Thanh Tiên Pháp》, nếu đã có thì nhận 1 viên Thiên Đạo Thần Đan  
+  2. **Luyện bảo tại Long Huyệt**: Yêu cầu Luyện khí ≥15, tu vi càng cao càng tốt.  
+     ▸ Thưởng: 《Kỷ Dần Cửu Xung Đa Bảo Chân Giải》, nếu đã có thì thưởng 1 tiên khí phẩm 12  
+  3. **Luyện đan tại Dao Trì**: Yêu cầu Luyện đan ≥15  
+     ▸ Thưởng: 《Cửu Chuyển Kim Đan Trực Chỉ》, nếu đã có thì thưởng 1 viên Tạo Hóa Thần Đan  
+  4. **Đấu kiếm tại Xích Lâu**: Yêu cầu Ngự khí ≥15  
+     ▸ Thưởng: 《Thất Sát Kiếm Quyết》, nếu đã có thì thưởng 1 viên Thiên Đạo Thần Đan  
+  5. **Đấu pháp tại U Hư**: Yêu cầu Thuật pháp ≥15  
+     ▸ Thưởng: 《Thái Thượng Vong Tình Đạo》, nếu đã có thì thưởng 1 viên Thiên Đạo Thần Đan  
+
+  ※ Với cảnh giới Kim Đan, ngoài các điều kiện trên còn cần **Tâm Cảnh** đủ cao mới có thể lấy được phần thưởng  
+
+  **Đài Đăng Tiên**:  
+  – Yêu cầu cảnh giới Nguyên Thần, Thần Thức và Cơ Duyên ≥6 hoặc ≥8  
+  – Thưởng: Bí tịch 《Đông Hoa Bí Điển · Tử Vi Kiếm》 tăng uy lực pháp thuật, 1 viên Tạo Hóa Thần Đan, 1 pháp bảo ngẫu nhiên  
+
+  **Động Mạch Long**: Là nơi có Linh Căn Kim, nếu hảo cảm cao có thể cầu lấy Chử Hoàng Tinh. Cây cần thời gian trưởng thành  
+  Luyện tập sản xuất Ngọc Thạch, Ngọc Tủy, Thiên Trụ Thạch  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Đài Đăng Tiên: Di Cốt Tiên Nhân ×1, Lục Đạo Luân Hồi Đan ×1, Tử Dương Đan, Ngũ Cực Linh Đan, Kiếm Hoàn, Ninh Phách, nhiều loại đan dược  
+  [color=#2E589A] Tường trong nhà có thể phá để mở lối tắt, nhưng đừng dùng trong tông môn – nếu tấn công tại đó sẽ buộc khai chiến với tông môn [/color]  
+  Động Mạch Long: Chử Hoàng Tinh ×1, Thanh Tâm Đan ×5, Cực Lạc Đan ×35, Binh Lương Hoàn ×7  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX13" Root="XC2">
+  <Title>Bách Man Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Huyền Phẫn Châu, nếu hảo cảm với Bách Man Sơn đạt 1200 sẽ nhận được Kiếm Bách Linh Phó Tiên (thuộc tính Thủy)  
+  Động Thiên Thi: Nếu nhân vật hệ Kim và có Cơ Duyên ≥8 đi lịch luyện thì chắc chắn nhận được Huyền Phẫn Châu  
+  Hố Vạn Xà: Sản xuất Huyết Yêu Linh  
+  Hang Bách Thú: Không có sản vật khi lịch luyện  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Động Thiên Thi: Huyết Yêu Linh, Da Thú Yêu Hóa  
+  ▸ Có một thi thể ở góc trái dưới, khi chạm vào sẽ mở khóa khu vực “Hang Bách Thú”  
+
+  Hố Vạn Xà: Tuyền Huyết Tà Mạch  
+  Hang Bách Thú: Sau khi tiêu diệt toàn bộ yêu thú trên bản đồ, chạm vào “Bia Thú” sẽ nhận được sách trận pháp: 【Vạn Thú Quy Linh Hình Trận Đồ Sách】  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX14" Root="XC2">
+  <Title>Hiểm Không Sơn</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Sản xuất Linh Thạch và Tinh Tủy Sao  
+  Nếu hảo cảm với Thất Thiên Ổ đạt 1200 sẽ nhận được 【Vòng Lưỡng Tâm Nguyên Từ】 (vô thuộc tính)  
+
+  Động Vô Để: Nếu nhân vật hệ Thổ và Cơ Duyên ≥8 đi lịch luyện thì chắc chắn nhận được Tinh Tủy Sao  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Động Vô Để: Tinh Tủy Sao, Thạch Tủy  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX15" Root="XC2">
+  <Title>Nam Hoang</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Khu chính: Sản xuất Gỗ Thần Ngô Đồng và Gỗ Linh Kim Tơ  
+  Cốc Trùng: Là một trong các địa điểm có Linh Căn Mộc. Nếu dùng nhân vật hệ Thủy, cơ duyên cao có thể thu hoạch Mộc Khô Đằng  
+  ▸ Sau khi mở khóa bí văn 《Du Ký Ngự Phong Tử · Quyển Sáu》, nếu đệ tử tu luyện công pháp Bắc Đẩu Động Tâm Kiếp Pháp có thể nhận được pháp bảo kiếm “Động Tâm” – một tiên khí phẩm 12 hệ Mộc  
+
+  Mê Vụ Đào Hoa Tràng:  
+  – Cách 1: Nhân vật cảnh giới Nguyên Thần học được kỹ năng 【Thấp Chi Thân】 trong công pháp Trộm Trời Quyết, và có đặc điểm “Con Cưng Của Số Mệnh”  
+  – Cách 2: Nhân vật học được kỹ năng 【Linh Thị Thần Quan】 trong công pháp Quỳ Hoa Luyện Thần Đại Pháp, và có đặc điểm “Con Cưng Của Số Mệnh”  
+  ▸ Thưởng: Nếu chưa có đơn phương 《Kim Cổ Mệnh Tập Chú》 sẽ nhận được đơn phương (các loại đan dược tăng thọ nguyên); nếu đã có, sẽ nhận được báu vật và đan dược  
+
+  Lăng Mộ Tà Đế:  
+  – Kích hoạt vào ngày thứ 65 trong game, kéo dài 28 ngày, sau đó mỗi 336 ngày lặp lại  
+  – Cơ duyên >7: Nhận báu vật, đan dược, pháp bảo  
+  – Cơ duyên 5–7: Nhận báu vật, đan dược  
+  – Cơ duyên 3–5: Nhận báu vật  
+  – Cơ duyên <3: Thôi đừng đi nữa…  
+
+  Ngoài ra: Có thể nhận được kỹ năng 【Tha Hóa Tự Tại Đại Pháp】, không thể truyền công. Nếu nhân vật đã học thì thưởng sẽ là tu vi  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Cốc Trùng: Mộc Khô Đằng ×1  
+  ▸ Bên phải bản đồ có một loại cây nhỏ, thu thập sẽ được “Đông Trùng” (đi vào mùa đông) hoặc “Hạ Thảo” (đi vào mùa hè). Nhớ nhặt đồ rơi. Sau khi có đủ Đông Trùng Hạ Thảo, dùng một nhân vật duy nhất ăn hết rồi đến Thiên Trì, chạm vào bia đá để nhận được trận pháp: 【Trận Đồ Trung Nguyên Sơn Thuần Cực】  
+
+  Mê Vụ Đào Hoa Tràng: Ngũ Sắc Kim Liên ×1  
+  Lăng Mộ Tà Đế: Đan Huyền Phẫn Trọng Sinh ×1, Chân Cương Đan, Ngũ Cực Linh Đan ×1, Linh Thạch  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX16" Root="XC2">
+  <Title>Giang Ngạn Phì Nhiêu</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Trấn Hàn Sơn: Khoáng Hàn Tinh, hiệu suất chỉ bằng một nửa Tuyết Phong Nguyên  
+  Thôn Đạo Hương: Cá, Lúa mì – là nơi duy nhất trong toàn bộ game có thể lịch luyện ra lúa mì, nếu thiếu nguyên liệu nuôi điểm thế lực, có thể cân nhắc đến đây  
+  Trấn Lạc Hạ: Ngọc thạch, Ngọc tủy, Thạch tủy  
+  Núi Quế: Linh chi tím, Thảo chi  
+  Lư Sơn: Linh căn Kim hoang dã, dùng người hệ Thổ có cơ duyên cao có thể thu hoạch Quả Lang Nha, cũng có thể khai thác Linh Thạch  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Trấn Hàn Sơn: Cát Thiên Long ×1, Hàn Tinh Thỏi, Lúa mì, Cơm  
+  Thôn Đạo Hương: Hồng sâm, Vạn Linh Tán, Lúa mì, Lê, Cá, Máy nghiền bột  
+  Trấn Lạc Hạ: Trường Sinh Đan ×1, Ngọc thạch, Ngọc tủy, Lúa mì  
+  Núi Quế: 4 đống Thảo chi (không có Linh chi tím)  
+  Lư Sơn: Quả Lang Nha ×1, Linh Tinh ×10, Linh Thạch  
+  ]]>
+  </Text>
+</Help>
+ <Help Name="XC2YDX17" Root="XC2">
+  <Title>Kim Đỉnh</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Núi chính: Hoàng Tinh ×10, Ngũ Khí Bích Cốc Đan ×1  
+  Nam Nham Cung: Ngọc ×10, Đá cẩm thạch ×10, xác suất thấp nhận Thạch Trụ Trời ×3, xác suất cực thấp nhận Thần Ngọc Thiên Linh ×1  
+  Tử Tiêu Cung: Phù Linh Huyết ×1, xác suất thấp nhận Phù Thần Phách ×1  
+  Phục Chân Quán: Hoàng Tinh ×10, Gỗ Linh ×5  
+
+  [color=#F75000]Sản vật từ trú đóng[/color] (thật sự là đào được kho báu)  
+  Nam Nham Cung: Thần Ngọc Thiên Linh, Thạch Trụ Trời, Đan tím thất bại ×1, Pháp bảo kiếm Huyền Thiết Đạo cấp 8 ×1, Lệnh bài Huyền Thiên Thượng Đế ×2 (bản màu xanh lục tăng cơ duyên nhiều hơn bản xanh lam)  
+  Tử Tiêu Cung: Phù Thần Phách, Huyết Gỗ Linh, Nguyên liệu Gỗ Linh  
+  ▸ Khai Trí Đan, Ngũ Khí Bích Cốc Đan, Bích Cốc Đan, Hoàng Nha Đan, Cực Lạc Đan, Ngũ Phương Hóa Thương Đan  
+  ▸ Đan Thế Thân, Xuân Linh Đan, Hạ Linh Đan, Thu Linh Đan, Đông Linh Đan  
+  Phục Chân Quán: Tử Chi, Sâm Đỏ, Sâm, Chu Sa, Gỗ Linh, Gỗ Linh Nguyên Liệu, Gỗ Kim Tơ  
+  ▸ Khai Trí Đan, Tinh Nguyên Đan, Tụ Linh Đan, Ngũ Khí Bích Cốc Đan, Kiếm Hoàn, Tam Hoa Hoàng Tinh Hoàn  
+
+  ✨ Không yêu cầu điều kiện vào. Lượng lớn Phù Thần Phách, Gỗ Linh, Nguyên liệu Gỗ Linh, Thần Ngọc Thiên Linh, Thạch Trụ Trời, Pháp bảo Đạo Kiếm và Lệnh bài Huyền Thiên tăng cơ duyên – đều cực kỳ đáng giá cho lối chơi chính đạo.  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX18" Root="XC2">
+  <Title>Bản Môn Phái</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  Thôn Nam Bình: Thịt lợn rừng, Đùi bò  
+  Núi Tiểu Lương: Bông vải, Thạch Tủy  
+  Núi Nguyệt Luân: Dược Thảo, Gỗ thô  
+  Núi Đồng Lăng: Quặng Sắt  
+  Di Tích Thái Nhất: Không có sản vật  
+
+  [color=#F75000]Sản vật từ trú đóng[/color]  
+  Thôn Nam Bình: Thịt lợn rừng, Cung bẫy thú  
+  Núi Tiểu Lương: Thạch Tủy, Bông vải  
+  Núi Nguyệt Luân: Dược Thảo, Gỗ thô  
+  Núi Đồng Lăng: Quặng Sắt, Quặng Huyền Thiết  
+  ▸ Có thể vào lại nhiều lần, quặng sắt ở góc trên trái sẽ hồi sinh – là cách tốt nhất để farm quặng sắt  
+  Di Tích Thái Nhất: Mở khóa bằng cách bái phỏng Thái Nhất Môn ở Nguyệt Luân hoặc hoàn thành bí văn “Trở lại Thái Nhất”  
+  ▸ Quần áo, Túi hương, 2 cụm Gạch Linh Thạch, 2 cụm Thỏi Sắt  
+  [color=#2E589A]Số lượng lớn[/color] gỗ, [color=#2E589A]số lượng lớn[/color] gạch đá cẩm thạch – toàn bộ vật liệu xây nhà đều có ở đây!  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC2YDX19" Root="XC2">
+  <Title>Địa điểm đặc biệt</Title>
+  <Text>
+  <![CDATA[
+  [color=#F75000]Sản vật từ lịch luyện[/color]  
+  [color=#2E589A]Huyền Không Động[/color]: Mở khóa qua 《Quần Tiên Lục·Quyển 1》, cử đệ tử không có Giá Trị Thiên Khiển đi lịch luyện. Thưởng: Thiên Cơ Hóa Vận Pháp (tăng cơ duyên 20%), Thiên Thông Động Thần Phù (giá trị cơ bản Tâm Cảnh là 45)
+
+  [color=#2E589A]Vết nứt dị giới[/color]: Đổi thời gian máy tính về 01/10/2019 và 01/02/2020 để nhận phần thưởng hoạt động Quốc khánh và Tết là 《Viêm Hoàng Thông Sử》 và 《Nghênh Xuân Đồ Sách》
+
+  [color=#2E589A]Ngọc Lâu[/color]: Mở qua 《Quần Tiên Lục·Quyển 1》, có 3 sự kiện lịch luyện  
+  ▸ Vào Thiên Mệnh Các: Nhân vật có từ khóa “Thiên Mệnh Chi Tử” sẽ nhận pháp bảo mạnh vô thuộc tính – Khôn Nguyên Càn Khôn Đao  
+  ▸ Vào Vạn Bảo Điện: Nhân vật có Kỹ năng luyện khí ≥ 15 nhận bí kíp luyện khí《Khôn Ly Luyện Bảo Pháp》, tăng mạnh tỷ lệ thành công  
+  ▸ Vào Tàng Kinh Lâu: Nguyên Thần kỳ nhận bí kíp《Bí Truyền Nam Cung Độ Ách Bảo Lục》, tăng 10% Thần Thức và Ngộ Tính, có thể ghi vào Tàng Kinh Các  
+
+  [color=#2E589A]Thanh Liên Sơn[/color]: Mở qua 《Quần Tiên Lục·Quyển 2》, có 4 lựa chọn  
+  ▸ Khám phá trong núi: Chỉ hiệu quả với Nguyên Thần kỳ trở lên, nhận điểm Tham Ngộ  
+  ▸ Tới Trúc Lư giữa sườn núi: Quan sát bàn gỗ, bốn mùa kích hoạt pháp trận. Cần thuộc tính tương ứng: Xuân – Thủy, Hạ – Mộc, Thu – Thổ, Đông – Kim. Mở hết nhận bảo vật “Tứ Tượng Che Trời Đồ”, trì hoãn thiên kiếp một năm  
+  ▸ Lên đỉnh núi: Lần đầu nhận 4 Hơi Thở Thiên Kiếp  
+
+  [color=#2E589A]Động Kỳ Dị[/color]: Tăng hảo cảm với Cực Thiên Cung đến Tôn Kính để nhận nhiệm vụ “Uỷ Thác Cực Thiên Cung” → nhận 《Quần Tiên Lục·Quyển 3》 → Tham ngộ mở “Cổ Thiên Cực Phù” → Lịch luyện Long Mạch Động để mở khóa Động Kỳ Dị.  
+  ▸ Điều tra vách đá: nhận nhiều điểm tham ngộ  
+  ▸ Điều tra di cốt: nhận bí kíp《Sơn Hà Quyết》, 1 Hạt Ngọc Tạo Hóa  
+  ▸ Di cốt người xưa: Thu được Di cốt Tiên Nhân ×1  
+  ▸ Trả lại Cực Thiên Cung để kích hoạt bí văn “Di cốt Quy Tông”, tặng 2 Hạt Ngọc Tạo Hóa, tăng +300 hảo cảm với Cực Thiên Cung  
+  ▸ Có thể trú đóng tại đây, có Thạch Trụ Trời ×7 trong bản đồ  
+
+  [color=#2E589A]Long Đài[/color]: Sau ngày 300 trong game, kích hoạt bí văn Cổ Tu, dùng nhân vật có Mị Lực 10 thương lượng có cơ hội nhận 《Thượng Cổ Bí Văn·Quyển 1》. Tham ngộ mở Long Đài → lịch luyện có xác suất nhận được Cổ Ngọc Hung Phụng → đập ngọc triệu hồi Thượng Cổ Hung Thú: Hung Phụng  
+
+  [color=#2E589A]Chiến Trường Tiên Ma[/color]: Tương tự Long Đài, nhưng triệu hồi ra Trúc Long (5 ngày Cực Dạ + 5 ngày Cực Quang sau khi đập ngọc)  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC2YDX20" Root="XC2">
+  <Title>Gợi ý MOD hỗ trợ</Title>
+  <Text>
+  <![CDATA[
+  Cuối cùng là đôi lời tôi muốn chia sẻ. ID trên Tieba của tôi là 林夜无霜°. MOD này không hoàn toàn do tôi tạo từ đầu mà được cải tiến, bổ sung dựa trên MOD “Quyển Tay Hướng Dẫn Hoa Hướng Dương”.
+
+  Tôi bắt đầu cập nhật từ tháng 7 năm 2021, khi game không còn được cập nhật nữa. MOD gốc được làm từ 2019 và không còn người phát triển, nên tôi quyết định hoàn thiện nó cho cộng đồng.
+
+  Các cao thủ đã làm nhiều hướng dẫn rất chi tiết. Tôi chỉ đứng trên vai những người khổng lồ, hệ thống lại các phát hiện của họ để giúp người chơi mới tra cứu trong game.
+
+  ❓Vì sao lại gợi ý MOD trong trang Trợ giúp? Vì bản thân game để lại nhiều bug và phần cần tối ưu mà chỉ có MOD cộng đồng mới khắc phục được.
+
+  [color=#F75000]MOD cần thiết để chơi tiện lợi hơn[/color]
+  - Thư viện tải module nhẹ
+  - Thư viện mở rộng sự kiện bản đồ  
+  ❗ Thứ tự tải MOD từ trên xuống, hai MOD này bắt buộc phải để ở trên cùng!
+
+  - Trợ lý đấu giá
+  - Bộ điều chỉnh tốc độ game
+  - Hiển thị thêm thông tin ô đất
+  - Tự động nhặt xác/thu hoạch
+  - Sắp xếp nâng cao
+  - Thao tác hàng loạt (vẽ phù, luyện bảo, ăn, dùng, kích hoạt thần thông...)
+  - Siêu phù sư: vẽ phù đơn giản, hiển thị kết quả dự đoán
+  - Mở toàn bộ bản đồ
+  - Hiển thị giá giao dịch
+  - Khám phá bản đồ
+  - Cực Lạc Thế Giới: tự động luyện công, giữ cân bằng tâm cảnh
+
+  [color=#F75000]Gợi ý MOD cải thiện trải nghiệm[/color]
+  - Rút thẻ (cá nhân): ra thẳng từ khóa vàng
+  - Chân Tiên lưu trữ: tạo save phụ để SL
+  - Bình cảnh Hỗn Nguyên: preview trước khi đột phá
+  - Trình sửa MOD phiên bản MOD
+  - Dọn dẹp nhanh
+  - MAX hảo cảm
+  - Giới hạn niềm tin x100
+  - Tòng Phúc Khách Sạn: lấy luân hồi giả bất kỳ
+  - Kết hôn: hệ thống hôn nhân/đạo lữ
+  - Ghi nhớ Tàng Kinh Các
+  - Điều chỉnh thương nhân
+  - Đại lý thông minh: xử lý sự kiện điểm thế lực tự động
+  - Khe nứt dị giới không cần chỉnh giờ
+  - Giới hạn Tiểu Càn Khôn tùy chỉnh
+  - Đặt lại kết quả luyện thể (có thể reset từ khóa 3 lần)
+  - Phong thủy đại cát
+  - Vật phẩm ưa thích của Chưởng Môn
+
+  [color=#F75000]Tự PR MOD do tôi làm[/color]
+  - Bản vẽ tiện lợi: phòng ngoài, phòng nội môn, giải trí, đan các, trận pháp...
+  - Vạn Yêu Điện tặng vật phẩm tốt hơn
+  - Tối ưu tư duy và linh trí
+  - Tối ưu trận pháp
+
+  [color=#F75000]MOD thú vị khác (chủ quan)[/color]
+  - Thành phố không ngủ: hệ thống mạnh mẽ, cân bằng tương đối
+  - Yêu Đan: giết thú rơi đan tăng Tinh Nguyên  
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX1" Root="XC3">
+  <Title>Đổ Bác Diệp Huyền</Title>
+  <Text>
+  <![CDATA[
+  Sự kiện này yêu cầu mang theo xúc xắc để lịch luyện. Cơ chế đơn giản: tung 1–5 điểm, mỗi bên rút ngẫu nhiên 2 số rồi so chênh lệch. Ai đoán gần đúng hơn thì thắng!
+
+  Ví dụ:
+     Cặp rút được        Có thể ra chênh lệch        Chọn đáp án
+     1, 2              4, 5, 6                    → 5
+     1, 3              2, 3, 5                    → 3
+     1, 4              0, 2, 3                    → 2
+     1, 5              1, 0, 1                    → 1
+     2, 3              0, 1, 4                    → 1
+     2, 4              2, 0, 2                    → 1
+     2, 5              3, 2, 0                    → 2
+     3, 4              4, 1, 0                    → 1
+     3, 5              5, 3, 2                    → 3
+     4, 5              6, 5, 4                    → 5
+
+  ✅ Thắng sẽ nhận được vật phẩm ngẫu nhiên: bảo vật, thiên tài địa bảo, đan dược, công pháp thần thông...
+  ❌ Thua sẽ bị giảm 50 tuổi thọ cho nhân vật.
+  🏆 Thắng 3 ván thì Diệp Huyền bỏ cuộc.
+
+  📌 Lưu ý: Do cơ chế game, không thể thắng 100%; cờ bạc nhỏ vui chơi, cờ bạc lớn mất mạng (chọc cười [cầm quạt])
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX2" Root="XC3">
+  <Title>Cách nhận trận pháp</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]（1） Trận pháp từ ngoài tự nhiên[/color]
+
+  🔍 Bước đầu nên thu thập [color=#2E589A]nấm kỳ lạ[/color]
+  Vị trí:
+  ▸ Giang Nam – Thôn Đạo Hương (1 cây)  
+  ▸ Trung Nguyên – Thôn Lô Hư (nhiều cây)  
+  ▸ Núi Long Hổ – Rừng Thần Mộc (nhiều cây)
+
+  📘 [color=#2E589A]【Trận Thái Nhất】[/color]
+  ▸ Trú đóng tại Núi Đồng Lăng → tìm [color=#2E589A]xác mới (sư huynh thứ bảy)[/color] để nhận
+  ▸ Nhận được sách: "Kỷ yếu trận pháp Thái Nhất", "Tứ Ngự Trận Thái Nhất Đồ Lục"
+
+  📘 [color=#2E589A]【Trận Trung Nguyên Sơn Thuần Cực】[/color]
+  ▸ Mùa hè: Ăn [color=#2E589A]nấm kỳ lạ[/color] rồi trú đóng tại [color=#2E589A]Cốc Trùng[/color], hái [color=#2E589A]Hạ Thảo[/color]  
+  ▸ Mùa đông: Tương tự để lấy [color=#2E589A]Đông Trùng[/color]  
+  ▸ Sau đó ăn cả hai, đến [color=#2E589A]Ngũ Liên Sơn – Thiên Trì[/color] → chạm vào [color=#2E589A]bia đá[/color] để nhận trận đồ
+
+  ⚠️ [color=#FF0000]Lưu ý 1:[/color] Thời tiết trong bản đồ mới là quyết định.  
+  ⚠️ [color=#FF0000]Lưu ý 2:[/color] Đông Trùng Hạ Thảo có hạn dùng, để lên giá  
+  ⚠️ [color=#FF0000]Lưu ý 3:[/color] Ăn cả 2 và đi ngay, tránh hết hạn hiệu lực
+
+  📘 [color=#2E589A]【Pháp Thiên Hiệu Địa Quy Nguyên Trận】[/color]
+  ▸ Ăn nấm kỳ lạ → tương tác 5 linh căn:  
+    - Thủy: Tuyết Nguyên – Đàm Ngọc Tinh, Nam Hoang – Mạn Đào Chướng, Đan Hạ Sơn – Trì Ngũ Long  
+    - Mộc: Nam Hoang – Cốc Trùng  
+    - Thổ: Côn Lôn – Động Long Mạch  
+    - Hỏa: Thục Sơn – Nham Bích, Đại Mạc – Hỏa Huyệt  
+    - Kim: Giang Nam – Lư Sơn, Thiên Cực – Khe Phi Vân  
+  ▸ Sau khi tương tác đủ 5 linh căn, đến trú đóng tại [color=#2E589A]Ngũ Liên Sơn – Rừng Mưa Bạch Mộc[/color], chạm vào [color=#2E589A]bia đá[/color] để nhận
+
+  📘 [color=#2E589A]【Vạn Thú Quy Linh Trận】[/color]
+  ▸ Trú đóng tại Bách Man Sơn – Động Ngàn Xác → chạm [color=#2E589A]xác thối rữa[/color] để mở bản đồ [color=#2E589A]Bách Thú Khố[/color]  
+  ▸ Đến Bách Thú Khố → tiêu diệt toàn bộ yêu thú → chạm [color=#2E589A]bia thú[/color] để nhận trận đồ
+
+  📘 [color=#2E589A]【Trận Thần Tiên Hà Lạc】[/color]
+  ▸ Đến ngày 477, kích hoạt sự kiện Kim Hạp II ở Ngọc Tinh Đàm  
+  ▸ Lựa chọn đầu tiên trong lịch luyện → nhận được
+
+  [color=#6C3365]（2） Giết Cổ Tu để nhận trận pháp[/color]
+  ▸ Khi có truyền thuyết Cổ Tu, cử đệ tử nhanh → chọn "Khiêu khích"  
+  ▸ Một ngày sau Cổ Tu đến → giết có xác suất (rất thấp) rơi trận đồ
+
+  ➤ Rơi các loại:
+  - Thần Tiên Hà Lạc: Càn Thiên, Khôn Địa, Chấn Lôi, Tốn Phong, Khảm Thủy, Ly Hỏa, Cấn Sơn, Đoài Trạch  
+  - Thiên Đạo Hóa Trận: Nhật Nguyệt, Âm Dương, Vũ Trụ, Thủy Chung, Sinh Diệt, Tạo Hóa  
+  - Hồng Mông Chi Trận: Khai Thiên Tích Địa, Diễn Không Thời Gian, Vạn Linh Sinh Phát, Quy Tịch, Tận Suy, Vạn Vật Diệt Vong  
+
+  [color=#6C3365]（3） Trộm hoặc đánh môn phái để lấy trận đồ[/color]
+  Bao gồm các trận như:
+  - Tru Tiên Kiếm Trận  
+  - Bắc Đẩu Chân Vũ Lục Ma Đại Trận  
+  - Thiên Địa Ngũ Phương Bất Diệt  
+  - Chư Thiên Lục Ngự Hành Pháp Nghi Quỹ  
+  - Cửu Ngự Phú Long Hình Trận  
+  - Chân Phượng Vũ Kiếm Trận  
+  - Âm Dương Nhị Hành Trận  
+  - Tam Âm Tam Tuyệt Trận  
+  - Bát Môn Huyền Kim Thiên Kiếp Kiếm Trận  
+  - Tiên Thiên Giáp Ất Mộc Thần Trận  
+  - Ngũ Phong Trận Quy Hư  
+  ]]>
+  </Text>
+</Help>
+
+	<Help Name="XC3YDX3" Root="XC3">
+  <Title>Toàn bộ Bí Bảo</Title>
+  <Text>
+  <![CDATA[
+  一、Nhận được khi tàn sát Cổ Tu
+  【Tàn quyển Thiên Thư Quảng Thành】
+  [color=#F75000]Thước Nguyên Dương Cửu Thiên[/color]  
+  Điều kiện kích hoạt: Linh tủy phôi thai 9 lần  
+  Đặc tính: Mỗi 9 đòn tấn công sẽ thi triển một pháp thuật lên địch  
+  [color=#F75000]Ngũ Khí Lôi Phù[/color]  
+  Điều kiện kích hoạt: Mang theo bí bảo này vượt qua ngũ hành thiên kiếp Kim Mộc Thủy Hỏa Thổ  
+  Đặc tính: Tăng kỹ năng thuật pháp +10
+
+  【Tàn quyển Huyết Hà Tu La Bảo Lục】
+  [color=#F75000]Thiên Lang Đinh[/color]  
+  Điều kiện kích hoạt: Cho pháp bảo ăn máu tươi 18 lần  
+  Đặc tính:  
+  [color=#F75000]Đao Thần Ma Hóa Huyết[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo này giết 27 sinh linh nam giới  
+  Đặc tính: Càng giảm máu thì sát thương càng tăng, mỗi 1% máu mất tăng 5% uy lực pháp bảo  
+  [color=#F75000]Châu Hấp Hồn[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo này giết 36 sinh linh cảnh giới Nguyên Thần  
+  Đặc tính: Mỗi lần giết tăng 10% sát thương, tối đa 36 tầng, ngắt 1 ngày sẽ mất sạch
+
+  【Tàn quyển Bách Độc Chân Kinh】
+  [color=#F75000]Ngũ Độc Tru Tiên Kiếm[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo giết 5 yêu xà cảnh giới Nguyên Thần  
+  Đặc tính: Mỗi 15 đòn đánh vào người thật sẽ xuyên khiên gây sát thương thêm  
+  [color=#F75000]Châu Thế Thân[/color]  
+  Điều kiện kích hoạt: Linh tủy pháp bảo 25 lần  
+  Đặc tính: Hy sinh bản thân để chặn một cái chết và hồi toàn bộ thương tổn  
+  [color=#F75000]Linh Sa Thập Nhị Sát Ma Thần[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo giết 12 sinh linh cảnh giới Nguyên Thần  
+  Đặc tính: Mỗi khi đánh cùng một pháp bảo 12 lần sẽ khiến nó vô hiệu tạm thời (thời gian phụ thuộc phẩm cấp)
+
+  【Chân Vũ Đãng Ma Bí Bảo Lục】
+  [color=#F75000]Kỳ Chạm Điêu Đen Chân Vũ (Thủy)[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo này kết một phẩm Kim Kim Đan  
+  Đặc tính: Gây thêm 100% sát thương lên mục tiêu thuộc tính Hỏa
+
+  【Ngọc Thư Dao Trì】
+  [color=#F75000]Kỳ Giới Vân Tố Sắc (Kim)[/color]  
+  Điều kiện kích hoạt: Mang theo phôi thai pháp bảo này kết một phẩm Thổ Kim Đan  
+  Đặc tính: Gây thêm 100% sát thương lên mục tiêu thuộc tính Mộc
+
+  【Di Lục Ngân Hà】
+  [color=#F75000]Thoi Thần Hấp Tinh[/color]  
+  Điều kiện kích hoạt: Nữ đồng mang theo dưỡng 1 năm (112 ngày)  
+  Đặc tính: Gây sát thương hồi lại 10% linh khí cho pháp bảo  
+  [color=#F75000]Kéo Thần Nuốt Linh[/color]  
+  Điều kiện kích hoạt: Phôi thai tiêu hao tổng cộng 100 triệu linh khí  
+  Đặc tính: Mỗi tiêu hao 1 vạn linh khí tăng 10% sát thương, tối đa tăng 1000%, khi nạp lại linh khí sẽ reset
+
+  【Tru Tiên Kiếm Điển: 4 tàn quyển】
+  [color=#F75000]Tru Tiên Kiếm[/color]  
+  Điều kiện: Hấp thu thời tiết lôi bạo 9 lần  
+  Đặc tính: Khi đấu pháp bảo gây 1.5 lần sát thương  
+  [color=#F75000]Lục Tiên Kiếm[/color]  
+  Điều kiện: Hấp thu thời tiết hỏa phong 9 lần  
+  Đặc tính: Có 10% xác suất gây 5 lần sát thương  
+  [color=#F75000]Hãm Tiên Kiếm[/color]  
+  Điều kiện: Hấp thu thời tiết trọc khí 9 lần  
+  Đặc tính: Đánh trúng bản thể gây 1.5 lần sát thương  
+  [color=#F75000]Tuyệt Tiên Kiếm[/color]  
+  Điều kiện: Hấp thu thời tiết bão cát 9 lần  
+  Đặc tính: Có 1% xác suất gây thêm sát thương bằng 30% linh khí hiện tại của mục tiêu
+
+  【Tàn quyển Đại Tạng Bảo Thư Hai Giới Mười Phương】
+  [color=#F75000]Kiếm Tâm Nguyên Thần[/color]  
+  Điều kiện: Phôi thai nhập định 360 năm [color=#2E589A]（Lưu ý! là năm, không phải ngày）[/color]  
+  Đặc tính: Tăng kỹ năng Ngự Kiếm +10  
+  [color=#F75000]Kim Liên Thần Tọa[/color]  
+  Điều kiện: Pháp bảo tiêu hao 100,000 tinh nguyên  
+  Đặc tính: Bao quanh không chủ động công, chuyên thủ, linh khí cực lớn  
+  [color=#F75000]Kỳ Bảo Thanh Liên Bích Sắc (Mộc)[/color]  
+  Điều kiện: Mang theo phôi thai pháp bảo kết một phẩm Thủy Kim Đan  
+  Đặc tính: Gây thêm 100% sát thương lên mục tiêu thuộc tính Thổ
+
+  二、Công pháp kèm Bí Bảo
+  Bắc Đẩu Động Tâm Kiếp Pháp:  
+  [color=#F75000]Kiếm Thiên Xu[/color] ~ [color=#F75000]Kiếm Dao Quang[/color]  
+  Kích hoạt: Liên tục hấp thu ánh sao Bắc Đẩu 7 ngày  
+  Hiệu ứng: Tăng các chỉ số cơ bản của pháp bảo (sức mạnh, linh khí, kháng đẩy lùi, tốc độ, hồi phục, phản kích…)
+
+  太上忘情道:  
+  [color=#F75000]Thanh Ninh Phi Vũ[/color]  
+  Kích hoạt: Dưỡng tại Thiên Cực Phong 36 ngày  
+  Hiệu ứng: Mỗi 2 đòn đánh giảm 1 giây hồi chiêu
+
+  偷天诀:  
+  [color=#F75000]Thất Tuyệt Châm Trộm Trời[/color]  
+  Kích hoạt: Thực hiện 11 lần U tủy thành công  
+  Hiệu ứng: Càng gần đến tuổi thọ tối đa, uy lực pháp bảo càng mạnh
+
+  七杀:  
+  [color=#F75000]Kiếm Tru Tiên Bách Linh[/color]  
+  Kích hoạt: Phôi thai giết 100 sinh linh  
+  Hiệu ứng: Mỗi giây phi kiếm bay tăng 1% uy lực, hồi kiếm sẽ reset
+
+  九转:  
+  [color=#F75000]Đỉnh Thần Nông[/color]  
+  Kích hoạt: Luyện 36 lô đan  
+  Hiệu ứng: Mỗi loại đan đã từng uống tăng uy lực pháp bảo 5%  
+  [color=#F75000]Kỳ Ly Địa Diễm Quang (Hỏa)[/color]  
+  Kích hoạt: Kết một phẩm Mộc Kim Đan  
+  Hiệu ứng: Gây thêm 100% sát thương lên mục tiêu Kim
+
+  玉清仙法:  
+  [color=#F75000]Kỳ Hạnh Hoàng Hạnh Mẫu (Thổ)[/color]  
+  Kích hoạt: Kết một phẩm Hỏa Kim Đan  
+  Hiệu ứng: Gây thêm 100% sát thương lên mục tiêu Thủy
+
+  葵花:  
+  [color=#F75000]Nhất Kiếm[/color]  
+  Kích hoạt: Hấp thu khí tức Vĩnh Dạ 12 lần  
+  Hiệu ứng: Kiếm đầu tiên tăng sát thương 500%, khi nạp linh khí sẽ reset
+
+  玄天真武:  
+  [color=#F75000]Trượng Tử Tiêu[/color]  
+  Kích hoạt: Độ kiếp phi thăng 7 lần  
+  Hiệu ứng: Dựa vào chênh lệch Đạo hạnh gây thêm sát thương  
+  [color=#F75000]Kiếm Đãng Ma Thần Chân Vũ[/color]  
+  Kích hoạt: Giết 1 yêu xà, sói, gấu, rùa, lợn cảnh giới Nguyên Thần  
+  Hiệu ứng: Nhân tộc dùng gây 3x sát thương; đánh dị tộc cũng 3x
+
+  三、Ngộ ra từ Ngọc Chúc Long  
+  [color=#F75000]Ngọc Quẻ Âm Dương Tâm Long[/color]  
+  Kích hoạt: U tủy 9 lần vào chính ngọ hoặc nửa đêm liên tục 9 ngày  
+  Hiệu ứng: Tăng kỹ năng hộ thể +10
+
+  四、Cơ duyên tại Đăng Tiên Đài  
+  【Đông Hoa Bí Điển – Kiếm Tử Vi】  
+  [color=#F75000]Kiếm Quang Phân Thái Ất[/color]  
+  Kích hoạt: Vượt qua 7 lần Phi Thăng Thiên Kiếp khi mang pháp bảo  
+  Hiệu ứng: Mỗi 7 đòn công sẽ tách ra một đạo kiếm quang duy trì 7 giây  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC3YDX4" Root="XC3">
+  <Title>Sản vật từ việc dưỡng</Title>
+  <Text>
+  <![CDATA[
+  Vật phẩm dưỡng====Dưỡng linh====Dưỡng sát
+  [color=#FF0000]Thi thể[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Linh Phách + Ninh Phách[/color]；Dưỡng sát cho ra [color=#6C3365]U Phách + Ninh Phách[/color]
+
+  [color=#FF0000]Linh Sơ Lộ[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Địa Mẫu Linh Dịch[/color]；Dưỡng sát cho ra [color=#6C3365]Tà Mạch Huyết Tuyền[/color]
+
+  [color=#FF0000]Địa Mẫu Linh Dịch[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Linh Tủy Chất[/color]；Dưỡng sát cho ra [color=#6C3365]Không có[/color]
+
+  [color=#FF0000]Tà Mạch Huyết Tuyền[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Không có[/color]；Dưỡng sát cho ra [color=#6C3365]Huyết Tủy Chất[/color]
+
+  [color=#FF0000]Huyền Phẫn Châu[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Nguyên Hồn Lộ[/color]；Dưỡng sát cho ra [color=#6C3365]Tà Hồn Lộ[/color]
+
+  [color=#FF0000]Hơi thở thiên kiếp[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Quả Diễn Đạo[/color]；Dưỡng sát cho ra [color=#6C3365]Quả Đoạt Đạo[/color]
+
+  [color=#FF0000]Di cốt tiên nhân[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Tiên Thức Thần Niệm[/color]；Dưỡng sát cho ra [color=#6C3365]Tiên Thức Tà Niệm[/color]
+
+  [color=#FF0000]Hạt giống Tạo Hóa[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Cát Tạo Hóa x4[/color]；Dưỡng sát cho ra [color=#6C3365]Cát Tạo Hóa x4[/color]
+
+  [color=#FF0000]Ngũ đại thần dược đồng thuộc tính - thuốc tím[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Bản nguyên Thiên Đạo đồng thuộc tính[/color]；Dưỡng sát cho ra [color=#6C3365]Bản nguyên Thiên Đạo đồng thuộc tính[/color]
+
+  [color=#FF0000]Ngũ đại thần dược thuộc tính tương sinh - thuốc tím[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Bản nguyên linh thực thuộc tính x2[/color]；Dưỡng sát cho ra [color=#6C3365]Bản nguyên sát thực thuộc tính x2[/color]
+
+  [color=#FF0000]Ngũ đại thần dược thuộc tính tương khắc - thuốc tím[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Bản nguyên Thiên Đạo vô thuộc tính[/color]；Dưỡng sát cho ra [color=#6C3365]Bản nguyên Thiên Đạo vô thuộc tính[/color]
+
+  [color=#FF0000]Khác (phẩm chất >=6)[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Huyết Kiệt Linh Mộc[/color]；Dưỡng sát cho ra [color=#6C3365]Huyết Kiệt Linh Mộc[/color]
+
+  [color=#FF0000]Khác (phẩm chất <6)[/color]：  
+  Dưỡng linh cho ra [color=#F75000]Rác[/color]；Dưỡng sát cho ra [color=#6C3365]Rác[/color]
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX5" Root="XC3">
+  <Title>Đặc tính Chủng tộc và Bí Thể Độc Quyền</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Biên soạn: Lâm Dạ Vô Sương
+  Đặc biệt cảm ơn đại thần Yên Huân Tử Lam đã tổng hợp[/color]
+
+  [color=#FF0000]Nhân tộc：[/color]
+      [color=#F75000]Thiên phú：[/color]Không có
+      [color=#F75000]Bí thể：[/color]Ngũ Hành Đại Cầm Nã
+          [color=#6C3365]Tầng 1：[/color]+1% tỷ lệ trúng đòn công kích bí thể toàn cục
+
+  [color=#FF0000]Yêu thỏ：[/color] +1 Thần thức, +4 Nông canh, -4 Ứng xử
+      [color=#F75000]Thiên phú：[/color]Cảnh giác（+1 Căn cốt）
+                  Nhanh nhẹn（+50% tốc độ di chuyển, +100% tốc độ phi hành lịch luyện, +0.1 hệ số phóng đại cảm xúc, +10% cơ bản tốc độ học）
+      [color=#F75000]Bí thể：[/color]Xích Ngọc Đồng
+          [color=#6C3365]Tầng 1：[/color]+2% tỷ lệ trúng và thủ bí thể toàn cục
+          [color=#6C3365]Tầng 2：[/color]+2% xuyên giáp bí thể toàn cục và trấn áp pháp bảo
+          [color=#6C3365]Tầng 3：[/color]+0.5 hiệu quả thổ nạp tăng thêm
+      [color=#F75000]Bí thể：[/color]Đăng Vân Cước
+          [color=#6C3365]Tầng 1：[/color]+10% né tránh toàn cục
+
+  [color=#FF0000]Yêu kê：[/color] +4 Ứng xử
+      [color=#F75000]Thiên phú：[/color]Nhớ nhung ngày đêm（+40% bổ sung tinh lực, +10% cơ bản tốc độ tu luyện）
+      [color=#F75000]Bí thể：[/color]Đại Nhật Thần Châm
+          [color=#6C3365]Tầng 1：[/color]+1000 uy lực cơ bản, +30% xuyên giáp hộ thuẫn
+      [color=#F75000]Bí thể：[/color]Thiên Dương Chân Hình Quan
+          [color=#6C3365]Tầng 1：[/color]+100% tốc độ luyện thể
+      [color=#F75000]Bí thể：[/color]Ngũ Sắc Thần Quang
+          [color=#6C3365]Tầng 1：[/color]+75% trấn áp pháp bảo
+
+  [color=#FF0000]Yêu lang：[/color] +1 Thần thức, +5 Chiến đấu, +20 Ứng xử
+      [color=#F75000]Thiên phú：[/color]Tập thể (+5 cấp Ứng xử)
+                  Tàn nhẫn lạnh lùng (+10% ngưỡng đau, +15% chính xác chiến đấu, +15% né tránh chiến đấu, +10% cơ bản tốc độ Trúc Cơ, +5 cấp chiến đấu)
+      [color=#F75000]Bí thể：[/color]Hấp Linh Chi Hôn
+          [color=#6C3365]Tầng 1：[/color]+4 cấp phẩm tối đa khi nuốt vật phẩm  
+                           +40% xác suất nhận tinh hoa từ vật phẩm nuốt  
+                           -80% số lượng tinh hoa từ vật phẩm nuốt
+      [color=#F75000]Bí thể：[/color]Hoang Hồn Chi Thể
+          [color=#6C3365]Tầng 1：[/color]+2 cường độ thân thể, +35 chịu đau
+
+  [color=#FF0000]Yêu xà：[/color] +2 Ngộ tính, -1 Thần thức
+      [color=#F75000]Thiên phú：[/color]Linh tính（+1 Ngộ tính）、Sợ lửa（không thể nấu ăn, rèn hay cứu hỏa）
+                  Chủng tộc đoạn đại (+0.3 hệ số cảm xúc, +100 linh khí gốc, +5 cấp Cảm khí)
+      [color=#F75000]Bí thể：[/color]Không có
+
+  [color=#FF0000]Yêu trư：[/color] +10 Chiến đấu, -1 Ngộ tính
+      [color=#F75000]Thiên phú：[/color]Tạp thực（+0.1 tỷ lệ chuyển hóa tinh nguyên）
+      [color=#F75000]Bí thể：[/color]Huyết Thần Tung
+          [color=#6C3365]Tầng 1：[/color]+1% xuyên giáp hộ thuẫn toàn cục bí thể
+      [color=#F75000]Bí thể：[/color]Động Diệt Chi Nha
+          [color=#6C3365]Tầng 1：[/color]+75% xuyên giáp hộ thuẫn
+
+  [color=#FF0000]Yêu hùng：[/color] +2 Căn cốt, +15 Chiến đấu, -1 Mị lực
+      [color=#F75000]Thiên phú：[/color]Lười biếng（-20% tốc độ làm việc toàn cục）
+                  Mỡ dày（-25 độ tối thiểu, +10% miễn thương ngũ hành）
+      [color=#F75000]Bí thể：[/color]Hỗn Thiên Khí Phủ
+          [color=#6C3365]Tầng 1：[/color]+30 hồi phục chân khí thêm
+          [color=#6C3365]Tầng 2：[/color]+60 hồi phục chân khí thêm
+          [color=#6C3365]Tầng 3：[/color]+120 hồi phục chân khí thêm
+      [color=#F75000]Bí thể：[/color]Kình Thiên Toái Diệt Trảo
+          [color=#6C3365]Tầng 1：[/color]+2500 uy lực cơ bản
+
+  [color=#FF0000]Yêu quy：[Lưu ý: cực kỳ chậm – dễ ngất vì đói, khuyên dùng linh khế][/color] +30 cơ sở Tâm cảnh, -40% tốc độ biến đổi Tâm cảnh
+      [color=#F75000]Thiên phú：[/color]Trường thọ（+200 tuổi thọ）、Mai giáp（+4 cấp hộ thể）
+                  Quy tốc（-10% tốc độ di chuyển, -30% tốc độ lịch luyện phi hành, -40% tốc độ biến đổi tâm cảnh, +30 cơ sở tâm cảnh）
+      [color=#F75000]Bí thể：[/color]Đạo Hóa Thần Quy Giáp
+          [color=#6C3365]Tầng 1：[/color]+150 cơ sở Kiên Nhẫn, +20% xác suất phòng thủ thành công
+          [color=#6C3365]Tầng 2：[/color]+2500 cơ sở Kiên Nhẫn
+
+  [color=#FF0000]Yêu oa：[/color] +20 Y lý
+      [color=#F75000]Thiên phú：[/color]Vi quan（+3 cấp Luyện đan/Luyện khí）、Hồi phục（+100% tự hồi phục tự nhiên, +30% hồi thương nội môn）
+      [color=#F75000]Bí thể：[/color]Vô Lậu Xạ Ảnh
+          [color=#6C3365]Tầng 1：[/color]+50% trấn áp pháp bảo
+      [color=#F75000]Bí thể：[/color]Yêu Lôi Khiếu
+          [color=#6C3365]Tầng 1：[/color]+5% trấn áp pháp bảo
+          [color=#6C3365]Tầng 2：[/color]+10% trấn áp pháp bảo
+          [color=#6C3365]Tầng 3：[/color]+20% trấn áp pháp bảo
+
+  [color=#FF0000]Yêu miêu：[/color] +3 Mị lực, -1 Căn cốt
+      [color=#F75000]Thiên phú：[/color]Ưu nhã（+2 Mị lực）、Nhẹ nhàng（+5 giá trị Ẩn nặc）、Tò mò（+1 Tiềm lực）、Yếu đuối（không thể làm việc nặng）
+      [color=#F75000]Bí thể：[/color]Cửu Sinh Huyền Mệnh Thể
+          [color=#6C3365]Tầng 1：[/color]+3 cường độ thân thể
+      [color=#F75000]Bí thể：[/color]Cửu Dạ Huyền Tinh Nhãn
+          [color=#6C3365]Tầng 1：[/color]+5% tỷ lệ trúng và phòng thủ bí thể toàn cục
+
+  [color=#FF0000]Yêu ngưu：[/color] +2 Căn cốt, +20 Nông canh, -1 Ngộ tính
+      [color=#F75000]Thiên phú：[/color]Chăm chỉ（+20% tốc độ làm việc toàn cục）、Ôn hòa（-0.2 hệ số cảm xúc）、Tinh thông dược tính（+5 cấp Y lý）
+      [color=#F75000]Bí thể：[/color]Tứ Tượng Huyền Hóa Phúc
+          [color=#6C3365]Tầng 1：[/color]+200 độ no, +0.1 tỷ lệ chuyển hóa tinh hoa, +100% tiêu hao thực phẩm, +4 phẩm tối đa vật phẩm nuốt  
+                           +100% số lượng tinh hoa nhận được, +200% xác suất nhận tinh hoa từ vật phẩm nuốt
+      [color=#F75000]Bí thể：[/color]Quán Tinh Giác
+          [color=#6C3365]Tầng 1：[/color]+500 uy lực cơ bản
+          [color=#6C3365]Tầng 2：[/color]+1500 uy lực cơ bản
+
+  [color=#FF0000]Yêu hổ：[/color] +3 Căn cốt, +20 Chiến đấu, -1 Mị lực
+      [color=#F75000]Thiên phú：[/color]Hung mãnh（+15% chính xác chiến đấu, +15% né tránh chiến đấu, +4 cấp chiến đấu, +4 cấp ngự vật）
+      [color=#F75000]Bí thể：[/color]Vương Giả Chiến Ý（mở khóa tư thế chiến đấu）
+          [color=#6C3365]Tầng 1：[/color]+15% uy lực và kiên nhẫn toàn cục bí thể  
+                           +15% tỷ lệ trúng và phòng thủ bí thể, -20% tiêu hao chân khí của bí thể toàn cục
+      [color=#F75000]Bí thể：[/color]Ngự Phong Chi Thể
+          [color=#6C3365]Tầng 1：[/color]+10% uy lực bí thể toàn cục
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC3YDX6" Root="XC3">
+  <Title>Toàn Bộ Thần Phù Phẩm Chất Thánh</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Biên soạn: Lâm Dạ Vô Sương  
+  Đặc biệt cảm ơn các đại thần Douyu: Dư Vạn, Tuấn Hách đã tổng hợp[/color]
+
+  [color=#FF0000]Mang sẵn theo nhân vật[/color]
+  [color=#2E589A]Phù Thân Pháp:[/color] Tốc độ di chuyển +125.8%
+  [color=#2E589A]Phù Tránh Lạnh:[/color] Nhiệt độ thoải mái tối thiểu -33.5, cực hạn tối thiểu -33.5
+  [color=#2E589A]Phù Tránh Nóng:[/color] Nhiệt độ thoải mái tối đa +50.3, cực hạn tối đa +50.3
+  [color=#2E589A]Phù Ẩn Thân:[/color] Hệ số khuếch đại danh vọng lịch luyện -1.68
+
+  [color=#FF0000]《Kim Thư Lục Chỉ Ngũ Phương Thần Phù》（Lịch luyện, mở rương đá）[/color]
+  [color=#2E589A]Phù Thần Hành:[/color] Tốc độ di chuyển và bay khi lịch luyện +252%
+  [color=#2E589A]Phù Trừ Bệnh Dược Sư:[/color] Tốc độ hồi phục tự nhiên +126%
+  [color=#2E589A]Phù Thần Thị Thiên Lý:[/color] Tầm nhìn +420%, tốc độ khám phá lịch luyện +4.2
+  [color=#2E589A]Phù Hấp Khí:[/color] Hiệu suất hấp khí +0.21
+
+  [color=#FF0000]《Thái Bình Phù Lục Yếu Sách》（Lịch luyện, mở rương đá hoặc chọn kinh nghiệm Khai cục: đệ tử Tàng Kinh Các）[/color]
+  [color=#2E589A]Phù Gột Tâm Chu Công:[/color] Giảm tốc độ tiêu hao tinh lực -126%, tăng hồi phục tinh lực +126%
+  [color=#2E589A]Phù Bế Cốc:[/color] Giảm tiêu hao thức ăn, nước -126%
+  [color=#2E589A]Phù Trường Lạc:[/color] Giảm tiêu hao giải trí -126%, tăng giá trị tâm trạng cơ bản +42
+
+  [color=#FF0000]《Văn Thư Phù Đế》（Lịch luyện, mở rương đá hoặc chọn mục đầu trong sự kiện mở rương vàng tại Ngọc Tinh Đàm ngày 287）[/color]
+  [color=#2E589A]Phù Thái Dương:[/color] Nhiệt độ thoải mái và cực hạn tối thiểu -84
+  [color=#2E589A]Phù Thái Âm:[/color] Nhiệt độ thoải mái và cực hạn tối đa +336
+  [color=#2E589A]Phù Siêng Năng:[/color] Tốc độ làm việc toàn cục +168%
+  [color=#2E589A]Phù Thiên Công:[/color] Chất lượng sản phẩm +0.08
+  [color=#2E589A]Phù Phong Nhiêu:[/color] Sản lượng thu hoạch và giết mổ +210%
+  [color=#2E589A]Phù Dược Vương:[/color] Hiệu quả trị liệu dự kiến và xác suất thành công +210%
+  [color=#2E589A]Phù Văn Xương:[/color] Tốc độ học +63%
+  [color=#2E589A]Phù Võ Xương:[/color] Tỷ lệ đánh trúng +1.68, né tránh +0.84, giới hạn chịu đau +210%
+
+  [color=#FF0000]《Ngọc Hàm Tam Động》（Lịch luyện, mở rương đá hoặc sự kiện mở rương vàng tại Ngọc Tinh Đàm ngày 287）[/color]
+  [color=#2E589A]Phù Động Thần:[/color] Tâm cảnh cơ bản +50.4
+  [color=#2E589A]Phù Động Chân:[/color] Tăng xác suất đột phá bình cảnh +84%
+  [color=#2E589A]Phù Động Huyền:[/color] Tăng tốc độ tu luyện +147%
+
+  [color=#FF0000]《Ngũ Khí Thần Phù Kinh》（Lịch luyện, mở rương đá hoặc sự kiện mở rương vàng tại Ngọc Tinh Đàm ngày 287）[/color]
+  [color=#2E589A]Phù Ninh Tâm:[/color] Tâm cảnh cơ bản +21
+  [color=#2E589A]Phù Thiên Tâm:[/color] Tăng tốc độ tu luyện +84%
+  [color=#2E589A]Phù Phân Ảnh Độn Không:[/color] Tăng tốc độ bay lịch luyện +4.2
+  [color=#2E589A]Phù Ngũ Phương Linh Bảo:[/color] Tăng phẩm cấp luyện chế pháp bảo +0.63
+  [color=#2E589A]Phù Vạn Hóa Thừa Đan:[/color] Tăng sản lượng luyện đan +0.84
+
+  [color=#FF0000]《Tuyển Tập Nghênh Xuân》（Xuyên khe dị giới, chỉnh sửa thời gian hệ thống）[/color]
+  [color=#2E589A]Đồ Vạn Phúc:[/color] Tâm trạng và tâm cảnh cơ bản +37.8
+  [color=#2E589A]Đồ Vạn Lộc:[/color] Sản lượng thu hoạch, giết mổ và tốc độ di chuyển +168%
+  [color=#2E589A]Đồ Vạn Thọ:[/color] Tuổi thọ +42, hồi phục tự nhiên +84%
+
+  [color=#FF0000]《Thái Thượng Bí Truyền Tạo Hóa Chân Giải》（Tu luyện công pháp Cửu Sung Đa Bảo Chân Giải Giáp Dần）[/color]
+  [color=#2E589A]Phù Thái Thượng Thông Bảo:[/color] Tăng xác suất thành công luyện chế pháp bảo +0.63
+  [color=#2E589A]Phù Ngũ Phương Linh Bảo:[/color] Tăng phẩm cấp luyện chế pháp bảo +0.63
+
+  [color=#FF0000]《Thái Thượng Đan Kinh》（Tu luyện công pháp Cửu Chuyển Kim Đan Chỉ Chỉ）[/color]
+  [color=#2E589A]Phù Đẩu Suất Thần:[/color] Tăng xác suất thành công luyện đan +0.63
+  [color=#2E589A]Phù Vạn Hóa Thừa Đan:[/color] Tăng sản lượng luyện đan +0.84
+
+  [color=#FF0000]Chọn Luân Hồi Giả khi bắt đầu [Thân Thân Như Dã][/color]
+  [color=#2E589A]Phù Thân Thân:[/color] Giảm tiêu hao giải trí -126%, tăng tâm trạng cơ bản +63, tâm cảnh cơ bản +21
+
+  [color=#FF0000]《Thái Nguyên Ngũ Phù Vân Lục》 – nhận từ trưởng lão Cực Thiên Cung: Hà Túc Đạo[/color]
+  [color=#2E589A]Phù Phân Ảnh Độn Không:[/color] Tăng tốc độ bay lịch luyện +4.2  
+  [color=#2E589A]Phù Ninh Tâm:[/color] Tâm cảnh cơ bản +21  
+  [color=#2E589A]Phù Thiên Tâm:[/color] Tăng tốc độ tu luyện +84%  
+  [color=#2E589A]Phù Văn Xương:[/color] Tốc độ học +63%  
+  [color=#2E589A]Phù Võ Xương:[/color] Đánh trúng +1.68, né tránh +0.84, giới hạn chịu đau +210%  
+  [color=#2E589A]Phù Lợi Kiếm:[/color] Tăng sát thương pháp bảo +2100%  
+  [color=#2E589A]Phù Linh Kiếm:[/color] Tăng tốc độ hồi linh của pháp bảo +4.2  
+  [color=#2E589A]Phù Thần Kiếm:[/color] Tăng giới hạn cấp độ ngự khí +4  
+  [color=#2E589A]Phù Thánh Kiếm:[/color] Cộng thêm sát thương cơ bản +21%, tăng toàn bộ các chỉ số pháp bảo như sát thương, hồi linh, linh khí tối đa, chiều dài đuôi kéo +840%, lực đánh bật +210%, tốc độ bay và chuyển hướng +126%  
+  [color=#2E589A]Phù Huyền Giáp:[/color] Giá trị giáp hộ thể +1.26/đơn vị linh khí  
+  [color=#2E589A]Phù Thiên Giáp:[/color] Tăng giới hạn cấp độ hộ thể +4  
+  [color=#2E589A]Phù Ngũ Hành Giáp:[/color] Giảm sát thương ngũ hành tương ứng 25%  
+  [color=#2E589A]Phù Lệ Chú:[/color] Tăng sát thương thuật pháp và tiêu hao linh khí +2100%  
+  [color=#2E589A]Phù Thần Chú:[/color] Tăng giới hạn cấp độ thuật pháp +4  
+  [color=#2E589A]Phù Linh Chú:[/color] Giảm tiêu hao linh khí thuật pháp cơ bản -42%  
+  [color=#2E589A]Phù Thánh Chú:[/color] Tăng sát thương và tiêu hao linh khí thuật pháp cơ bản +42%  
+  [color=#2E589A]Phù Thông Thiên:[/color] Tăng 5 thuộc tính toàn diện, hiệu quả như 4 thần thông luyện thể lớn – tăng nhiều hơn nếu chỉ số gốc thấp, ít nhất tăng 20%  
+  [color=#2E589A]Phù Tá Thiên:[/color] Tăng Đạo hạnh +210  
+  [color=#2E589A]Phù Che Trời:[/color] Giảm Đạo hạnh -42  
+  [color=#2E589A]Phù Tiềm Chân:[/color] Tiềm lực hậu thiên +4.2  
+  [color=#2E589A]Phù Thần Cư:[/color] Tăng giới hạn số lượng thần dân +210000  
+  [color=#2E589A]Phù Cảm Thần:[/color] Tăng hệ số thu hoạch tín ngưỡng quốc gia thần linh +1.26  
+  [color=#2E589A]Phù Thần Uy:[/color] Tăng Thần Tính +37.8  
+  [color=#2E589A]Phù Thần Ẩn:[/color] Giảm Thần Tính -12.6
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX7" Root="XC3">
+  <Title>Tư duy mở linh trí cho động vật</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Biên soạn: Lâm Dạ Vô Sương, Việt hoá: Bùi Việt
+  Trân trọng cảm ơn các đại thần Douyu: Dư Vạn, Tuấn Hách đã tổng hợp整理
+  Nội dung phần tư duy khá phức tạp, vì vậy tôi sẽ ưu tiên liệt kê các tư duy phù hợp cho Thể Tu và các loại Tiên Tu  
+  Chi tiết tư duy sẽ để ở cuối, bạn nào quan tâm có thể xem, nhưng tôi đoán không nhiều người muốn đọc đâu[/color]
+
+  [color=#F75000]I. Tư duy khuyến nghị cho Thể Tu[/color]
+
+  [color=#FF0000]Tư duy lý trí:[/color] Ưu tiên theo thứ tự từ trên xuống, các tư duy không liệt kê là không khuyến nghị  
+  [color=#6C3365]Ưu tiên cao:[/color]  
+                 Tăng số lượng kích hoạt Bí Thể: Nhìn thấy đá lớn, Nghe tiếng nổ lớn, Leo cao  
+                 Tăng tốc độ luyện thể một chút: Ngửi mùi hương, Ngửi mùi thuốc  
+  [color=#6C3365]Ưu tiên thấp:[/color]  
+                 Tăng lượng chân khí tối đa và độ no: Ngửi mùi nhang, Ngửi mùi đất hoặc Nghe đệ tử ăn uống, Ngửi mùi đồ ăn  
+                 Tăng tốc độ hồi phục chân khí chút ít: Ngắm cảnh, Đại tiện  
+                 Tăng tốc độ di chuyển: Bị săn bắt, Nhìn đệ tử phi hành (Quy yêu nên đưa hai dòng này lên ưu tiên cao)
+
+  [color=#228B22]Tư duy nhận thức:[/color] Ưu tiên theo thứ tự từ trên xuống, các tư duy không liệt kê là không khuyến nghị  
+  [color=#6C3365]Ưu tiên cao:[/color]  
+                 Tăng toàn cục uy lực và độ bền Bí Thể: Đá quý, Tượng  
+                 Tăng hiệu quả Cuồng Nộ: Sấm sét, Con người  
+                 Tăng thời gian duy trì Cuồng Nộ: Gió, Bản thân  
+  [color=#6C3365]Ưu tiên thấp:[/color]  
+                 Tăng một chút cấp độ Khéo tay, Y dược: Quần áo, Cỏ dại, Thức ăn, Đồng loại  
+                 Tăng toàn cục tỷ lệ trấn áp pháp bảo: Chọn một trong ba cái theo thứ tự: Vòng, Hồ, Vũ khí  
+                 Tăng toàn cục tỷ lệ xuyên giáp: Kim
+
+  [color=#2E589A]Tư duy cảm tri:[/color] Thể Tu hầu như không cần cái này  
+  Chỉ nên chọn Bình tĩnh, Hối hận. Dù hiệu quả trùng lặp, nhưng còn hơn bị giảm miễn thương thuộc tính
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX8" Root="XC3">
+  <Title>Thu thập Tinh Hoa và Tôi Thể</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung: Lâm Dạ Vô Sương
+  Đặc biệt cảm ơn các đại thần Douyu: 渝万, 峻赫, 5_Apm đã tổng hợp整理[/color]
+  [color=#6C3365]Để người chơi dễ hiểu hơn, trang này không trình bày chi tiết số liệu các từ khóa. Vui lòng tham khảo mục tiếp theo để biết số liệu đầy đủ.[/color]
+  [color=#6C3365]Các yếu tố tăng hiệu suất thu thập tinh hoa khi thổ nạp:
+  Hệ số linh khí: địa điểm có linh khí 2000 trở lên đạt hiệu suất tối đa
+  Hệ số tĩnh tâm: cảm xúc 200 đạt hiệu suất tối đa
+  Thiên Nhân Hợp Nhất: tọa độ thổ nạp không thay đổi sẽ tăng hiệu suất
+  Hệ số phụ: cấp Thợ khéo - Kỳ Hoàng càng cao hiệu suất càng lớn[/color]
+
+  [color=#FF0000]I. Thu thập Tinh Hoa và Từ Khóa Độc Quyền[/color]
+  [color=#FF0000]Tinh hoa sinh cơ, bản nguyên sinh mệnh[/color]  Ghi chú: "Từ khóa độc quyền" là từ khóa chỉ có thể thu được từ loại tinh hoa này, hoặc có xác suất cao xuất hiện khi dùng tinh hoa này. Các tinh hoa khác không phải không thể xuất hiện, nhưng xác suất thấp hơn.
+  [color=#2E589A]Cách thu thập:[/color] Nuốt các loại đan dược
+  [color=#2E589A]Tôi luyện xương:[/color] Không có từ khóa độc quyền, thường dùng để tôi luyện xương phổ thông
+  [color=#2E589A]Tôi luyện cơ quan:[/color] Không có từ khóa độc quyền, thường dùng để tôi luyện cơ quan phổ thông
+  [color=#2E589A]Tôi luyện huyết nhục:[/color] Không có từ khóa độc quyền, thường dùng để tôi luyện huyết nhục phổ thông
+
+  [color=#FF0000]Tinh hoa ngũ hành (Kim, Mộc, Thủy, Hỏa, Thổ): không thể đồng thời có nhiều từ khóa ngũ hành khác nhau trên cùng một bộ phận[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp ở vị trí có thuộc tính ngũ hành tương ứng, nuốt vật phẩm thuộc ngũ hành tương ứng
+  [color=#228B22]Kim linh hóa:[/color] Tăng nhẹ tỷ lệ xuyên khiên của Bí Thể
+  [color=#228B22]Thủy linh hóa:[/color] Tăng nhẹ tỷ lệ chính xác tấn công và tỷ lệ thành công phòng ngự của Bí Thể
+  [color=#228B22]Mộc linh hóa:[/color] Tăng nhẹ tốc độ hồi chân khí của Bí Thể
+  [color=#228B22]Hỏa linh hóa:[/color] Tăng nhẹ uy lực của Bí Thể
+  [color=#228B22]Thổ linh hóa:[/color] Tăng nhẹ độ cứng cáp của Bí Thể
+  [color=#FF0000]Ghi chú bổ sung: nếu không phân biệt giữa xương, cơ quan và huyết nhục thì nghĩa là cùng một loại tinh hoa dùng cho bất kỳ bộ phận nào cũng ra cùng từ khóa[/color]
+
+  [color=#FF0000]Phong Thủy Linh Cơ[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp trong phòng Đại Cát, nuốt Linh Tủy Chi, Địa Mẫu Linh Dịch
+  [color=#2E589A]Tôi luyện xương:[/color][color=#6C3365]Ngọc Cốt Thông Linh[/color] (Tăng nhẹ tỷ lệ chính xác tấn công và tỷ lệ thành công phòng ngự của Bí Thể)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Kích Hoạt Chức Năng[/color] (Tăng nhẹ giới hạn chân khí tối đa của Thể Tu)
+                  [color=#1E90FF]Hơi Thở Vô Sinh[/color] (Tăng trung bình tốc độ hồi chân khí của Bí Thể)
+                  [color=#6C3365]Hoạt Hóa Huyết Nhục[/color] (Tăng nhẹ xác suất trấn áp pháp bảo của Bí Thể)
+                  [color=#6C3365]Bẩm Sinh Phản Chiếu[/color] (Tăng trung bình tốc độ hồi chân khí của Thể Tu)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#228B22]Linh Hóa Huyết Nhục[/color] (Tăng nhẹ tỷ lệ chính xác tấn công và tỷ lệ thành công phòng ngự của Bí Thể)
+
+--- *(Phần còn lại rất dài và chuyên sâu, tiếp theo là chi tiết từng loại tinh hoa như “Phong Thủy Sát Lực”, “Mầm Sống”, “Đại Yêu Nguyên Tinh”, “Tinh Hoa Thái Hư”, v.v.)*
+  [color=#FF0000]Phong Thủy Sát Lực[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp trong phòng hung sát (hung địa), nuốt các loại Độc Long Tủy, Địa Sát Chi Nguyên
+  [color=#2E589A]Tôi luyện xương:[/color][color=#6C3365]Huyết Cốt Âm Hồn[/color] (Tăng nhẹ sát thương chí mạng của Bí Thể)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Tà Ý Sinh Liên[/color] (Tăng nhẹ tỷ lệ trấn áp pháp bảo của Bí Thể)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#1E90FF]Tà Sát Khí Tức[/color] (Tăng nhẹ tỷ lệ xuyên khiên của Bí Thể)
+
+  [color=#FF0000]Mầm Sống[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp tại khu vực có hiệu ứng Mầm Sống, nuốt đan dược Hồi Nguyên, Hồi Khí
+  [color=#2E589A]Tôi luyện xương:[/color][color=#1E90FF]Bất Diệt Tủy Cốt[/color] (Tăng nhẹ giới hạn sinh mệnh tối đa của Thể Tu)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Khiếu Huyết Đồng Nguyên[/color] (Tăng nhẹ giới hạn sinh mệnh tối đa của Bí Thể)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#6C3365]Mạch Hồi Sinh Cơ[/color] (Tăng nhẹ tốc độ hồi sinh mệnh của Thể Tu)
+
+  [color=#FF0000]Đại Yêu Nguyên Tinh[/color]
+  [color=#2E589A]Cách thu thập:[/color] Nuốt nội đan yêu thú hoặc đan dược luyện từ nguyên liệu yêu thú
+  [color=#2E589A]Tôi luyện xương:[/color][color=#1E90FF]Yêu Tộc Cường Cốt[/color] (Tăng nhẹ độ cứng cáp của Bí Thể)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Thú Giác Linh Mẫn[/color] (Tăng nhẹ tỷ lệ chính xác và tỷ lệ né tránh của Bí Thể)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#6C3365]Hóa Hình Huyết Thống[/color] (Tăng nhẹ tốc độ hồi phục sinh mệnh của Bí Thể)
+
+  [color=#FF0000]Tinh Hoa Thái Hư[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp tại vị trí có thuộc tính Thái Hư hoặc nuốt đan dược/thảo dược có tính Thái Hư
+  [color=#2E589A]Tôi luyện xương:[/color][color=#1E90FF]Hư Không Chi Cốt[/color] (Tăng nhẹ tỷ lệ chính xác và tỷ lệ xuyên khiên của Bí Thể)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Thái Hư Phản Ứng[/color] (Tăng nhẹ tốc độ hồi chân khí và né tránh)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#6C3365]Thể Nhập Hư Vô[/color] (Tăng nhẹ tỷ lệ trấn áp và tỷ lệ né tránh)
+
+  [color=#FF0000]Tinh Hoa Âm Dương[/color]
+  [color=#2E589A]Cách thu thập:[/color] Thổ nạp tại vị trí Âm Dương Giao Thái, hoặc dùng vật phẩm Ngư Long Nhị Khí, Nhật Nguyệt Đồng Minh
+  [color=#2E589A]Tôi luyện xương:[/color][color=#1E90FF]Âm Dương Tịnh Hóa[/color] (Tăng nhẹ giới hạn và hồi phục sinh mệnh)
+  [color=#2E589A]Tôi luyện cơ quan:[/color][color=#228B22]Nhị Khí Hòa Dung[/color] (Tăng nhẹ giới hạn chân khí và tốc độ hồi chân khí)
+  [color=#2E589A]Tôi luyện huyết nhục:[/color][color=#6C3365]Đạo Thể Song Cực[/color] (Tăng nhẹ tỷ lệ chính xác và xuyên khiên)
+
+  [color=#FF0000]Lưu ý:[/color] Một số tinh hoa có thể xuất hiện trong nhiều tình huống, nhưng để tối ưu hiệu quả thu được từ khóa tốt nhất, nên lựa chọn đúng môi trường và vật phẩm thổ nạp.
+<Help Name="XC3YDX9" Root="XC3">
+  <Title>Toàn bộ Từ khóa và Chỉ số Chi tiết của Thể Tu</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung: Lâm Dạ Vô Sương[/color]
+
+  [color=#FF0000]Trang này chỉ nên xem khi bạn đã có hiểu biết cơ bản về hệ thống tu luyện của Thể Tu, vì phần lớn là số liệu dùng để tham khảo[/color]
+
+  [color=#2E589A]Thể loại từ khóa:[/color]
+  Các từ khóa được chia thành:  
+  [color=#228B22]Từ khóa cơ bản[/color] - Xuất hiện phổ biến, chỉ số thường nhỏ  
+  [color=#1E90FF]Từ khóa nâng cao[/color] - Có xác suất thấp hơn, chỉ số cao hơn  
+  [color=#6C3365]Từ khóa đặc biệt/hiếm[/color] - Khó xuất hiện, có thể thay đổi cơ chế vận hành của Thể Tu  
+  [color=#FF0000]Từ khóa cực phẩm (Phá giới/Thần cấp)[/color] - Chỉ có thể nhận được thông qua cơ duyên hiếm gặp
+
+  [color=#FF0000]Tổng số lượng từ khóa có thể có trên một bộ phận:[/color]  
+  - Mỗi bộ phận có thể có tối đa **4 từ khóa**  
+  - Tùy theo chất lượng tinh hoa và trạng thái lúc tôi thể, số lượng từ khóa sẽ thay đổi  
+  - Một số trạng thái đặc biệt hoặc Bí Thể có thể mở rộng thêm số lượng từ khóa tối đa
+
+  [color=#2E589A]Chỉ số cơ bản:[/color]
+  Tất cả chỉ số dưới đây đều áp dụng cho Bí Thể hoặc nhân vật khi sử dụng Bí Thể
+
+  ▶ [color=#228B22]Giới hạn sinh mệnh (HP Max)[/color]:  
+  - [color=#228B22]Cường Thể[/color]: +50~200  
+  - [color=#1E90FF]Bất Diệt Thể[/color]: +300~500  
+  - [color=#6C3365]Bất Tử Kim Thân[/color]: +800~1200  
+  - [color=#FF0000]Bất Tử Đạo Thể[/color]: +2000+
+
+  ▶ [color=#228B22]Giới hạn chân khí (MP Max)[/color]:  
+  - [color=#228B22]Linh Khiếu Khai Phát[/color]: +50~150  
+  - [color=#1E90FF]Nguyên Cơ Cộng Hưởng[/color]: +300~450  
+  - [color=#6C3365]Vô Tận Linh Tàng[/color]: +600~900  
+  - [color=#FF0000]Thái Hư Vô Cực[/color]: +1500+
+
+  ▶ [color=#228B22]Hồi phục sinh mệnh[/color]:  
+  - [color=#228B22]Sinh Mạch Khởi Nguyên[/color]: +1.5~2.0/s  
+  - [color=#1E90FF]Linh Huyết Hồi Nguyên[/color]: +3.5~5.0/s  
+  - [color=#6C3365]Hồi Thiên Huyết Ấn[/color]: +8.0~12.0/s  
+  - [color=#FF0000]Đạo Thể Tự Tại[/color]: +20.0+/s
+
+  ▶ [color=#228B22]Hồi phục chân khí[/color]:  
+  - [color=#228B22]Dẫn Khí Tự Lưu[/color]: +1.5~2.5/s  
+  - [color=#1E90FF]Nguyên Lưu Phản Phục[/color]: +4.0~6.0/s  
+  - [color=#6C3365]Thái Hư Hóa Khí[/color]: +9.0~14.0/s  
+  - [color=#FF0000]Đạo Khí Đồng Sinh[/color]: +25.0+/s
+
+  ▶ [color=#228B22]Sát thương cơ bản (Đòn đánh bình thường)[/color]:  
+  - [color=#228B22]Lực Lượng Tăng Cường[/color]: +3%~8%  
+  - [color=#1E90FF]Bí Lực Khuếch Đại[/color]: +10%~20%  
+  - [color=#6C3365]Thiên Bạo Lực Bộc[/color]: +30%~50%  
+  - [color=#FF0000]Sát Thiên Chi Thể[/color]: +100%+
+
+  ▶ [color=#228B22]Xuyên Khiên[/color]:  
+  - [color=#228B22]Phá Cốt Thủ[/color]: +2%~5%  
+  - [color=#1E90FF]Thần Lực Xuyên Tâm[/color]: +6%~10%  
+  - [color=#6C3365]Hủy Diệt Tinh Chuẩn[/color]: +12%~20%  
+  - [color=#FF0000]Đạo Phá Thiên Uy[/color]: +30%+
+
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC3YDX9" Root="XC3">
+  <Title>Toàn bộ Từ khóa và Chỉ số Chi tiết của Thể Tu</Title>
+  <Text>
+  <![CDATA[
+
+  ▶ [color=#228B22]Kháng sát thương (Giảm sát thương nhận vào)[/color]:  
+  - [color=#228B22]Cốt Cách Kiên Cố[/color]: -3%~6%  
+  - [color=#1E90FF]Kim Cương Bất Hoại[/color]: -8%~15%  
+  - [color=#6C3365]Bất Diệt Hộ Thể[/color]: -20%~30%  
+  - [color=#FF0000]Vạn Pháp Bất Xâm[/color]: -50%+
+
+  ▶ [color=#228B22]Miễn khống chế[/color]:  
+  - [color=#228B22]Ý Chí Kiên Định[/color]: +10%~25%  
+  - [color=#1E90FF]Tâm Như Chỉ Thủy[/color]: +30%~45%  
+  - [color=#6C3365]Vô Tâm Vô Ngã[/color]: +60%~75%  
+  - [color=#FF0000]Thánh Tâm Bất Loạn[/color]: +90%~100%
+
+  ▶ [color=#228B22]Phản đòn sát thương[/color]:  
+  - [color=#228B22]Chấn Lực Hồi Kích[/color]: +3%~6%  
+  - [color=#1E90FF]Phản Chấn Bạo Ngược[/color]: +8%~12%  
+  - [color=#6C3365]Thiên Lý Hồi Thiểm[/color]: +15%~25%  
+  - [color=#FF0000]Thiên Đạo Luân Hồi[/color]: +40%+
+
+  ▶ [color=#228B22]Hút máu (Hồi sinh mệnh theo sát thương gây ra)[/color]:  
+  - [color=#228B22]Thể Hấp Linh Huyết[/color]: 2%~5%  
+  - [color=#1E90FF]Nguyên Huyết Thôn Phệ[/color]: 6%~10%  
+  - [color=#6C3365]Huyết Hải Vô Tận[/color]: 12%~20%  
+  - [color=#FF0000]Huyết Tổ Trở Về[/color]: 30%+
+
+  ▶ [color=#228B22]Hiệu ứng khi tử vong[/color]:  
+  - [color=#228B22]Hồi Sinh Giả[/color]: Có xác suất 15% hồi sinh với 10% HP  
+  - [color=#1E90FF]Phản Kích Sau Cùng[/color]: Tạo sát thương diện rộng khi chết  
+  - [color=#6C3365]Tàn Hồn Bất Diệt[/color]: Vẫn tồn tại dưới dạng linh hồn trong 3 giây  
+  - [color=#FF0000]Chuyển Sinh Thần Tích[/color]: Hồi sinh toàn trạng thái và tăng mạnh sức mạnh tạm thời
+
+  ▶ [color=#228B22]Miễn thương khi HP thấp[/color]:  
+  - [color=#228B22]Tử Trung Cầu Sinh[/color]: Khi HP < 20%, giảm sát thương nhận vào 10%  
+  - [color=#1E90FF]Chết Cũng Không Lui[/color]: Khi HP < 10%, tăng kháng +20%  
+  - [color=#6C3365]Cận Tử Phản Kích[/color]: Khi HP < 10%, tăng công +30%  
+  - [color=#FF0000]Bất Diệt Tái Sinh[/color]: Khi HP tụt xuống 0, duy trì trạng thái bất tử 3 giây
+
+  ▶ [color=#228B22]Hấp thu sát thương (Tạo khiên chắn)[/color]:  
+  - [color=#228B22]Hộ Thể Tự Sinh[/color]: Mỗi 5s tạo khiên bằng 3% HP tối đa  
+  - [color=#1E90FF]Nguyên Lực Kết Khiên[/color]: Mỗi 10s hấp thu 100~300 sát thương  
+  - [color=#6C3365]Hư Không Kết Giới[/color]: Khi nhận sát thương chí mạng tạo khiên bảo hộ  
+  - [color=#FF0000]Thiên Cơ Vô Pháp[/color]: Có xác suất vô hiệu hóa hoàn toàn sát thương 1 lần
+
+  ▶ [color=#228B22]Khi đánh trúng có hiệu ứng đặc biệt[/color]:  
+  - [color=#228B22]Lực Kích Choáng Váng[/color]: Có 5% xác suất gây choáng trong 1s  
+  - [color=#1E90FF]Công Kích Rung Chấn[/color]: 10% xác suất làm chậm tốc độ di chuyển/kỹ năng  
+  - [color=#6C3365]Oanh Kích Ngũ Tạng[/color]: 15% xác suất làm mục tiêu suy yếu (giảm công/kháng)  
+  - [color=#FF0000]Thiên Uy Chấn Nộ[/color]: Có xác suất cao gây hỗn loạn hoặc định thân  
+
+  ▶ [color=#228B22]Bộc phát khi tấn công[/color]:  
+  - [color=#228B22]Tăng Cường Thể Thuật[/color]: Có 20% xác suất tăng công trong 3s  
+  - [color=#1E90FF]Chiến Ý Dâng Trào[/color]: Khi đánh trúng liên tục 3 đòn, tăng tốc đánh  
+  - [color=#6C3365]Chiến Ý Bất Tận[/color]: Mỗi lần đánh trúng có xác suất phục hồi thể lực  
+  - [color=#FF0000]Thần Lực Phá Thiên[/color]: Mỗi đòn đánh có xác suất cực cao gây sát thương gấp đôi
+
+  ▶ [color=#228B22]Tăng tốc hồi thể lực/kỹ năng[/color]:  
+  - [color=#228B22]Hô Hấp Thể Khí[/color]: Tăng hồi thể lực tự nhiên +5~10%  
+  - [color=#1E90FF]Kinh Mạch Tự Dẫn[/color]: Rút ngắn thời gian hồi kỹ năng chủ động  
+  - [color=#6C3365]Nội Tức Tự Chuyển[/color]: Hồi kỹ năng khi bị đánh trúng  
+  - [color=#FF0000]Huyết Khí Vô Tận[/color]: Mỗi lần sát thương đều hồi 1 phần thể lực
+
+  ▶ [color=#228B22]Kích hoạt kỹ năng khi bị đánh[/color]:  
+  - [color=#228B22]Phản Ứng Bản Năng[/color]: Có 10% xác suất phản công tự động  
+  - [color=#1E90FF]Thể Vệ Phản Xạ[/color]: Kỹ năng hộ thể tự động kích hoạt khi HP giảm  
+  - [color=#6C3365]Phòng Ngự Bản Năng[/color]: Khi bị tấn công sẽ có xác suất bật khiên  
+  - [color=#FF0000]Thiên Tượng Phản Kích[/color]: Kích hoạt kỹ năng diện rộng khi bị đánh liên tục
+
+  ▶ [color=#228B22]Tự động phục hồi trạng thái bất lợi[/color]:  
+  - [color=#228B22]Kinh Huyệt Lưu Chuyển[/color]: Tăng tốc độ xóa trạng thái bất lợi  
+  - [color=#1E90FF]Tẩy Tủy Hoán Cốt[/color]: Có xác suất tự giải trừ 1 hiệu ứng bất lợi  
+  - [color=#6C3365]Huyết Tủy Ngự Độc[/color]: Giảm thời gian trúng độc/thiêu đốt/hôn mê  
+  - [color=#FF0000]Thánh Thể Bất Tịnh[/color]: Miễn dịch hoàn toàn trạng thái xấu trong thời gian ngắn sau khi bị khống chế
+
+  ▶ [color=#228B22]Tương thích với Bí Thể (liên quan khi luyện thể)[/color]:  
+  - [color=#228B22]Thân Cốt Cường Hóa[/color]: Hiệu quả Bí Thể tăng +5%  
+  - [color=#1E90FF]Ngũ Tạng Cố Bản[/color]: Mỗi phần Bí Thể cường hóa tăng chỉ số thêm 10%  
+  - [color=#6C3365]Tinh Huyết Thể Dung[/color]: Kết hợp nhiều loại Bí Thể không bị xung đột  
+  - [color=#FF0000]Thánh Huyết Thể Thần[/color]: Tất cả Bí Thể hiệu quả nhân đôi, không bị giới hạn số lượng
+
+  [color=#FF0000]Vui lòng chỉ tham khảo trang này khi bạn đã có hiểu biết nhất định về hệ thống tu luyện Thể Tu, vì nội dung có rất nhiều số liệu
+  Do việc liệt kê dữ liệu một cách đơn thuần thường không hấp dẫn, nên tôi đã sắp xếp theo thứ tự sức mạnh chỉ số để các bạn dễ tìm kiếm dòng mình cần. Nếu không rõ dòng chỉ số xuất hiện từ đâu, hãy xem mục trước đó.[/color]
+
+  [color=#6C3365]Cách tính toán:
+  1. Giá trị cơ bản
+  2. Tỉ lệ tăng cường
+  3. Giá trị cộng thêm
+  4. Tăng cường toàn cục
+  5. Tăng hoặc giảm thuộc tính của người luyện thể
+  Hai mục đầu áp dụng cho bí thể: (giá trị cơ bản) * tỉ lệ tăng + giá trị cộng thêm = thuộc tính cơ bản bí thể.
+  Tăng cường toàn cục áp dụng cho tất cả bí thể: (thuộc tính cơ bản bí thể) * (1 + tăng cường toàn cục) = thuộc tính cuối cùng.
+  Tăng hoặc giảm thuộc tính người luyện thể áp dụng lên chính người đó, không ảnh hưởng bí thể. Ví dụ: Tiên Thiên Phản Chiếu tăng tốc độ hồi Chân Khí cơ bản 2/s, thể hiện trực tiếp trên bảng chỉ số.[/color]
+
+  Vì vậy, các dòng tăng cường toàn cục thường tốt hơn so với các dòng chỉ áp dụng cho bí thể cụ thể, và chúng thường là dòng tím hoặc vàng hiếm. Tuy nhiên cũng không hoàn toàn tuyệt đối, vẫn phải so sánh mức độ tăng cụ thể.
+
+  Với cơ quan, ưu tiên chọn dòng hồi phục Chân Khí.
+  Bí thể tấn công như xương và huyết nhục nên ưu tiên các dòng liên quan đến công kích.
+  Bí thể phòng thủ như xương và huyết nhục nên ưu tiên các dòng phòng thủ.
+
+  Do có khả năng đánh đổi tỷ lệ chính xác để lấy sát thương, nên cũng liệt kê chỉ số chính xác tấn công.
+  Còn tỷ lệ phòng thủ thành công thì không liệt kê vì sau khi tinh luyện đầy đủ gần như không còn vấn đề về tỷ lệ phòng thủ.
+
+  [color=#FF0000]Từ khóa xung đột[/color]: Các dòng không thể xuất hiện cùng nhau trên cùng một bộ phận
+  Âm Dương xung đột: dòng Tinh Hoa Thái Dương và Tinh Hoa Thái Âm không thể cùng xuất hiện; dòng Chân Hoa Cửu Dương và Chân Tinh Huyền Nguyệt cũng vậy, chỉ chọn một.
+  Ngũ Hành và Ngũ Hành Tiên Thiên xung đột: chỉ chọn một trong năm loại.
+
+  Toàn bộ chỉ số dòng trong trang này đều là giá trị tối đa sau khi tinh luyện, tức Vàng*1, Tím*4, Lam*9, Lục*16, luyện tối đa đến 100 hoặc 999.
+
+  [color=#FF0000]I. Sắp xếp theo sức mạnh bí thể giảm dần[/color]
+  [color=#2E589A]1. Xương[/color]
+      Xương Bách Luyện +1500 sức mạnh cơ bản（+3000 độ cứng cơ bản, +50 tiêu hao chân khí, +10% giới hạn chân khí, +100 tuổi thọ tối đa, +100% lượng ăn）
+      [color=#B8860B]Hóa Thân Tổ Tiên[/color] +1000%（+1000% độ cứng）
+      [color=#B8860B]Cửu Hoàng Viêm Hài[/color] +500%（+100 sức mạnh cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%（+5% sức mạnh tất cả bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Lực Phá Diệt[/color] +200 giá trị cơ bản
+      [color=#B8860B]Ngũ Đức Tránh Kiếp[/color] +500%（+5% xuyên khiên toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%（+5% chính xác toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Linh Minh Ngọc Cốt[/color] +500%（+100 độ cứng cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500%（+5% độ cứng toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Bát Cực Chân Lực[/color] +500%（+5% tỉ lệ áp chế toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Tam Viên Tôn Lực[/color] +500%（+5% tỉ lệ phòng thành toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#6C3365]Chúc Long * Ác Ngục Chi Hài[/color] +560%（-160% chính xác bí thể）
+      [color=#1E90FF]Xương Cuồng Khí[/color] +540%（-45% chính xác và tỷ lệ phòng thủ bí thể）
+      [color=#6C3365]Ngũ Hành * Địa Hỏa Thiên Luyện Chi Cốt[/color] +480%（+100 sức mạnh và độ cứng cơ bản）
+      [color=#6C3365]Âm Dương * Nhiệt Thiêu Chi Hài[/color] +480%（+10% tốc độ luyện thể của người luyện）
+      [color=#6C3365]Xương Sừng Long Văn[/color] +480%
+      [color=#6C3365]Xương Dã Man Hóa[/color] +400%（-80% chính xác, tỷ lệ phòng thủ bí thể; -40% tỷ lệ pháp bảo áp chế）
+      [color=#1E90FF]Xương Sinh Động[/color] +360%（+360% độ cứng bí thể）
+      [color=#1E90FF]Xương Cùng Tận[/color] +360%（-90% độ cứng bí thể）
+      [color=#1E90FF]Xương Sắc Bén[/color] +320%
+      [color=#228B22]Hóa Hỏa Linh[/color] +128%
+  [color=#2E589A]2. Cơ quan[/color]
+      [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%（+5% sức mạnh toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Hồng Lô Ngoại Diễn[/color] +500%（+5% xuyên khiên cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Ngũ Đức Tránh Kiếp[/color] +500%（+5% xuyên khiên toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%（+5% chính xác toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500%（+5% độ cứng toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Huyền Khiếu Nội Sinh[/color] +500%（+1% áp chế pháp bảo cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Bát Cực Chân Lực[/color] +500%（+5% tỉ lệ áp chế toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Tam Viên Tôn Lực[/color] +500%（+5% tỷ lệ phòng thành toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#1E90FF]Cuồng Khí Hóa Sinh[/color] +360%（-45% chính xác bí thể, tỷ lệ phòng thủ）
+
+  [color=#2E589A]3. Huyết nhục[/color]
+      Huyết nhục Bách Luyện +1000 sức mạnh cơ bản（+2000 độ cứng cơ bản, +2% tỉ lệ công/phòng cơ bản, +50 tiêu hao chân khí, +10% giới hạn chân khí, +100 tuổi thọ tối đa, +100% lượng ăn）
+      [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%（+5% sức mạnh toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Ngũ Đức Tránh Kiếp[/color] +500%（+5% xuyên khiên toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Tam Dương Xích Huyết[/color] +500%（+2% chính xác cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%（+5% chính xác toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500%（+5% độ cứng toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Bát Cực Chân Lực[/color] +500%（+5% tỉ lệ áp chế toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Thái Tố Băng Cơ[/color] +500%（+2% tỷ lệ phòng thủ cơ bản, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#B8860B]Tam Viên Tôn Lực[/color] +500%（+5% tỷ lệ phòng thành toàn bộ bí thể, +500% độ cứng, +150% tỉ lệ công/phòng, +1.5% xuyên khiên và áp chế, +100% hồi chân khí bí thể）
+      [color=#6C3365]Ngũ Hành * Hoàng Tẫn Xích Nhiên Chi Huyết[/color] +480%（+1% chính xác và phòng thủ bí thể cơ bản）
+      [color=#1E90FF]Huyết Nhục Diệt Hoạt[/color] +360%（+45% xuyên công bí thể）
+      [color=#1E90FF]Cuồng Khí Chi Huyết[/color] +360%（-45% chính xác và phòng thủ bí thể）
+      [color=#1E90FF]Xâm Thực Chi Huyết[/color] +270%
+      [color=#6C3365]Khát Huyết Chi Cơ[/color] +240%（+80% chính xác bí thể）
+[color=#FF0000]2. Sắp xếp theo tỷ lệ xuyên hộ thuẫn Bí Thể giảm dần[/color]
+[color=#2E589A]1. Xương[/color]
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +1.5% （+5% xuyên hộ thuẫn tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Cửu Hoàng Viêm Hài[/color] +1.5% （+100 uy lực cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Chu Thiên Tinh Huy</color> +1.5% （+5% tỷ lệ đánh trúng tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Linh Minh Ngọc Cốt[/color] +1.5% （+100 kiên cường cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +1.5% （+5% uy lực tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +1.5% （+5% kiên cường tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Bát Cực Chân Lực[/color] +1.5% （+5% tỷ lệ trấn áp tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +1.5% （+5% tỷ lệ phòng ngự thành công tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#6C3365]Ngũ Hành*Thiên Kim Nhận Hóa Chi Cốt[/color] +1.2% （+100 uy lực và kiên cường cơ bản của Bí Thể）
+    [color=#6C3365]Thôn Linh Chi Cốt[/color] +1.2% （+8/s tốc độ tiêu hao chân khí Bí Thể tăng thêm）
+    [color=#6C3365]Ảo Hình Chi Cốt[/color] +0.8% （-120% uy lực Bí Thể, +80% trấn áp pháp bảo Bí Thể）[color=#FF0000]Không khuyến nghị![/color]
+    [color=#1E90FF]Yêu Thực Hài Cốt[/color] +0.45% （+4.5/s tiêu hao chân khí Bí Thể tăng thêm）
+    [color=#1E90FF]Huyền Sát Chi Cốt[/color] +4.5% giá trị cơ bản
+    [color=#228B22]Kim Linh Hóa[/color] +1.28% giá trị cơ bản
+
+[color=#2E589A]2. Cơ quan[/color]
+    [color=#B8860B]Hồng Lô Ngoại Diễn[/color] +1.5% （+5% xuyên hộ thuẫn cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +150% xác suất trấn áp pháp bảo, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +1.5% （+5% xuyên hộ thuẫn tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +1.5% （+5% uy lực tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +1.5% （+5% tỷ lệ đánh trúng tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +1.5% （+5% kiên cường tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Huyền Khiếu Nội Sinh[/color] +1.5% （+1% trấn áp pháp bảo cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +150% xác suất trấn áp pháp bảo, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Bát Cực Chân Lực[/color] +1.5% （+5% tỷ lệ trấn áp tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +1.5% （+5% tỷ lệ phòng ngự thành công tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+
+[color=#2E589A]3. Huyết nhục[/color]
+    [color=#B8860B]Tam Dương Xích Huyết[/color] +1.5% （+2% tỷ lệ đánh trúng cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +1.5% （+5% uy lực tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +1.5% （+5% kiên cường tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Bát Cực Chân Lực[/color] +1.5% （+5% tỷ lệ trấn áp tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Tố Băng Cơ[/color] +1.5% （+2% tỷ lệ phòng thủ thành công cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +1.5% （+5% tỷ lệ đánh trúng tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +1.5% （+5% tỷ lệ phòng ngự thành công tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ công/thủ, +1.5% tỷ lệ trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#6C3365]Ngũ Hành*Ngũ Linh Thông Lôi Chi Cơ[/color] +1.2% （+1% tỷ lệ đánh trúng và phòng ngự cơ bản của Bí Thể）
+    [color=#1E90FF]Huyết Nhục Diệt Hoạt[/color] +0.45% （+360% uy lực Bí Thể）
+    [color=#1E90FF]Huyết Suy Tàn[/color] +0.45% （-90% kiên cường Bí Thể）
+    [color=#228B22]Kim Linh Hóa[/color] +1.28% giá trị cơ bản
+[color=#FF0000]3. Sắp xếp theo độ kiên cường của Bí Thể giảm dần[/color]
+[color=#2E589A]1. Xương[/color]
+    Xương Bách Luyện +3000 kiên cường cơ bản （+1500 uy lực cơ bản, +50 tiêu hao chân khí, +10% giới hạn chân khí, +100 giới hạn tuổi thọ, +100% lượng ăn）
+    [color=#B8860B]Nguyên Tổ Hóa[/color] +1000% （+1000% uy lực）
+    [color=#B8860B]Linh Minh Ngọc Cốt[/color] +500% （+100 kiên cường cơ bản, +500% uy lực, +150% tỷ lệ công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500% （+5% kiên cường tất cả Bí Thể, +500% uy lực, +150% tỷ lệ công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Cửu Hoàng Viêm Hài[/color] +500% （+100 uy lực cơ bản, +500% uy lực, +150% tỷ lệ công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%
+    （+5% uy lực tất cả Bí Thể, +500% uy lực, +150% công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +500%
+    （+5% xuyên hộ thuẫn tất cả Bí Thể, +500% uy lực, +150% công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí）
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%
+    （+5% tỷ lệ đánh trúng Bí Thể, +500% uy lực, +150% công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí）
+    [color=#B8860B]Bát Cực Chân Lực[/color] +500%
+    （+5% tỷ lệ trấn áp, +500% uy lực, +150% công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí）
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +500%
+    （+5% phòng thủ thành công, +500% uy lực, +150% công/thủ, +1.5% xuyên hộ thuẫn & trấn áp, +100% hồi chân khí）
+    [color=#B8860B]Đạo Hóa Chi Lực[/color] +200 giá trị cơ bản
+    [color=#6C3365]Âm Dương*Cốt Hàn Triệt[/color] +480% （+2% né tránh toàn cục）
+    [color=#6C3365]Ngũ Hành*Cốt Nham Hóa Vạn Quân[/color] +480% （+100 uy lực và kiên cường cơ bản Bí Thể）
+    [color=#6C3365]Ngoại Thực Dị Sinh[/color] +400% （-80% tỷ lệ đánh trúng và phòng ngự Bí Thể, -40% xác suất trấn áp pháp bảo）
+    [color=#1E90FF]Cốt Hóa Tro[/color] +360% （+90% tỷ lệ phòng ngự Bí Thể）
+    [color=#1E90FF]Cốt Sinh Kích Bạo[/color] +360% （+360% uy lực Bí Thể）
+    [color=#228B22]Cốt Hóa Thép[/color] +320%
+    [color=#228B22]Thổ Linh Hóa[/color] +128%
+
+[color=#2E589A]2. Cơ quan[/color]
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500%
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%
+    [color=#B8860B]Hồng Lô Ngoại Diễn[/color] +500%
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +500%
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%
+    [color=#B8860B]Bát Cực Chân Lực[/color] +500%
+    [color=#B8860B]Huyền Khiếu Nội Sinh[/color] +500%
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +500%
+
+[color=#2E589A]3. Huyết nhục[/color]
+    Huyết Nhục Bách Luyện +2000 kiên cường cơ bản （+1000 uy lực cơ bản, +2% công/thủ cơ bản, +50 tiêu hao chân khí, +10% giới hạn chân khí, +100 tuổi thọ, +100% lượng ăn）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +500%
+    [color=#6C3365]Chúc Long*Minh Quang Chi Cơ[/color] +560% （-160% phòng thủ Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +500%
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +500%
+    [color=#B8860B]Tam Dương Xích Huyết[/color] +500%
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +500%
+    [color=#B8860B]Bát Cực Chân Lực[/color] +500%
+    [color=#B8860B]Thái Tố Băng Cơ[/color] +500%
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +500%
+    [color=#6C3365]Ngũ Hành*Tụ Sinh Sa Hóa Huyết Nhục[/color] +480% （+1% tỷ lệ phòng thủ và đánh trúng cơ bản Bí Thể）
+    [color=#6C3365]Long Lân Hóa[/color] +480%
+    [color=#1E90FF]Huyết Nhục Tăng Sinh[/color] +360%
+    [color=#6C3365]Vô Cảm Chi Cơ[/color] +240% （+640% xác suất trấn áp pháp bảo）
+    [color=#228B22]Thổ Linh Hóa[/color] +128%
+
+[color=#FF0000]4. Sắp xếp theo tỷ lệ đánh trúng của Bí Thể giảm dần[/color]
+[color=#2E589A]1. Xương[/color]
+    [color=#6C3365]Ngũ Hành*Sinh Huyền Mộc Hóa Chi Cốt[/color] +240% （+100 uy lực và kiên cường cơ bản Bí Thể）（+240% tỷ lệ phòng ngự cơ bản）
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +150% （+5% tỷ lệ đánh trúng tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Cửu Hoàng Viêm Hài[/color] +150% （+100 uy lực cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Thái Hư Thần Nguyên[/color] +150% （+5% uy lực tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Đức Tị Kiếp[/color] +150% （+5% xuyên hộ thuẫn tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Linh Minh Ngọc Cốt[/color] +150% （+100 kiên cường cơ bản, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Ngũ Hành Vạn Hóa[/color] +150% （+5% kiên cường tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Bát Cực Chân Lực[/color] +150% （+5% tỷ lệ trấn áp tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#B8860B]Tam Viên Tôn Lực[/color] +150% （+5% tỷ lệ phòng ngự thành công tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn và trấn áp, +100% hồi chân khí Bí Thể）
+    [color=#6C3365]Không Tủy Cốt[/color] +120% （+120% tỷ lệ phòng ngự Bí Thể）
+    [color=#6C3365]Thông Linh Ngọc Cốt[/color] +1.6% giá trị cơ bản （+1.6% tỷ lệ phòng ngự cơ bản）
+    [color=#228B22]Mộc Linh Hóa[/color] +1.28% giá trị cơ bản （+1.28% tỷ lệ phòng ngự cơ bản）
+    [color=#6C3365]Chúc Long*Thiện Đình Chi Cốt[/color] +320% （-280% uy lực Bí Thể）[color=#FF0000]Không khuyến nghị！[/color]
+[color=#2E589A]2. Cơ quan[/color]
+    [color=#B8860B]Chu Thiên Tinh Huy[/color] +150% （+5% tỷ lệ đánh trúng tất cả Bí Thể, +500% uy lực và kiên cường, +150% tỷ lệ phòng ngự, +1.5% xuyên hộ thuẫn & trấn áp, +1
+  ]]>
+  </Text>
+</Help>
+
+	<Help Name="XC3YDX10" Root="XC3">
+		<Title>Hiệu Quả Toàn Bộ Bí Thể của Thể Tu</Title>
+<Text>
+<![CDATA[
+[color=#6C3365]Biên soạn: Lâm Dạ Vô Sương  
+Đặc biệt cảm ơn đại thần Chư Quân - Chúc Mừng Bar đã tổng hợp[/color]
+
+[color=#FF0000]I. Thái Cổ Hình Ý Lục Hợp Chân Thể[/color]
+
+[color=#F75000]Hỗn Nguyên Tý (Trái/Phải)[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +150, Phòng ngự +100, Tỷ lệ đánh trúng +30%, Tỷ lệ phòng ngự thành công +10%  
+                    Tỷ lệ xuyên giáp +1%, Tỷ lệ trấn áp pháp bảo +1%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng +10%  
+    [color=#6C3365]Tầng 3:[/color] Tấn công +200  
+    [color=#6C3365]Tầng 4:[/color] Tỷ lệ trấn áp pháp bảo +4%  
+    [color=#6C3365]Tầng 5:[/color] Tấn công +500  
+
+[color=#F75000]Lục Hợp Huyền Thông Xích[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ trấn áp pháp bảo +20%  
+
+[color=#F75000]Ngũ Hình Quyền[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ xuyên giáp +5%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ xuyên giáp +15%  
+
+[color=#F75000]Anh Hùng Hợp Hình[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +1000, Tỷ lệ đánh trúng +20%, Tỷ lệ xuyên giáp +20%  
+
+[color=#F75000]Chân Dương Linh Lung Tâm[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tốc độ luyện thể +20%  
+    [color=#6C3365]Tầng 2:[/color] Hệ số Phẫn Nộ Cuồng Bạo +50%  
+
+[color=#F75000]Huyền Âm Lưu Ly Tâm[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ né tránh +5%  
+    [color=#6C3365]Tầng 2:[/color] Giảm tiêu hao trấn áp pháp bảo 100%  
+
+[color=#F75000]Thiên Long Cột Sống[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công +5%  
+    [color=#6C3365]Tầng 2:[/color] Tấn công +5%  
+    [color=#6C3365]Tầng 3:[/color] Tấn công +5%  
+
+[color=#F75000]Thiên Địa Hồng Lô[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tốc độ tiêu hao thức ăn +50%, Tốc độ hồi nguyên khí +50%, Giới hạn no +25  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ nuốt để thu tinh hoa +50%, Lượng tinh hoa thu được +25%, Giới hạn no +50  
+    [color=#6C3365]Tầng 3:[/color] Tốc độ tiêu hao thức ăn +100%, Tốc độ hồi nguyên khí +100%, Giới hạn no +75  
+    [color=#6C3365]Tầng 4:[/color] Tỷ lệ nuốt để thu tinh hoa +100%, Lượng tinh hoa thu được +50%  
+    [color=#6C3365]Tầng 5:[/color] Mở khóa pháp thổ nạp Kình Tức  
+
+    [color=#FF0000]Pháp thổ nạp Kình Tức: Duy trì 18 giây, tạo ra hiệu quả thổ nạp tương đương 1800 giây, sau đó hiệu suất thổ nạp trong 10 ngày tiếp theo giảm xuống -45%[/color]
+
+		[color=#F75000]Huyền Mộc Bàn Căn Chân[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +100, Phòng ngự +150, Tỷ lệ đánh trúng +5%, Tỷ lệ phòng ngự thành công +10%  
+                    Tỷ lệ xuyên giáp +1%, Tỷ lệ trấn áp pháp bảo +1%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ phòng ngự thành công +10%  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Phòng ngự +200  
+    [color=#6C3365]Tầng 4:[/color] Xác suất trấn áp pháp bảo +4%  
+    [color=#6C3365]Tầng 5:[/color] Giá trị cơ bản Phòng ngự +500  
+
+[color=#F75000]Huyền Quy Giáp[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Phòng ngự +50  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ phòng ngự thành công +15%  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Phòng ngự +100  
+
+[color=#F75000]Lục Ngự Trích Lôi Thủ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ đánh trúng +5%, Tỷ lệ phòng ngự thành công +5%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng +5%, Tỷ lệ phòng ngự thành công +5%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ đánh trúng +5%, Tỷ lệ phòng ngự thành công +5%  
+
+[color=#FF0000]II. Man Cực Kim Thân[/color]
+
+[color=#F75000]Hám Uyên Chân[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +150, Tỷ lệ đánh trúng +10%, Tỷ lệ xuyên giáp +1%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng +10%  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Tấn công +200  
+    [color=#6C3365]Tầng 4:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 5:[/color] Giá trị cơ bản Tấn công +500  
+
+[color=#F75000]Lưỡng Giới Thông Thánh Thủ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ xuyên giáp +5%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ xuyên giáp +15%  
+
+[color=#F75000]Cửu Nhạc Ngự Thiên Đỉnh[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +200  
+    [color=#6C3365]Tầng 2:[/color] Giá trị cơ bản Tấn công +500  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Tấn công +1000  
+
+[color=#F75000]Thiên Thuẫn Chân[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Tấn công +100, Phòng ngự +150, Tỷ lệ đánh trúng +10%, Tỷ lệ phòng ngự thành công +30%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ phòng ngự thành công +10%  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Phòng ngự +500  
+    [color=#6C3365]Tầng 4:[/color] Tỷ lệ phòng ngự thành công +20%  
+
+[color=#F75000]Thôn Linh Diệt Kiếp Quyền[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ xuyên giáp +20%  
+    [color=#6C3365]Tầng 2:[/color] Kháng ngũ hành +10%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ xuyên giáp +15%, Kháng ngũ hành +6%  
+
+[color=#F75000]Man Cực Bất Diệt Thể[/color]  
+    [color=#6C3365]Tầng 1:[/color] Giá trị cơ bản Phòng ngự +200  
+    [color=#6C3365]Tầng 2:[/color] Giá trị cơ bản Phòng ngự +500  
+    [color=#6C3365]Tầng 3:[/color] Giá trị cơ bản Phòng ngự +1200  
+    [color=#6C3365]Tầng 4:[/color] Giá trị cơ bản Phòng ngự +2000  
+
+[color=#F75000]Cửu Liệt Thần Huyết[/color]  
+    [color=#6C3365]Tầng 1:[/color] Học được pháp luyện thể Cửu Liệt  
+    [color=#FF0000]Pháp luyện thể Cửu Liệt: Dùng pháp này luyện cột sống có thể nhận được dòng từ khóa “Cửu Liệt Chi Cốt”, tăng giới hạn dòng cốt +1[/color]  
+
+[color=#F75000]Man Thần Tâm[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tốc độ hồi chân khí +20  
+    [color=#6C3365]Tầng 2:[/color] Tốc độ hồi chân khí +40  
+    [color=#6C3365]Tầng 3:[/color] Tốc độ hồi chân khí +60  
+
+
+		[color=#F75000]Man Cực Chiến Ý[/color]  
+    [color=#6C3365]Tầng 1:[/color] Mở khóa tư thế chiến đấu: Man Cực Chiến Ý  
+    [color=#FF0000]Khi ở tư thế Man Cực Chiến Ý: Tấn công và tỷ lệ đánh trúng +30%, Phòng ngự và tỷ lệ phòng ngự thành công -25%, đồng thời ưu tiên tấn công thân thể chính của địch[/color]  
+
+[color=#F75000]Bát Cực Chi Nhãn[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ đánh trúng toàn cục +10%  
+
+[color=#F75000]Miệng Nuốt Tận Cùng[/color]  
+    [color=#6C3365]Tầng 1:[/color] Nhận được thần thông: Miệng Nuốt Tận Cùng  
+    [color=#FF0000]Khi sử dụng Miệng Nuốt Tận Cùng, tốc độ tiêu hao sinh mệnh tăng 50000%[/color]  
+
+
+[color=#FF0000]III. Thánh Thể Yêu Tộc[/color]  
+
+[color=#F75000]Yêu Độc Nha[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công cơ bản +150, Tỷ lệ đánh trúng +10%, Tỷ lệ xuyên giáp +15%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng +10%  
+    [color=#6C3365]Tầng 3:[/color] Tấn công cơ bản +150  
+
+[color=#F75000]Yêu Ảnh Liệt Phong Vĩ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công cơ bản +150, Tỷ lệ đánh trúng +10%, Tỷ lệ trấn áp pháp bảo +5%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ trấn áp pháp bảo +5%  
+    [color=#6C3365]Tầng 3:[/color] Tấn công cơ bản +500  
+
+[color=#F75000]Động Hư Trảo[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ đánh trúng +10%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng +20%  
+    [color=#6C3365]Tầng 3:[/color] Tấn công cơ bản +500  
+
+[color=#F75000]Lăng Tiêu Đạp[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công cơ bản +500  
+
+[color=#F75000]Thiên Mang Yêu Tông[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ xuyên giáp +5%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ xuyên giáp +20%  
+
+[color=#F75000]Thực Cốt Thần Phong[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ xuyên giáp +10%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ xuyên giáp +10%  
+
+[color=#F75000]Hỗn Thiên Yêu Giáp[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ phòng ngự thành công +50%  
+
+[color=#F75000]Yêu Ngự Huyền Lân[/color]  
+    [color=#6C3365]Tầng 1:[/color] Phòng ngự cơ bản +500  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ phòng ngự thành công +20%  
+
+[color=#F75000]Vạn Hóa Vũ Y[/color]  
+    [color=#6C3365]Tầng 1:[/color] Phòng ngự cơ bản +1000, Tỷ lệ trấn áp pháp bảo +15%  
+    [color=#6C3365]Tầng 2:[/color] Phòng ngự cơ bản +1500, Tỷ lệ trấn áp pháp bảo +20%  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ phòng ngự thành công +20%  
+
+[color=#F75000]Thái Hư Yêu Thức[/color]  
+    [color=#6C3365]Tầng 1:[/color] Nhận được pháp luyện thể: Thái Hư Yêu Thức  
+    [color=#FF0000]Khi dùng Thái Hư Yêu Thức để luyện đại não sẽ nhận được từ khóa "Thái Hư Chi Não", tăng giới hạn dòng từ khóa cơ quan thêm +1[/color]
+
+		[color=#F75000]Vạn Thú Quy Tức[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tăng tốc độ hồi chân khí +15  
+    [color=#6C3365]Tầng 2:[/color] Tăng tốc độ hồi chân khí +30  
+    [color=#6C3365]Tầng 3:[/color] Tăng tốc độ hồi chân khí +90  
+
+[color=#F75000]Định Tinh Vĩ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tăng toàn cục tỷ lệ đánh trúng, tỷ lệ phòng ngự thành công, tỷ lệ trấn áp pháp bảo +7.5%, tăng tỷ lệ né tránh toàn cục +4%  
+
+
+[color=#FF0000]IV. Tà Thể Bại Diệt[/color]  
+
+[color=#F75000]Vô Hình Thủ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ đánh trúng, tỷ lệ phòng ngự thành công +20%  
+    [color=#6C3365]Tầng 2:[/color] Giá trị cơ bản Tấn công và Phòng ngự +400  
+    [color=#6C3365]Tầng 3:[/color] Tỷ lệ trấn áp pháp bảo, tỷ lệ xuyên giáp +10%  
+
+[color=#F75000]Phần Thần Chưởng[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công cơ bản +500, tỷ lệ xuyên giáp +5%  
+    [color=#6C3365]Tầng 2:[/color] Tấn công cơ bản +1000, tỷ lệ xuyên giáp +40%  
+
+[color=#F75000]Đống Phách Chưởng[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tấn công cơ bản +500, tỷ lệ xuyên giáp +5%  
+    [color=#6C3365]Tầng 2:[/color] Tấn công cơ bản +1000, tỷ lệ trấn áp pháp bảo +40%  
+
+[color=#F75000]Tróc Nguyệt Thủ[/color]  
+    [color=#6C3365]Tầng 1:[/color] Phòng ngự cơ bản +500, tỷ lệ phòng ngự thành công +10%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ trấn áp pháp bảo +10%  
+    [color=#6C3365]Tầng 3:[/color] Phòng ngự cơ bản +500, tỷ lệ phòng ngự thành công +10%, tỷ lệ trấn áp pháp bảo +10%  
+
+[color=#F75000]Trục Nhật Cước[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ đánh trúng, phòng ngự thành công +10%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng, phòng ngự thành công +20%, tỷ lệ né tránh toàn cục +4%  
+
+[color=#F75000]Hư Hóa Chi Thể[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ phòng ngự thành công, trấn áp pháp bảo +20%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ đánh trúng, tỷ lệ né tránh toàn cục +10%  
+
+[color=#F75000]Thiên Xúc Tà Tý[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tỷ lệ phòng ngự thành công +10%, tỷ lệ trấn áp pháp bảo +20%  
+    [color=#6C3365]Tầng 2:[/color] Tỷ lệ phòng ngự thành công +20%, tỷ lệ trấn áp pháp bảo +30%, tỷ lệ trấn áp toàn cục +10%, mị lực -2  
+
+[color=#F75000]Động Chân Chi Thể[/color]  
+    [color=#6C3365]Tầng 1:[/color] Tăng toàn cục tỷ lệ đánh trúng, phòng ngự thành công, trấn áp pháp bảo +2%, mị lực -3  
+    [color=#6C3365]Tầng 2:[/color] Tăng toàn cục tỷ lệ đánh trúng, phòng ngự thành công, trấn áp pháp bảo +5%, mị lực -5  
+
+[color=#F75000]Ngoại Cốt Tà Giáp[/color]  
+    [color=#6C3365]Tầng 1:[/color] Phòng ngự cơ bản +500, tỷ lệ phòng ngự thành công +50%  
+
+[color=#F75000]Siêu Việt Chi Tâm[/color]  
+    [color=#6C3365]Tầng 1:[/color] Mở khóa pháp luyện thể: Trì Dị Tụy Thể Pháp  
+    [color=#FF0000]Dùng Trì Dị Tụy Thể Pháp luyện tim có thể nhận được dòng từ khóa Siêu Việt Chi Tâm, tăng giới hạn dòng huyết nhục +1[/color]  
+
+[color=#F75000]Trì Dị Chi Thể[/color]  
+    [color=#6C3365]Tầng 1:[/color] Mở khóa thần thông: Thử Sinh Thúc Hốt  
+    [color=#6C3365]Tầng 2:[/color] Mở khóa thần thông: Thử Sinh Hư Vọng  
+    [color=#FF0000]Thử Sinh Thúc Hốt: Tăng tốc độ tiêu hao sinh mệnh +50000%, tăng tốc độ luyện thể +500%[/color]  
+    [color=#FF0000]Thử Sinh Hư Vọng: Tăng tốc độ tiêu hao sinh mệnh +50000%, tăng xác suất xuất hiện dòng từ khóa cao cấp[/color]
+
+
+		]]>
+		</Text>
+	</Help>
+	<Help Name="XC3YDX11" Root="XC3">
+  <Title>Khái quát thuộc tính Thần Tu</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Biên soạn nội dung: Lâm Dạ Vô Sương  
+  Trang này chỉ giải thích một số thuộc tính và trạng thái của Thần Tu[/color]
+
+  [color=#F75000]Thần Tính:[/color]  
+      Khi Thần Tính càng cao, khả năng khống chế Thần Lực của nhân vật càng mạnh, sức chiến đấu cũng tăng theo, đồng thời hệ số khuếch đại cảm xúc sẽ giảm.  
+      Một khi Thần Tính đạt 100 sẽ lập tức độ kiếp phi thăng, do đó lựa chọn hợp lý là cố gắng tăng Thần Tính mà không để vượt quá 100.  
+      [color=#6C3365]Hệ số khuếch đại cảm xúc:[/color]  
+          Khả năng ổn định cảm xúc – cảm xúc quá cao hoặc quá thấp đều gây bất lợi cho Thần Tu, vì theo đuổi cảnh giới "tâm không tạp niệm".  
+          Nếu cảm xúc quá cao, những hiệu ứng làm tăng cảm xúc sẽ chuyển thành giảm cảm xúc để ổn định lại, ngược lại cũng tương tự.  
+          Mỗi điểm Thần Tính sẽ giảm 0.5% hệ số khuếch đại cảm xúc, lý thuyết 100 Thần Tính sẽ đạt mức 50%.  
+      [color=#6C3365]Sức chiến đấu:[/color]  
+          Gồm tổng hợp các chỉ số: uy lực pháp bảo, linh khí pháp bảo, tỉ lệ hồi linh pháp bảo, uy lực pháp thuật, tiêu hao thi triển pháp thuật, và cường độ hộ thuẫn.  
+          Không chỉ Thần Tu, Tiên Tu cũng dùng chỉ số này để tính sức chiến đấu.  
+          Nếu Thần Tính dưới 30, mỗi điểm thiếu sẽ giảm 2% tỷ lệ cộng dồn sức chiến đấu cơ bản (BAddP).  
+          Nếu Thần Tính trên 30, mỗi điểm vượt sẽ tăng 2% tỷ lệ cộng dồn sức chiến đấu cơ bản (BAddP).  
+
+  [color=#F75000]Tĩnh Tâm (Tâm Trai):[/color]  
+      Qua việc tĩnh tâm có thể tạm thời giảm ảnh hưởng của tâm trạng. Thời gian tĩnh tâm càng dài thì hiệu quả sau đó duy trì càng lâu.  
+      Trong quá trình tĩnh tâm, tâm trạng sẽ không thay đổi.  
+      Khi bắt đầu tĩnh tâm sẽ dần tích lũy tầng Tĩnh Tâm và ghi nhận thời gian duy trì.  
+      Mỗi tầng Tĩnh Tâm sẽ giảm 0.9% hệ số khuếch đại cảm xúc, giúp kiểm soát tâm trạng về mức thấp hơn.  
+      Sau khi kết thúc tĩnh tâm, trạng thái Tĩnh Tâm sẽ được duy trì trong thời gian bằng với thời gian đã tĩnh tâm.  
+      Trong trạng thái này, tâm trạng sẽ bị khóa cố định ở mức lúc kết thúc tĩnh tâm cho đến khi trạng thái kết thúc.  
+
+  [color=#F75000]Nội dung Cổ Tịch Cổ Quyển:[/color]  
+  5% xác suất ngộ ra kiến trúc: Đài Phong Thần  
+  5% xác suất ngộ ra kiến trúc: Biển Khổ Hồng Trần  
+  5% xác suất ngộ ra kiến trúc: Phổ Hóa Cư và Thông Hóa Cư  
+  5% xác suất ngộ ra kiến trúc: Điện Ngự Thiên  
+  5% xác suất thu được pháp công thành tựu Chư Thiên Bát Bộ  
+  Năm loại trên sẽ không được nhận lặp lại. Bản 1.20 "Tiên Tung Võ Đang" đã tối ưu hóa điều này, nên MOD chống trùng lặp hiện không còn tác dụng.  
+  Tuy nhiên khi kiểm tra mã vẫn thấy chưa hoàn toàn hợp lý – nếu trùng lặp với nội dung đã học, sẽ ngẫu nhiên mở khóa kiến trúc Thánh Bảo Các.  
+  Vì thế trên thực tế, không phải tăng xác suất nhận được Đài Phong Thần, mà là tăng xác suất mở khóa kiến trúc Thánh Bảo Các.  
+
+  75% xác suất ngộ ra kiến trúc Thánh Bảo Các:  
+   Có tổng cộng 18 loại kiến trúc Thánh Bảo Các, chi tiết xin xem phần "Danh sách toàn bộ kiến trúc Thần Quốc" bên dưới.  
+   Mỗi loại có xác suất mở khóa như nhau.  
+   Các kiến trúc đã mở khóa sẽ không bị trùng lặp. Phiên bản 1.20 cũng đã tối ưu điều này.  
+   Nếu đã mở hết tất cả, thì sẽ ngẫu nhiên nhận được một loại.  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC3YDX12" Root="XC3">
+	<Title>Danh sách toàn bộ kiến trúc Thần Quốc</Title>
+<Text>
+<![CDATA[
+[color=#6C3365]Biên soạn nội dung: Lâm Dạ Vô Sương  
+Trang này đặc biệt cảm ơn đại thần a6d7e8 đã tổng hợp  
+Nếu không có chú thích chi tiết về cấp độ kiến trúc, mặc định là hiệu quả ở cấp cao nhất  
+Các công trình không ghi rõ vị trí xây dựng, mặc định có thể xây ở vòng 1~4[/color]
+
+[color=#FF0000]I. Kiến trúc loại thường[/color]  
+[color=#F75000]Nhà ở Thần Dân:[/color]  
+    Có thể xây ở vòng 1~4, tiêu hao Tín Ngưỡng để nâng cấp, giúp tăng giới hạn tối đa số Thần Dân  
+    Khi nâng cấp tối đa có thể cung cấp giới hạn 50.000 Thần Dân – hơi ít, nhưng đầu game thì không có lựa chọn khác
+
+[color=#F75000]Điện Diễn Diệu:[/color]  
+    Cho phép Thần Tu hấp thu Tín Ngưỡng từ tượng xây dựng tại điểm đại diện phàm giới, tối đa xây được 9 điện  
+    Tăng 1000 Thần Dân  
+    Về sau khi Tín Ngưỡng dư quá nhiều thì có thể tháo dỡ Điện Diễn Diệu
+
+[color=#F75000]Điện Cảm Triệu:[/color]  
+    Tối đa chỉ có thể xây 1, ở cấp 1/2/3 lần lượt cung cấp thần thông: [color=#6C3365]《Thuật Cảm Triệu》《Thuật Ứng Nguyện》《Pháp Duy Tôn》[/color]  
+    Tăng 5000/15000/45000 Thần Dân theo cấp độ 1/2/3  
+    [color=#6C3365]Thuật Cảm Triệu:[/color]  
+        Trong 10 ngày, tăng 100% sản lượng tài nguyên cơ bản khu vực có thần linh giáng lâm  
+        Tăng cả sản lượng tìm bảo, tức gấp đôi hiệu quả ban đầu  
+    [color=#6C3365]Thuật Ứng Nguyện:[/color]  
+        Trong 4 ngày, tăng 200% sản lượng cơ bản và tìm bảo – tương đương gấp 3 lần hiệu quả  
+    [color=#6C3365]Pháp Duy Tôn:[/color]  
+        Trong 1 ngày, tăng 500% sản lượng cơ bản và tìm bảo – tức gấp 6 lần
+
+[color=#F75000]Các Thông Các (Thông Tâm Các):[/color]  
+    Cấp 1 cung cấp thần thông [color=#6C3365]《Tĩnh Tâm》[/color], cấp 2 cung cấp [color=#6C3365]《Tẩy Tâm》[/color]  
+    Tăng thêm 5000 Thần Dân  
+    [color=#6C3365]Tĩnh Tâm:[/color]  
+        Dùng lên một nhân vật không phải Thần Tu, giúp giảm 25% hệ số khuếch đại cảm xúc trong 7 ngày  
+        25% tương đương hiệu quả của 50 điểm Thần Tính – tức giúp ổn định cảm xúc không quá cao hoặc quá thấp  
+        (Chi tiết xem phần "Khái quát thuộc tính Thần Tu")  
+    [color=#6C3365]Tẩy Tâm:[/color]  
+        Giải trừ một "Chấp Niệm" cho nhân vật và thu được một "Tinh Thể Chấp Niệm"  
+
+        Đây là công dụng lớn nhất của kiến trúc này, đồng thời là **nơi duy nhất trong toàn bộ game** cho phép bạn **chủ động xóa bỏ Chấp Niệm**
+[color=#F75000]Các Lầu Thần Uy:[/color]  
+    Cấp 1 cung cấp thần thông [color=#6C3365]《Thần Hóa》[/color], cấp 2 cung cấp [color=#6C3365]《Thần Ân Tứ Mệnh》[/color]  
+    Tăng 5000 Thần Dân  
+    [color=#6C3365]Thần Hóa:[/color]  
+        Thi triển giúp Thần Tính bản thân tạm thời tăng đến cực hạn. Mỗi lần sử dụng sẽ vĩnh viễn tăng 1 điểm Thần Tính  
+        Đưa Thần Tính lên 99.99%, sau 300s hiệu quả kết thúc  
+        Đồng thời tăng vĩnh viễn 1 điểm Thần Tính – hiệu quả Thần Tính xem phần "Khái quát thuộc tính Thần Tu"  
+    [color=#6C3365]Thần Ân Tứ Mệnh:[/color]  
+        Tiêu hao 9 Tinh Thể Chấp Niệm + 1 Thần Phách Tinh để khai mở linh trí cho thực vật  
+        Thần Tính càng cao, số lần có thể khai linh càng nhiều, tỉ lệ thành công càng cao  
+
+[color=#F75000]Đường Khiêm Tâm:[/color]  
+    Cấp 1 cung cấp [color=#6C3365]《Khuyến Hóa》[/color], cấp 2 cung cấp [color=#6C3365]《Truy Tung Thần Linh Pháp》[/color]  
+    Tăng 5000 Thần Dân  
+    [color=#6C3365]Khuyến Hóa:[/color]  
+        Cảm hóa nhân vật nội môn trung lập hoặc thân thiện, biến họ thành Tín Đồ Cốt Lõi  
+        Đây là phương thức chính để có được Hộ Pháp – cần đầu tư Thần Tu tốt, nên xây Đường Khiêm Tâm  
+    [color=#6C3365]Truy Tung Thần Linh Pháp:[/color]  
+        Chọn một nhân vật để dò tung tích  
+        Số Thần Dân càng nhiều thì thông tin càng chi tiết, tỉ lệ thành công càng cao  
+        (Tương tự Lục Nhâm Thần Toán – bạn phải biết người đó, tốn 1 năm thọ nguyên mà chưa chắc trúng – ít hữu dụng)
+
+[color=#F75000]Thụ Nguyện Cầu:[/color]  
+    Tối đa xây được 9 cây – mỗi cây giảm 1 điểm Thần Tính  
+    Tăng 10.000 Thần Dân  
+
+[color=#F75000]Điện Tín Ngưỡng:[/color]  
+    Nơi kết tụ sức mạnh Tín Ngưỡng, nâng cao hiệu quả sinh ra Tín Ngưỡng từ Thần Quốc  
+    Tăng Thần Dân 50k/100k/150k theo cấp 1/2/3  
+    Tăng hiệu suất Tín Ngưỡng 30%/50%/100%  
+    (Tín Ngưỡng về sau thừa mứa, công trình này ít giá trị thực)
+
+[color=#F75000]Điện Lưu Ly:[/color]  
+    Tối đa xây 1, khuếch đại sức mạnh Hộ Pháp  
+    Tăng Thần Dân 50k/100k/150k theo cấp  
+    Tăng sức mạnh từ Hộ Pháp: 100%/120%/150%  
+    Tăng cộng dồn với Điện Hộ Pháp, nên nếu Điện Hộ Pháp quá mạnh thì hiệu quả từ đây sẽ giảm  
+    Thực tế khoảng 20–30% tăng thêm – khá ổn
+
+[color=#FF0000]Đài Phong Thần: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Nơi sắc phong Thần Linh, chuyển Tín Đồ Cốt Lõi với 100% tín ngưỡng thành Hộ Pháp  
+    Tăng Thần Dân 50k/100k/150k theo cấp – nâng cấp chỉ để giảm tiêu hao khi phong thần  
+
+[color=#F75000]Ngũ Hành Cư Sở:[/color]  
+    Gồm Kim Thiên Cư, U Mộc Cư, Huyền Thủy Cư, Xích Hỏa Cư, Hậu Thổ Cư – hiệu quả như nhau  
+    Mỗi tòa tăng giới hạn Tín Đồ Cốt Lõi +1  
+    Chỉ xây được tại vòng 3~4, tối đa 1 tòa mỗi loại, tổng cộng 5 tòa  
+    Không tăng Thần Dân
+
+[color=#F75000]Hồng Trần Khổ Hải: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Xây tối đa 1, giảm 15 điểm Thần Tính  
+    Tăng 250.000 Thần Dân  
+
+[color=#F75000]Điện Ngự Thiên: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Xây tối đa 5 tòa, mỗi tòa giảm 5% uy lực Thiên Kiếp – tối đa 25%  
+    Tăng 150.000 Thần Dân  
+    Bình thường không cần thiết, trừ khi bạn định độ kiếp rất nhiều lần
+
+[color=#F75000]Phổ Hóa Cư và Thông Hóa Cư: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Mỗi loại chỉ xây được 1, tại vòng 3~4  
+    Mỗi tòa cung cấp 250.000 giới hạn Thần Dân
+
+[color=#F75000]Điện Hộ Pháp:[/color]  
+    Nơi cúng tế Hộ Pháp, nhận được bảo hộ để tăng sức mạnh tu hành Thần Đạo  
+    Tối đa cấp 10 – cấp tối đa tăng 75.000 Thần Dân  
+    Tăng hiệu quả năng lực từ Hộ Pháp lên **10 lần**
+
+[color=#F75000]Các Điện Thánh Bảo:[/color]  
+    Dùng sức mạnh Tín Ngưỡng xây dựng, tăng cường Thánh Vật của bản thân trong Thần Quốc  
+    Tối đa cấp 14 – cấp cuối tăng 200.000 Thần Dân  
+    Mỗi cấp tăng 1 bậc phẩm chất Thánh Vật – cấp 14 đạt Thánh Vật bậc 15
+
+[color=#FF0000]II. Thánh Bảo Các – Tăng cường Pháp Bảo (chỉ ghi hiệu quả cấp tối đa)[/color]
+
+[color=#F75000]Điện Phong Vân: (Không nên xây cùng lúc với Điện Quân Thiên)[/color]  
+    Cung cấp hiệu ứng "Nhẹ nhàng" cấp 2 cho Pháp Bảo  
+    -40% uy lực, +40% tốc độ bay, +40% tốc độ xoay  
+    -40% lực đẩy, -40% kháng đẩy, -20% thời gian giữa các đòn  
+
+[color=#F75000]Điện Quân Thiên: (Không nên xây cùng với Điện Phong Vân)[/color]  
+    Cung cấp hiệu ứng "Trọng lực" cấp 2 cho Pháp Bảo  
+    +20% uy lực, -40% tốc độ bay, -40% tốc độ xoay  
+    +40% lực đẩy, +40% kháng đẩy, +40% thời gian giữa các đòn  
+
+[color=#F75000]Điện Chân Cương: (Không nên xây cùng với Điện Thiên Nhu)[/color]  
+    Cung cấp hiệu ứng "Cứng rắn" cấp 2  
+    +40% uy lực, -40% hồi linh, -40% giới hạn linh khí  
+    -40% tốc độ xoay, +60% lực đẩy, -60% kháng đẩy  
+
+[color=#F75000]Điện Thiên Nhu: (Không nên xây cùng với Điện Chân Cương)[/color]  
+    Cung cấp hiệu ứng "Mềm mại" cấp 2  
+    -40% uy lực, +40% hồi linh, +40% giới hạn linh khí  
+    +40% tốc độ xoay, -60% lực đẩy, +60% kháng đẩy  
+
+[color=#F75000]Điện Huyền Nhận: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Vật bén" cho Pháp Bảo  
+    +20% uy lực, +20% tốc độ bay, +20% tốc độ xoay  
+
+[color=#F75000]Điện Hồn Trầm: (Cần mở Khải Hoá Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Vật cùn"  
+    +20% lực đẩy, -20% tốc độ bay, -20% tốc độ xoay  
+
+[color=#F75000]Điện Giới Tử: (Cần mở Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Vật thể cực nhỏ" cho Pháp Bảo  
+    Giới hạn linh khí -40%, tốc độ bay +40%, tốc độ xoay +40%  
+    Lực đẩy -60%, kháng đẩy -60%, khoảng cách tấn công giữa các lần -20%  
+    Kích thước pháp bảo -50%, độ dài tàn ảnh -50%
+
+[color=#F75000]Điện Thiên Lôi: (Cần mở Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Thánh vật - Công"  
+    Uy lực pháp bảo +60%
+
+[color=#F75000]Điện Vạn Linh: (Cần mở Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Thánh vật - Linh"  
+    Giới hạn linh khí +60%, tỷ lệ hồi linh +60%
+
+[color=#F75000]Điện Tiếu Phong: (Cần mở Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Thánh vật - Tốc"  
+    Tốc độ bay của pháp bảo +60%
+
+[color=#F75000]Điện Huyền Xung: (Cần mở Cổ Tịch)[/color]  
+    Cung cấp hiệu ứng "Thánh vật - Xung"  
+    Lực đẩy +60%, kháng đẩy +60%
+
+[color=#FF0000]III. Các Thánh Bảo Các tăng hiệu ứng đặc biệt[/color]
+
+[color=#F75000]Điện Ngũ Độc: (Cần mở Cổ Tịch)[/color]  
+    Cho phép Thánh Vật có thêm "Ngũ Độc Chi Lực"  
+    Mỗi 36 lần công kích trúng thân thể tu sĩ sẽ xuyên qua khiên và gây thêm sát thương
+
+[color=#F75000]Điện Linh Xung: (Cần mở Cổ Tịch)[/color]  
+    Mỗi 18 đòn công kích sẽ tự động thi triển một pháp thuật lên mục tiêu
+
+[color=#F75000]Điện Thánh Hộ: (Cần mở Cổ Tịch)[/color]  
+    Cho Thánh Vật tăng thêm +5 cấp kỹ năng Hộ Thể cho Thần Tu
+
+[color=#F75000]Điện Thánh Pháp: (Cần mở Cổ Tịch)[/color]  
+    Cho Thánh Vật tăng thêm +5 cấp kỹ năng Thuật Pháp cho Thần Tu
+
+[color=#F75000]Điện Thánh Ngự: (Cần mở Cổ Tịch)[/color]  
+    Cho Thánh Vật tăng thêm +5 cấp kỹ năng Ngự Khí cho Thần Tu
+
+[color=#F75000]Điện Linh Quy: (Cần mở Cổ Tịch)[/color]  
+    3% sát thương gây ra bởi Thánh Vật sẽ hồi lại thành linh khí cho pháp bảo
+
+[color=#F75000]Điện Phân Quang: (Cần mở Cổ Tịch)[/color]  
+    Mỗi 15 đòn công kích, sinh ra 1 luồng Kiếm Quang phân hóa, kéo dài trong 15 giây
+
+[color=#F75000]Điện Hồi Tức: (Cần mở Cổ Tịch)[/color]  
+    Mỗi 7 đòn tấn công sẽ giảm thời gian hồi kỹ năng đi 1 giây
+
+[color=#F75000]Điện Cửu Cực: (Cần mở Cổ Tịch)[/color]  
+    Khi Thánh Vật gây sát thương, có 4% xác suất gây sát thương gấp 9 lần
+
+[color=#F75000]Điện Vô Cực: (Cần mở Cổ Tịch)[/color]  
+    Thánh Vật có được "Lực Vô Cực":  
+    Đòn tấn công đầu tiên có uy lực tăng gấp 3 lần, khi hồi linh sẽ làm hiệu ứng này được làm mới
+
+[color=#F75000]Điện Phá Cương: (Cần mở Cổ Tịch)[/color]  
+    Khi Thánh Vật công kích trực tiếp thân thể kẻ địch, sát thương gây ra tăng 1.25 lần
+
+		]]>
+		</Text>
+	</Help>
+	<Help Name="XC3YDX13" Root="XC3">
+	<Title>Danh sách toàn bộ Hộ Pháp của Thần Tu</Title>
+<Text>
+<![CDATA[
+[color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương  
+Ba loại công pháp Thần Tu đều tự đi kèm Hộ Pháp phẩm chất trắng, phần này không giới thiệu vì không có giá trị sử dụng.  
+Cấp độ của Điện Hộ Pháp càng cao, thì năng lực mà Hộ Pháp mang lại càng lớn.  
+Tối đa có thể nâng đến cấp 10, Điện Hộ Pháp cấp tối đa sẽ nâng sức mạnh của Hộ Pháp lên gấp 10 lần.  
+Các chỉ số dưới đây được tính theo Điện Hộ Pháp cấp tối đa.[/color]
+
+[color=#FF0000]I. Cửu Thiên Ứng Nguyên Lôi Thanh Phổ Hóa Ngọc Thư[/color]
+
+[color=#1E90FF]Ngũ Sứ của Lôi Bộ[/color]  
+[color=#1E90FF]Liệt Khuyết Sứ[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Uy lực pháp bảo, Tốc độ hồi linh pháp bảo, Giới hạn linh khí pháp bảo +4000%
+
+[color=#1E90FF]Tị Lịch Sứ[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Uy lực pháp bảo +4000%, Sức mạnh khiên -200%
+
+[color=#1E90FF]Thần Tiêu Sứ[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Uy lực pháp bảo, Uy lực thuật pháp, Tiêu hao thuật pháp +3000%
+
+[color=#1E90FF]Thiên Đô Sứ[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Cấp độ điều khiển pháp bảo, thuật pháp, hộ thể +5
+
+[color=#1E90FF]Ngọc Khu Sứ[/color]  
+  Tuổi thọ Thần Tu +800, Giới hạn linh khí +800000  
+  Lĩnh ngộ thần thông [color=#1E90FF]《Quy Nhất Quán》[/color]:  
+   Tốc độ chuyển hóa Tín ngưỡng thành Tu vi gấp 20 lần Thiên Tâm Quán, nhưng tỷ lệ chỉ đạt 0.9  
+   Mỗi giây nhận 20000 tu vi
+
+[color=#6C3365]Hai Thần Tướng Vân Lôi[/color]  
+[color=#6C3365]Vân Đình Thần Tướng[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo -500%, Hồi linh pháp bảo và giới hạn linh khí +500%, Sức mạnh khiên +300%  
+  Uy lực thuật pháp, Tiêu hao khi thi triển thuật +500%, Cấp hộ thể +5
+
+[color=#6C3365]Ngự Lôi Thần Tướng[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +500%, Tốc độ hồi linh pháp bảo -500%, Giới hạn linh khí +500%, Sức mạnh khiên +300%  
+  Uy lực thuật pháp, Tiêu hao khi thi triển thuật +500%, Cấp hộ thể +5
+[color=#F75000]Lôi Công – Điện Mẫu[/color]  
+[color=#F75000]Lôi Công[/color]  
+  Tuổi thọ Thần Tu +500, Giới hạn linh khí +400000  
+  Uy lực pháp bảo +12000%, Hồi linh pháp bảo -1000%, Giới hạn linh khí pháp bảo +1000%, Sức mạnh khiên +100%  
+  Uy lực thuật pháp, tiêu hao thi triển thuật +1000%, Cấp điều khiển pháp bảo +10  
+
+[color=#F75000]Điện Mẫu[/color]  
+  Tuổi thọ Thần Tu +500, Giới hạn linh khí +400000  
+  Uy lực pháp bảo -1000%, Hồi linh pháp bảo +3000%, Giới hạn linh khí pháp bảo +1000%, Sức mạnh khiên +100%  
+  Uy lực thuật pháp, tiêu hao thi triển thuật +1000%, Cấp điều khiển pháp bảo +10  
+
+
+[color=#FF0000]II. Thành Tựu Pháp của Chư Thiên Bát Bộ[/color]  
+
+[color=#6C3365]Bảy Chủng Tộc của Bát Bộ[/color]  
+[color=#6C3365]Long Vương[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +10000%, Tiêu hao thi triển thuật +20000%, Cấp độ thuật pháp +10  
+  Lĩnh ngộ thuật pháp [color=#6C3365]《Ngự Long Khiếu》[/color]:  
+   Gây sát thương hệ Kim lên 1 mục tiêu, hồi chiêu mặc định 1 giây, có thể liên tục thi triển  
+   Sát thương cơ bản 150 (khá cao), lượng sát thương chịu ảnh hưởng bởi uy lực thuật pháp, thường không cố định  
+
+[color=#6C3365]Dạ Xoa[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +3000%, Tiêu hao thi triển -1000%, Thời gian niệm chú -50%  
+  Lĩnh ngộ thuật pháp [color=#6C3365]《Dạ Xoa Huyết Chú》[/color]:  
+   Tăng 300% uy lực thuật pháp trong 10s, hồi chiêu mặc định 90s  
+
+[color=#6C3365]Kiền Đạt Bà[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +500%, Hồi linh pháp bảo +2500%, Giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển -1000%  
+
+[color=#6C3365]A Tu La[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển +500%  
+  Cấp độ chiến đấu, điều khiển pháp bảo, thuật pháp, hộ thể +10  
+  Lĩnh ngộ thuật pháp [color=#6C3365]《Tu La Kiếm》[/color]:  
+   Tăng 40% uy lực pháp bảo trong 30s, hồi chiêu mặc định 30s  
+
+[color=#6C3365]Già Lâu La[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển +500%  
+  Tốc độ bay pháp bảo +1000%, Tốc độ quay đầu và chuyển hướng +500%  
+
+[color=#6C3365]Cẩn Na La[/color]  
+  Tuổi thọ Thần Tu +1500, Giới hạn linh khí +700000, Mị lực +5  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển +500%  
+  Lĩnh ngộ thuật pháp [color=#6C3365]《Ninh Tĩnh》[/color]:  
+   Hồi linh khí cho toàn bộ đồng minh xung quanh, hồi chiêu mặc định 120s  
+   Lượng hồi bằng 62% uy lực kỹ năng Thủy hóa trị liệu, giá trị cơ bản 250 (khá ít)  
+   Hồi lượng chịu ảnh hưởng bởi uy lực thuật pháp, thường không cố định  
+
+[color=#6C3365]Ma Hô La Già[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +500%, Tốc độ hồi linh pháp bảo +500%, Giới hạn linh khí pháp bảo +500%, Sức mạnh khiên +400%  
+  Uy lực thuật pháp +500%, Tiêu hao khi thi triển thuật +500%  
+  Cấp độ hộ thể +10  
+  Lĩnh ngộ thần thông [color=#6C3365]《Quy Nhất Quán》[/color]:  
+   Tốc độ chuyển hóa Tín ngưỡng thành Tu vi gấp 40 lần Thiên Tâm Quán, tỷ lệ chỉ 0.9  
+   Mỗi giây nhận 20000 tu vi  
+
+[color=#F75000]Thủ lĩnh Bát Bộ Chúng[/color]  
+[color=#F75000]Thiên Nhân[/color] (Thật muốn than sao không phải Thiên Vương)  
+  Tuổi thọ Thần Tu +800, Giới hạn linh khí +600000  
+  Uy lực pháp bảo, tốc độ hồi linh, giới hạn linh khí pháp bảo +3000%, Sức mạnh khiên +300%  
+  Uy lực thuật pháp +3000%, Tiêu hao thi triển thuật +3000%  
+  Lĩnh ngộ thần thông [color=#F75000]《Thần Tâm Quán》[/color]:  
+   Tốc độ chuyển hóa Tín ngưỡng thành Tu vi gấp 200 lần Thiên Tâm Quán, tỷ lệ chỉ 0.8  
+   Mỗi giây nhận 100000 tu vi  
+
+
+[color=#FF0000]III. U Minh Thập Phương Thái Ất Cứu Khổ Kinh[/color]
+
+[color=#1E90FF]Quỷ Sai[/color]  
+[color=#1E90FF]Người Dẫn Độ[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Uy lực pháp bảo +4000%, Uy lực thuật pháp +4000%  
+  Lĩnh ngộ thần thông [color=#1E90FF]《Hoàn Hồn Thuật》[/color]:  
+   Tiêu hao 7 tinh thể chấp niệm để hồi sinh một nhân vật sắp chết hoặc đã chết. Bản thân vĩnh viễn nhận thêm 10 điểm Thần Tính  
+
+[color=#1E90FF]Vệ Binh Âm Sơn[/color]  
+  Tuổi thọ Thần Tu +200, Giới hạn linh khí +200000  
+  Sức mạnh khiên +500%  
+  Lĩnh ngộ thần thông [color=#1E90FF]《Quy Nhất Quán》[/color]:  
+   Tốc độ chuyển hóa Tín ngưỡng thành Tu vi gấp 20 lần Thiên Tâm Quán, tỷ lệ 0.9  
+   Mỗi giây nhận 20000 tu vi  
+
+[color=#6C3365]Hắc Bạch Vô Thường – Ngưu Đầu Mã Diện[/color]  
+[color=#6C3365]Hắc Y Vô Thường[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +5000%, Tốc độ hồi linh +5000%, Giới hạn linh khí +5000%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển +500%, Cấp độ điều khiển pháp bảo +10  
+  Lĩnh ngộ thuật pháp [color=#6C3365]《Vô Thường Chi Hộ》[/color]:  
+   Trong 25s, tăng cường Hộ Thể Kim Quang cho toàn bộ đồng minh gần đó +40%. Hồi chiêu mặc định 25s  
+
+[color=#6C3365]Bạch Bào Vô Thường[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +500%, Tốc độ hồi linh +500%, Giới hạn linh khí +500%, Sức mạnh khiên +50%  
+  Uy lực thuật pháp +5000%, Tiêu hao thi triển +5000%, Cấp độ thuật pháp +10  
+
+[color=#6C3365]Ngưu Đầu U Sứ[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +3000%, Hồi linh +500%, Giới hạn linh khí +500%, Sức mạnh khiên +400%  
+  Uy lực thuật pháp +500%, Tiêu hao thi triển +500%  
+
+[color=#6C3365]Mã Diện Quỷ Tướng[/color]  
+  Tuổi thọ Thần Tu +300, Giới hạn linh khí +300000  
+  Uy lực pháp bảo +500%, Hồi linh +500%, Giới hạn linh khí +500%, Sức mạnh khiên +400%  
+  Uy lực thuật pháp +3000%, Tiêu hao thi triển +500%  
+
+[color=#F75000]Phán Quan[/color] (Vậy ra Diêm La Vương chính là Thần Tu tự thân à)  
+[color=#F75000]Phán Quan Thông U[/color]  
+  Tuổi thọ Thần Tu +500, Giới hạn linh khí +1000000  
+  Uy lực pháp bảo, hồi linh, giới hạn linh khí +1000%, Sức mạnh khiên +100%  
+  Uy lực thuật pháp +1000%, Tiêu hao thi triển +1000%, Cấp độ hộ thể +10  
+  Lĩnh ngộ thần thông [color=#F75000]Âm Dương Nghịch Chuyển[/color]:  
+   Tiêu hao 36 tinh thể chấp niệm, hồi sinh toàn bộ nhân vật phe ta đang hấp hối hoặc đã chết trong khu vực  
+   Bản thân nhận ngay 100 điểm Thần Tính  
+   (Đúng vậy, dùng chiêu này là lập tức độ kiếp phi thăng – thật sự là công đức vô lượng ha ha ha)
+[color=#FF0000]IV. Hộ pháp đặc biệt  
+Nhận được sau khi chọn “Truy đuổi ba khối kim loại tỏa sát khí đáng sợ” trong lần thứ ba của sự kiện “Kim Hạp Bí Văn”[/color]
+
+[color=#F75000]Sao Tham Lang[/color]  
+  Tuổi thọ Thần Tu -1000, Giới hạn linh khí +400000  
+  Uy lực pháp bảo +9000%, Tốc độ hồi linh pháp bảo +1000%, Giới hạn linh khí pháp bảo +1000%, Sức mạnh khiên +100%  
+  Uy lực thuật pháp +9000%, Tiêu hao thi triển thuật +9000%  
+
+[color=#F75000]Sao Thất Sát[/color]  
+  Tuổi thọ Thần Tu +500, Giới hạn linh khí -800000  
+  Uy lực pháp bảo +9000%, Tốc độ hồi linh pháp bảo +1000%, Giới hạn linh khí pháp bảo +1000%, Sức mạnh khiên +100%  
+  Uy lực thuật pháp +9000%, Tiêu hao thi triển thuật +9000%  
+
+[color=#F75000]Sao Phá Quân[/color]  
+  Tuổi thọ Thần Tu +500, Giới hạn linh khí +400000  
+  Uy lực pháp bảo +9000%, Tốc độ hồi linh pháp bảo +1000%, Giới hạn linh khí pháp bảo +1000%, Sức mạnh khiên -800%  
+  Uy lực thuật pháp +9000%, Tiêu hao thi triển thuật +9000%
+]]>
+</Text>
+	</Help>
+	<Help Name="XC3YDX14" Root="XC3">
+	<Title>Danh sách Dự án Xây dựng tại Điểm Đại diện và Thế lực ban đầu</Title>
+<Text>
+<![CDATA[
+[color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương[/color]  
+Mục đích bổ sung mục này chủ yếu là để dùng cho độ khó Cửu Kiếp, việc vào cư trú tại các điểm đại diện sẽ làm giảm 100 hảo cảm với môn phái, thuận tiện để xem bị giảm hảo cảm với những môn phái nào.  
+
+Ưu tiên lựa chọn các điểm đại diện: Lĩnh Nam, Giang Ngạn Phì Nhiêu, Trung Nguyên — ba nơi này có ruộng lúa mì, có thể giảm bớt nhu cầu về lúa mì; độ khó thông thường cũng nên ưu tiên lựa chọn.  
+Ở độ khó Cửu Kiếp, sản lượng lúa mì tại điểm đại diện ít hơn tiêu hao, cung không đủ cầu, không nên mở rộng quá nhanh, ngược lại ở độ khó thông thường thì mở càng nhanh càng tốt để tạo vòng tuần hoàn.  
+Nếu thật sự thiếu lúa mì có thể đến Thôn Đào Hương để rèn luyện và thu được một ít.  
+
+Điểm đại diện nông thôn nên bố thí trước rồi mới lao động, sau đó đợi thiên tai cứu trợ sẽ hiệu quả hơn; cư trú muộn thì cũng chỉ có thể dựa vào thiên tai để tăng tín đồ và sức hấp dẫn.  
+
+Các điểm đại diện thành thị nếu vào muộn, ngoài việc chờ thiên tai, còn có một số cách thao tác để tăng nhanh số lượng tín đồ:  
+- **Viện Giới Luật**: Mở khóa chính sách “Thọ Giới”, tăng độ ổn định khu vực, các sự kiện đi kèm có yêu cầu năng lực nhất định.  
+- **Mật Các**: Mở khóa chính sách “Mưu Lược”, giảm độ ổn định, sức hấp dẫn của thế lực khác và số lượng tín đồ trong khu vực, các sự kiện đi kèm có yêu cầu năng lực.  
+- **Thần Điện**: Mở khóa chính sách “Truyền Đạo”, cách cơ bản để thu hút tín đồ, tăng sức hấp dẫn và số lượng tín đồ của môn phái bản thân.  
+- **Linh Quan Điện**: Chiêu mộ nhân tài.  
+
+Độ ổn định điểm đại diện dao động từ -50 đến 0 được gọi là “Nhân tâm hoang mang”, khi đó sức hấp dẫn nhận được sẽ gấp đôi.  
+Từ 0 đến 50 gọi là “Thịnh thế”, thu hút được nhiều tín đồ hơn.  
+Nếu dưới -50 (tức “Nhân tâm khó lường”), hiệu suất thu hút tín đồ sẽ bị giảm một nửa.  
+Có thể thông qua việc điều chỉnh độ ổn định về “Nhân tâm hoang mang” để tăng sức hấp dẫn, sau đó ổn định lại ở trạng thái “Thịnh thế” để truyền đạo hiệu quả.  
+“Nhân tâm khó lường” và “Thái bình thịnh thế” đều không khuyến khích truyền đạo trực tiếp, hiệu suất rất thấp.  
+
+[color=#F75000]Lĩnh Nam：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]60000  
+      [color=#6C3365]Ổn định ban đầu：[/color]25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Thế lực của bản thân  
+      [color=#6C3365]Dự án xây dựng：[/color]2 ruộng lúa mì, 1 trại khai thác gỗ, 1 mỏ khoáng  
+
+[color=#F75000]Nam Hoang：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]50000  
+      [color=#6C3365]Ổn định ban đầu：[/color]-25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Bách Man Sơn (Sức hấp dẫn 75, 10000 tín đồ)  
+                                Thanh Liên Kiếm Tông (Sức hấp dẫn 20, 5000 tín đồ)  
+      [color=#6C3365]Dự án xây dựng：[/color]2 trại khai thác gỗ  
+
+[color=#F75000]Đại Mạc：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]70000  
+      [color=#6C3365]Ổn định ban đầu：[/color]-25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Côn Luân Cung (Sức hấp dẫn 75, 28000 tín đồ)  
+                                Cực Thiên Cung (Sức hấp dẫn 20, 14000 tín đồ)  
+                                Tê Hà Động Thiên (Sức hấp dẫn 20, 7000 tín đồ)  
+                                Thất Thiên Ổ (Sức hấp dẫn 20, 7000 tín đồ)  
+      [color=#6C3365]Dự án xây dựng：[/color]1 mỏ khoáng, 2 mỏ linh thạch  
+
+[color=#F75000]Đại Tuyết Nguyên：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]50000  
+      [color=#6C3365]Ổn định ban đầu：[/color]-25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Thất Sát Ma Cung (Sức hấp dẫn 75, 20000 tín đồ)  
+                                Côn Luân Cung (Sức hấp dẫn 20, 5000 tín đồ)  
+                                Cực Thiên Cung (Sức hấp dẫn 20, 5000 tín đồ)  
+      [color=#6C3365]Dự án xây dựng：[/color]1 mỏ khoáng, 2 mỏ linh thạch  
+
+[color=#F75000]Giang Ngạn Phì Nhiêu：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]350000  
+      [color=#6C3365]Ổn định ban đầu：[/color]25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Đan Hà Động Thiên (Sức hấp dẫn 50, 140000 tín đồ)  
+                                Hợp Hoan Phái (Sức hấp dẫn 40, 105000 tín đồ)  
+                                Thất Sát Ma Cung (Sức hấp dẫn 40, 70000 tín đồ)  
+      [color=#6C3365]Dự án xây dựng：[/color]4 ruộng lúa mì, 1 mỏ khoáng  
+
+[color=#F75000]Trung Nguyên：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]350000  
+      [color=#6C3365]Ổn định ban đầu：[/color]25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Tê Hà Động Thiên (Sức hấp dẫn 75, 175000 tín đồ)  
+                                Đan Hà Động Thiên (Sức hấp dẫn 50, 70000 tín đồ)  
+                                Huyền Nhất Đạo (Sức hấp dẫn 50, 35000 tín đồ)  
+                                Thất Sát Ma Cung (Sức hấp dẫn 20, 35000 tín đồ)  
+      [color=#6C3365]Dự án xây dựng：[/color]1 ruộng lúa mì, 1 trại khai thác gỗ, 3 mỏ khoáng  
+
+[color=#F75000]Thành Hà Âm：[/color]  
+      [color=#6C3365]Dân số khởi điểm：[/color]350000  
+      [color=#6C3365]Ổn định ban đầu：[/color]25  
+      [color=#6C3365]Thế lực khởi điểm：[/color]Tử Tiêu Tông (Sức hấp dẫn 75, 140000 tín đồ)  
+                                Hợp Hoan Phái (Sức hấp dẫn 50, 87500 tín đồ)
+[color=#F75000]Quan Hải Thành：[/color]  
+    [color=#6C3365]Dân số khởi điểm：[/color]350000  
+    [color=#6C3365]Ổn định ban đầu：[/color]25  
+    [color=#6C3365]Thế lực khởi điểm：[/color]Thanh Liên Kiếm Tông (Sức hấp dẫn 75, 140000 tín đồ)  
+                                Tử Tiêu Tông (Sức hấp dẫn 50, 70000 tín đồ)  
+                                Hợp Hoan Phái (Sức hấp dẫn 20, 35000 tín đồ)  
+                                Đan Hà Động Thiên (Sức hấp dẫn 20, 35000 tín đồ)  
+
+[color=#F75000]Bàn Xà Trại：[/color]  
+    [color=#6C3365]Dân số khởi điểm：[/color]100000  
+    [color=#6C3365]Ổn định ban đầu：[/color]-75  
+    [color=#6C3365]Thế lực khởi điểm：[/color]Thất Thiên Ổ (Sức hấp dẫn 75, 40000 tín đồ)  
+                                Bách Man Sơn (Sức hấp dẫn 50, 40000 tín đồ)  
+
+[color=#F75000]Phong Thành：[/color]  
+    [color=#6C3365]Dân số khởi điểm：[/color]350000  
+    [color=#6C3365]Ổn định ban đầu：[/color]75  
+    [color=#6C3365]Thế lực khởi điểm：[/color]Thanh Liên Kiếm Tông (Sức hấp dẫn 50, 140000 tín đồ)  
+                                Tê Hà Động Thiên (Sức hấp dẫn 20, 105000 tín đồ)  
+                                Tử Tiêu Tông (Sức hấp dẫn 20, 70000 tín đồ)  
+
+[color=#F75000]Đại Lương Thành：[/color]  
+    [color=#6C3365]Dân số khởi điểm：[/color]100000  
+    [color=#6C3365]Ổn định ban đầu：[/color]75  
+    [color=#6C3365]Thế lực khởi điểm：[/color]Huyền Nhất Đạo (Sức hấp dẫn 75, 40000 tín đồ)  
+                                Cực Thiên Cung (Sức hấp dẫn 50, 25000 tín đồ)  
+                                Côn Luân Cung (Sức hấp dẫn 20, 10000 tín đồ)  
+                                Thất Thiên Ổ (Sức hấp dẫn 20, 10000 tín đồ)  
+]]>
+		</Text>
+	</Help>
+<Help Name="XC3YDX15" Root="XC3">
+  <Title>Lợi ích phân đường và cộng hưởng từ Đường chủ</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương[/color]
+  Sau khi danh vọng môn phái đạt 2000 mới có thể tạo phân đường, bổ nhiệm Đường chủ, phân định khu vực phân đường và chọn phân đường quy thuộc.
+  Cộng hưởng mà Đường chủ cung cấp càng cao, đệ tử nhận được lợi ích càng lớn.
+  Mỗi phân đường có hai loại lợi ích:
+  Lợi ích toàn cục: Chỉ cần đệ tử gia nhập phân đường sẽ lập tức nhận được.
+  Lợi ích trong khu vực: Chỉ có khi đệ tử đứng trong khu vực đã phân định mới nhận được.
+
+  Gợi ý:
+  Trận tụ linh, khu trồng linh thảo, Các luyện bảo nên quy cho Tu luyện đường, người luyện khí, toàn bộ đệ tử nội môn đang tu luyện và ngoại môn chuẩn bị vào nội môn nên gia nhập Tu luyện đường.
+  Chiến đấu đường không cần phân khu, chỉ cần cho người làm nhiệm vụ chiến đấu gia nhập là được.
+  Luyện đan đường ít tác dụng, phân phòng của ngoại môn cho Luyện đan đường, nội môn luyện đan và lang trung ngoại môn nên gia nhập.
+  Luyện khí đường tác dụng rất ít, cho toàn bộ ngoại môn đang làm việc gia nhập tạm thời.
+  Khu làm việc ngoại môn nên quy cho Ngoại sự đường, đệ tử nội môn đi lịch luyện thu tài nguyên thiên địa hoặc cần đột phá bình cảnh nên gia nhập Ngoại sự đường.
+
+  [color=#F75000]Cộng hưởng từ Đường chủ:[/color][color=#FF0000]Mỗi tầng cung cấp lợi ích tương ứng[/color]
+      [color=#6C3365]Cảnh giới:[/color] Luyện Khí -3 tầng, Kết Đan +1 tầng, Kim Đan +3 tầng, Nguyên Anh +5 tầng, Chân Tiên +10 tầng
+
+      [color=#6C3365]Cộng hưởng công pháp:[/color] Nếu Đường chủ tu luyện công pháp chỉ định sẽ +5 tầng
+          Tu luyện đường: Thái Hòa Thập Lục Động Thiên, Ngọc Thanh Tiên Pháp, Thái Thượng Vong Tình Đạo, Tam Dương Tam Muội Bính Đinh Luyện Hỏa Quyết
+          Chiến đấu đường: Thất Sát Kiếm Quyết, Bắc Đẩu Động Tâm Kiếp Pháp, Thái Thượng Vong Tình Đạo, Trường Sinh Lục Đạo Luân Hồi Kinh, Huy Hoa Luyện Thần Đại Pháp
+          Luyện đan đường: Cửu Chuyển Kim Đan Chỉ Chỉ
+          Luyện khí đường: Kỷ Dần Cửu Xung Đa Bảo Chân Giải
+          Ngoại sự đường: Không có công pháp cộng hưởng
+
+      [color=#6C3365]Ngũ thuộc tính cộng hưởng:[/color] Thuộc tính chính của Đường chủ (lấy phần nguyên) là 5 thì không cộng, mỗi +1 thì +1 tầng, -1 thì -1 tầng
+          Tu luyện đường: Ngộ tính
+          Chiến đấu đường: Không có
+          Luyện đan đường: Thần thức
+          Luyện khí đường: Không có
+          Ngoại sự đường: Mị lực
+
+      [color=#6C3365]Kỹ năng cộng hưởng:[/color] Kỹ năng liên quan đạt cấp 15 thì không cộng, mỗi +1 cấp thì +1 tầng (tối đa +5), -1 cấp thì -1 tầng (tối đa -5)
+          Tu luyện đường: Khí cảm
+          Chiến đấu đường: Chiến đấu, Ngự khí, Thuật pháp, Hộ thể
+          Luyện đan: Y học
+          Luyện khí: Khéo tay
+          Ngoại sự: Ứng xử, Nhã nghệ
+
+      [color=#6C3365]Cộng hưởng Đạo hạnh:[/color] Mỗi 50 điểm Đạo hạnh thật +1 tầng, không giới hạn trên (Đạo hạnh từ Phù mượn thiên, Hạt giống linh nguyên... không tính)
+
+  [color=#F75000]Lợi ích toàn cục từ phân đường:[/color][color=#FF0000]Mỗi 10 tầng cộng hưởng cung cấp 1 lần lợi ích[/color]
+      [color=#6C3365]Tu luyện đường:[/color] +1 Ngộ tính, +2 cấp Khí cảm
+
+      [color=#6C3365]Chiến đấu đường:[/color]
+          +1 thành Thần thức, +1 thành Căn cốt
+          Uy lực pháp bảo gốc +10%, Uy lực thuật pháp gốc +10%, Lá chắn linh khí +0.1
+          Tỉ lệ trúng +10%, né tránh +10%
+          Cấp chiến đấu +1, cấp Ngự khí +1, cấp Thuật pháp +1, cấp Hộ thể +1
+
+      [color=#6C3365]Luyện đan đường:[/color] +1 thành Thần thức, +2 cấp Y học
+
+      [color=#6C3365]Luyện khí đường:[/color] +1 thành Căn cốt, +2 cấp Khéo tay
+
+      [color=#6C3365]Ngoại sự đường:[/color]
+          +1 thành Mị lực, +1 thành Cơ duyên, +2 cấp Ứng xử
+          Danh vọng nhận được từ lịch luyện +2%
+          Tốc độ bay khi lịch luyện +10%
+          Thời gian phá bình cảnh khi lịch luyện -1.5%
+
+  [color=#F75000]Lợi ích trong khu vực phân đường:[/color][color=#FF0000]Mỗi 1 tầng cộng hưởng cung cấp 1 lần lợi ích[/color]
+      [color=#6C3365]Tu luyện đường:[/color]
+          [color=#1E90FF]Nội môn:[/color]
+              Cơ sở tâm cảnh +1
+              Tốc độ tu luyện +5%
+              Tốc độ học tập +2% (ảnh hưởng đến giá trị ngộ được từ đan dược và tham ngộ)
+              Tỉ lệ phá bình cảnh +1%
+              Tỉ lệ nhân ngộ Ngộ tính +1%
+          [color=#1E90FF]Ngoại môn:[/color]
+              Tốc độ Trúc Cơ +2%
+
+      [color=#6C3365]Chiến đấu đường:[/color] (gần như vô dụng, không cần chia khu)
+          [color=#1E90FF]Nội + Ngoại môn:[/color] Khả năng hồi phục tự nhiên +1%, Ngưỡng chịu đau +1%
+
+      [color=#6C3365]Luyện đan đường:[/color]
+          [color=#1E90FF]Nội môn:[/color]
+              Tốc độ luyện đan +1%, Tỉ lệ luyện đan thành công +1%, Sản lượng luyện đan +2%
+          [color=#1E90FF]Ngoại môn:[/color]
+              Tốc độ bào chế +1%, tốc độ trị liệu +1%, tỉ lệ trị liệu thành công +1%
+
+      [color=#6C3365]Luyện khí đường:[/color] (không cộng tỉ lệ luyện thành thần khí, vô dụng)
+          [color=#1E90FF]Nội môn:[/color]
+              Tốc độ luyện khí +1%, Tỉ lệ luyện khí thành công +1%, Phẩm cấp +5%, Chất lượng +0.5%
+          [color=#1E90FF]Ngoại môn:[/color]
+              Tốc độ rèn +2%, tốc độ sản xuất (khéo tay) +2%, tốc độ may vá +2%, chất lượng +1%
+
+      [color=#6C3365]Ngoại sự đường:[/color]
+          [color=#1E90FF]Nội + Ngoại môn:[/color] Tốc độ làm việc toàn cục +1.5% (hiệu quả tương đương Phù cần cù)
+
+  [color=#F75000]Giảm lợi ích từ Chưởng môn và Đường chủ:[/color][color=#FF0000]Mỗi tầng Tạp niệm giảm 1 lần lợi ích[/color]
+          [color=#1E90FF]Khi còn làm Chưởng môn:[/color]
+              Tốc độ danh vọng lịch luyện -10%, Tâm cảnh cơ sở -2, tốc độ tu luyện -10%, tỉ lệ phá bình cảnh -2%, tốc độ học tập -2%
+          [color=#1E90FF]Sau khi rời chức một thời gian:[/color]
+              Tâm cảnh cơ sở -2, tốc độ tu luyện -10%, tỉ lệ phá bình cảnh -2%, tốc độ học tập -2%
+
+          [color=#1E90FF]Đường chủ:[/color][/color][color=#FF0000]Mỗi tầng giảm phân nửa của Chưởng môn[/color]
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC5YDX1" Root="XC5">
+  <Title>Hiệu Ứng Vật Phẩm Ngoại Môn</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương
+  Không định liệt kê toàn bộ dữ liệu, chỉ liệt ra những món thường gặp và có thể sử dụng. Do chỉ số vật phẩm liên quan đến phẩm chất, nên các chỉ số dưới đây đều theo phẩm chất mặc định.[/color]
+
+  Xúc xắc: Tốc độ làm việc toàn cục -10%, Tâm trạng cơ bản +15  
+  Chuông nhỏ: Xu hướng xã giao +20%, Tâm trạng cơ bản +6  
+  Vòng tay: +0.3 thành mị lực  
+  Khăn tay: +1 cấp Xử Thế  
+  (Khăn tay lặp lại)  
+  Dù: Giữ nguyên tâm trạng trong ngày mưa to  
+  Lệnh bài Huyền Thiên Thượng Đế: +0.5 thành Cơ duyên, Tâm cảnh cơ bản +6  
+    (liên quan phẩm chất – bản trắng mua từ giao dịch môn phái chỉ tăng 0.1 Cơ duyên)
+
+  Rìu: Hiệu suất chặt cây +200%  
+  Cuốc: Hiệu suất khai thác mỏ +200%  
+  Nông cụ: Hiệu suất canh tác +200%, Tốc độ thu hoạch +100%  
+  Châm cứu: Tỷ lệ thành công trị liệu +100%, Hiệu quả trị liệu +100%  
+  Dao trát vữa: Tốc độ xây dựng +300%  
+  Mặt nạ nghiền bột: Tốc độ chế tạo +300%  
+  Băng cổ tay may vá: Tốc độ may vá +300%
+
+  ]]>
+  </Text>
+</Help>
+<Help Name="XC5YDX2" Root="XC5">
+  <Title>Hiệu Ứng Vật Phẩm Nội Môn</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương
+  Không định liệt kê toàn bộ dữ liệu, chỉ chọn ra các vật phẩm thường gặp và hữu dụng. Do chỉ số vật phẩm liên quan đến phẩm chất, nên các chỉ số dưới đây đều theo phẩm chất mặc định.[/color]
+
+  Túi hương: Tâm cảnh cơ bản +5  
+  Bạch ngọc thạch: Tự hồi phục +100%  
+  Tứ Tượng Che Trời Đồ: Trì hoãn thiên kiếp 9 năm, có thể dùng tại điểm linh căn ngoài trời để đặt pháp trận  
+
+  Răng nanh Yêu Lang: Uy lực cơ bản pháp bảo +10%  
+  Chân Thỏ Yêu: Cơ duyên +1 thành  
+  Vảy lạnh Yêu Xà: Tâm cảnh cơ bản +5, nhiệt độ tối ưu và cực hạn tăng +300℃  
+  Lông cổ Gấu Yêu: Tốc độ tu luyện +100%, nhiệt độ tối ưu và cực hạn giảm -180℃  
+  Mai Rùa Khổng Lồ: Giá trị linh khí hộ thuẫn +0.3  
+  Sừng Trâu Yêu: Căn cốt +1 thành  
+  Xương Vua Hổ: Mị lực +2 thành, Đạo hạnh +45  
+  Kim Dương Quan: Ngộ tính +1 thành  
+
+  Vảy Rồng: Giá trị linh khí hộ thuẫn +0.15  
+  Lông Phượng: Tốc độ tiêu hao thực phẩm +200%, nhiệt độ tối ưu và cực hạn giảm -80℃  
+  Lông đầu Phượng: Giới hạn thuật pháp +3  
+  Sừng Rồng Trời: Giới hạn ngự khí +3  
+  Vảy Rồng Trụ Lửa: Giới hạn hộ thể +3  
+  Ngọc Long Hỗn Độn: Giảm sát thương ngũ hành +5%  
+  Vảy ngược Giao Long: Giảm sát thương hệ Thủy +10%  
+  Ngọc Lửa Phượng Hoàng: Giảm sát thương hệ Hỏa +10%  
+
+  Bí Điển Thái Nhất: Giá trị linh khí hộ thuẫn +0.5, giảm sát thương ngũ hành +10%  
+
+  Xá Lợi Thần: Thần tính +5, giới hạn Thần dân +10000, tâm cảnh cơ bản +5  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC5YDX3" Root="XC5">
+  <Title>Hiệu Ứng Vật Phẩm Ăn Được</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương
+  Phần lớn vật phẩm ăn được đều ghi hiệu ứng rõ ràng, ở đây chỉ bổ sung thêm một số, dĩ nhiên hiệu quả cũng liên quan đến phẩm chất. Nếu có điều kiện thì nên chọn phẩm chất "U Túy" hoặc "Đạo Túy" để có hiệu quả tốt hơn.
+  Nếu có đề xuất bổ sung, hoan nghênh để lại lời nhắn tại Steam Workshop.[/color]
+
+  Tử Hủy Đan: Thọ nguyên -20, Linh khí căn bản +10%  
+  Linh Dịch Địa Mẫu: Linh khí căn bản +50%  
+  Tuyền Huyết Tà Mạch: Linh khí căn bản +30%, Tâm cảnh cơ bản -10  
+  Hồng Sâm: Giới hạn linh khí +100  
+  Hoàn Hoàng Tinh Hoa Tam Hoa: Giới hạn linh khí +600  
+  Đan Thiêu Hồn: Trong 1 canh giờ, tốc độ học +200%, sau khi hết hiệu lực: ngộ tính -2 thành, thọ nguyên -100  
+  Di Hài Tiên Nhân: Đạo hạnh -25  
+  Xá Lợi Thần (ăn vào): Hiệu quả gấp 5 lần khi mang theo – Thần tính +25, giới hạn Thần dân +50000, Tâm cảnh cơ bản +25  
+  Quả Trộm Đạo: Thiên phạt +64, Đạo hạnh -64  
+  Quả Diễn Đạo: Hiệu ứng trái ngược với Quả Trộm Đạo  
+  Ngọc Lộ Tạo Hóa: Đạo hạnh -81, Nguyên thần tiêu tán trong 80 ngày  
+  Huyết Nhục Giao Long & Hung Phượng: Linh khí căn bản +25, Thọ nguyên +10  
+  Huyết Nhục Chúc Long: Đạo hạnh -2, Thọ nguyên +10  
+  ]]>
+  </Text>
+</Help>
+	<Help Name="XC5YDX4" Root="XC5">
+  <Title>Hiệu Ứng Tu Hành Chiến Đấu</Title>
+  <Text>
+  <![CDATA[
+  [color=#6C3365]Nội dung biên soạn: Lâm Dạ Vô Sương
+  Các hiệu ứng kỳ lạ ảnh hưởng đến thuộc tính tu hành và chiến đấu[/color]
+
+  Động Thiên Tiên Gia (tổng số công trình và phòng Đại Cát vượt tỷ lệ nhất định):  
+  Tỷ lệ mộng đẹp +500%, ác mộng -80%, tốc độ tiêu hao giải trí -20%, tốc độ hồi phục tinh lực +40%, cấp độ Xử Thế +2, xác suất bị thương khi chế tạo -80%, xây dựng -80%, đào mỏ -80%, tốc độ làm việc toàn cục +20%  
+  Bảo Địa Tu Hành: = 62.5% hiệu quả của Động Thiên  
+  Linh Tú Chi Địa: = 25% hiệu quả của Động Thiên
+
+  Thuần Dương: Giới hạn Ngự Khí +49 cấp  
+  Thái Dương: Uy lực căn bản pháp bảo +100%, giới hạn Ngự Khí +7 cấp  
+  Lão Dương: Tâm cảnh cơ bản -100, Hộ thể -15 cấp  
+  Thiếu Dương: Tâm cảnh cơ bản +50, giới hạn Hộ thể +5 cấp, Hộ thể +10 cấp  
+  Thái Cực: Tâm cảnh cơ bản +200, giới hạn Hộ thể +15 cấp, Hộ thể +20 cấp  
+  Thiếu Âm: Tâm cảnh cơ bản +50, giới hạn Hộ thể +5 cấp, Hộ thể +10 cấp  
+  Lão Âm: Tâm cảnh cơ bản -100, Hộ thể -15 cấp  
+  Thái Âm: Uy lực căn bản Thuật pháp +100%, giới hạn Thuật pháp +7 cấp  
+  Thuần Âm: Giới hạn Thuật pháp +49 cấp
+
+  Công pháp Thuần Dương Vô Cực:  
+  Chính tu: Linh khí căn bản +64  
+  Tà tu: Đạo hạnh -15, bị thương do nội tức rối loạn
+
+  Tiểu nhân mang pháp bảo tương sinh:  
+  (Kim sinh Thổ, Thổ sinh Thủy. Tương khắc là Mộc và Hỏa)  
+  Uy lực pháp bảo, tốc độ hồi linh, giới hạn linh khí, tốc độ bay, tốc độ xoay, độ dài vệt kéo +50%, lực đánh bật và kháng đánh bật +100%  
+  Cùng loại pháp bảo: tất cả hiệu ứng thành 40%  
+  Pháp bảo tương khắc: hiệu ứng hoàn toàn ngược lại, đều bị giảm
+
+  Hồn thể ký sinh: Ngũ hành thuộc tính -2 thành, hiệu suất làm việc -50%
+
+  Chấp niệm Sát Lục và Tự Vứt Bỏ: Giới hạn cấp Ngự Khí và Thuật Pháp +2, giới hạn cấp Hộ Thể -5, tốc độ tu luyện -100%, tốc độ học tập -100%, tâm cảnh cơ bản -30  
+  Chấp niệm Tham Lam và Hưởng Lạc: Giới hạn Ngự Khí và Thuật Pháp -3, Hộ Thể +4, tốc độ tu luyện -100%, học tập -100%, tâm cảnh cơ bản -30  
+  Chấp niệm Ngạo Mạn và Giả Thiện: Giới hạn Ngự Khí, Thuật Pháp, Hộ Thể +1, tốc độ tu luyện -100%, học tập -100%, tâm cảnh cơ bản -30  
+  Chấp niệm Lo Lắng: Giới hạn Ngự Khí +4, Thuật Pháp và Hộ Thể -3, tốc độ tu luyện -100%, học tập -100%, tâm cảnh cơ bản -30  
+  Chấp niệm Trầm Cảm: Giới hạn Thuật Pháp +4, Ngự Khí và Hộ Thể -3, tốc độ tu luyện -100%, học tập -100%, tâm cảnh cơ bản -30
+
+  Thực vật linh tính: hiệu suất hít thở linh khí +500%  
+  Linh thạch có linh tính: Khí cảm +20, giới hạn khí cảm +5, linh khí căn bản +300  
+  Pháp bảo có linh tính: tốc độ hồi linh +100%, tỉ lệ hồi linh +200%  
+  Đan dược có linh tính: lần đầu sử dụng không có kháng thuốc
+
+  Giao cảm linh thực héo rũ: tâm cảnh cơ bản -5  
+  Giao cảm linh: tốc độ tu luyện -100%, tiềm năng +2, tâm cảnh cơ bản +20  
+  Giao cảm sát: tốc độ tu luyện +200%, tiềm năng -1, tâm cảnh cơ bản -20  
+  Giao cảm Kim: Thần thức +2 thành  
+  Giao cảm Mộc: Căn cốt +2 thành  
+  Giao cảm Thủy: Mị lực +2 thành  
+  Giao cảm Hỏa: Ngộ tính +2 thành  
+  Giao cảm Thổ: Cơ duyên +2 thành
+
+  Sự kiện thực vật linh tính thành thục: Ngũ hành ngẫu nhiên +1 thành, linh khí căn bản +25  
+  Sự kiện thực vật sát tính thành thục: linh khí căn bản -100  
+  ]]>
+  </Text>
+</Help>
+
+</List></Helps>
